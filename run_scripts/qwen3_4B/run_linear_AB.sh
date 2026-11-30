@@ -1,0 +1,146 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if [[ -n "${PYTHON_BIN:-}" ]]; then
+    PYTHON_BIN="${PYTHON_BIN}"
+elif [[ -n "${CONDA_PREFIX:-}" && -x "${CONDA_PREFIX}/bin/python" ]]; then
+    PYTHON_BIN="${CONDA_PREFIX}/bin/python"
+else
+    PYTHON_BIN=$(command -v python)
+fi
+
+CONFIG_PATH="configs/qwen3_4B/linear_AB.json"
+RESULTS_DIR="results/qwen3_4B_all/linear/AB/bo"
+SEED=${SEED:-42}
+SEED_COUNT=${SEED_COUNT:-10}
+EVAL_BATCH_SIZE=${EVAL_BATCH_SIZE:-128}
+MAX_MODEL_LEN=${MAX_MODEL_LEN:-2048}
+ENFORCE_EAGER=${ENFORCE_EAGER:-false}
+GPU_MEMORY_UTILIZATION=${GPU_MEMORY_UTILIZATION:-0.95}
+MAX_NUM_SEQS=${MAX_NUM_SEQS:-${EVAL_BATCH_SIZE}}
+
+export HF_DATASETS_CACHE=${HF_DATASETS_CACHE:-/workspace/.cache/huggingface/datasets}
+export TQDM_DISABLE=${TQDM_DISABLE:-1}
+export VLLM_USE_V1=${VLLM_USE_V1:-0}
+
+if [[ -z "${PYTHON_BIN}" || ! -x "${PYTHON_BIN}" ]]; then
+    echo "Python interpreter not found: ${PYTHON_BIN:-<empty>}" >&2
+    exit 1
+fi
+
+if ! [[ "${SEED}" =~ ^-?[0-9]+$ ]]; then
+    echo "SEED must be an integer, got: ${SEED}" >&2
+    exit 1
+fi
+
+if ! [[ "${SEED_COUNT}" =~ ^[0-9]+$ ]] || (( SEED_COUNT <= 0 )); then
+    echo "SEED_COUNT must be a positive integer, got: ${SEED_COUNT}" >&2
+    exit 1
+fi
+
+mkdir -p "${RESULTS_DIR}" "${RESULTS_DIR}/configs" "${RESULTS_DIR}/logs"
+
+echo "[bo] using python: ${PYTHON_BIN}"
+echo "[bo] config: ${CONFIG_PATH}"
+echo "[bo] seed start: ${SEED}"
+echo "[bo] seed count: ${SEED_COUNT}"
+echo "[bo] eval batch size: ${EVAL_BATCH_SIZE}"
+echo "[bo] max model len: ${MAX_MODEL_LEN}"
+echo "[bo] max num seqs: ${MAX_NUM_SEQS}"
+echo "[bo] gpu memory utilization: ${GPU_MEMORY_UTILIZATION}"
+echo "[bo] enforce eager: ${ENFORCE_EAGER}"
+
+for ((seed_offset = 0; seed_offset < SEED_COUNT; seed_offset += 1)); do
+    current_seed=$((SEED + seed_offset))
+    run_config_path="${RESULTS_DIR}/configs/linear_AB_s${current_seed}_bs-${EVAL_BATCH_SIZE}_mml-${MAX_MODEL_LEN}_max-num-seqs-${MAX_NUM_SEQS}_gpu-util-${GPU_MEMORY_UTILIZATION}_enforce-eager-${ENFORCE_EAGER}.json"
+    out_path="${RESULTS_DIR}/moo_pareto_linear-AB-bo_s${current_seed}_init.json"
+    log_path="${RESULTS_DIR}/logs/bo_linear_s${current_seed}_extend100.log"
+
+    "${PYTHON_BIN}" - "${CONFIG_PATH}" "${run_config_path}" "${ENFORCE_EAGER}" "${MAX_NUM_SEQS}" "${EVAL_BATCH_SIZE}" "${MAX_MODEL_LEN}" "${GPU_MEMORY_UTILIZATION}" "${current_seed}" <<'PYCFG'
+import json
+import sys
+from pathlib import Path
+
+src_path, dst_path, enforce_raw, max_num_seqs_raw, eval_batch_size_raw, max_model_len_raw, gpu_memory_utilization_raw, seed_raw = sys.argv[1:9]
+enforce_normalized = enforce_raw.strip().lower()
+if enforce_normalized not in {"true", "false"}:
+    raise SystemExit(
+        f"ENFORCE_EAGER must be true or false, got: {enforce_raw}"
+    )
+
+enforce_eager = enforce_normalized == "true"
+
+try:
+    max_num_seqs = int(max_num_seqs_raw)
+except ValueError as exc:
+    raise SystemExit(
+        f"MAX_NUM_SEQS must be an integer, got: {max_num_seqs_raw}"
+    ) from exc
+if max_num_seqs <= 0:
+    raise SystemExit(f"MAX_NUM_SEQS must be > 0, got: {max_num_seqs}")
+
+try:
+    eval_batch_size = int(eval_batch_size_raw)
+except ValueError as exc:
+    raise SystemExit(
+        f"EVAL_BATCH_SIZE must be an integer, got: {eval_batch_size_raw}"
+    ) from exc
+if eval_batch_size <= 0:
+    raise SystemExit(f"EVAL_BATCH_SIZE must be > 0, got: {eval_batch_size}")
+
+try:
+    max_model_len = int(max_model_len_raw)
+except ValueError as exc:
+    raise SystemExit(
+        f"MAX_MODEL_LEN must be an integer, got: {max_model_len_raw}"
+    ) from exc
+if max_model_len <= 0:
+    raise SystemExit(f"MAX_MODEL_LEN must be > 0, got: {max_model_len}")
+
+try:
+    gpu_memory_utilization = float(gpu_memory_utilization_raw)
+except ValueError as exc:
+    raise SystemExit(
+        "GPU_MEMORY_UTILIZATION must be numeric, "
+        f"got: {gpu_memory_utilization_raw}"
+    ) from exc
+if not (0.0 < gpu_memory_utilization <= 1.0):
+    raise SystemExit(
+        "GPU_MEMORY_UTILIZATION must be in the interval (0, 1], "
+        f"got: {gpu_memory_utilization}"
+    )
+
+try:
+    seed = int(seed_raw)
+except ValueError as exc:
+    raise SystemExit(f"SEED must be an integer, got: {seed_raw}") from exc
+
+config = json.loads(Path(src_path).read_text(encoding="utf-8"))
+bo_cfg = dict(config.get("bo") or {})
+bo_cfg["seed"] = seed
+config["bo"] = bo_cfg
+
+for objective in config.get("objectives", []):
+    objective["batch_size"] = eval_batch_size
+    objective["seed"] = seed
+    model_kwargs = dict(objective.get("model_kwargs") or {})
+    model_kwargs["enforce_eager"] = enforce_eager
+    model_kwargs["max_num_seqs"] = max_num_seqs
+    model_kwargs["max_model_len"] = max_model_len
+    model_kwargs["gpu_memory_utilization"] = gpu_memory_utilization
+    objective["model_kwargs"] = model_kwargs
+
+Path(dst_path).write_text(json.dumps(config, indent=2) + "\n", encoding="utf-8")
+PYCFG
+
+    echo "[bo] run config: ${run_config_path}"
+    echo "[bo] seed: ${current_seed}"
+
+    { time "${PYTHON_BIN}" -u bo_multi_objective.py \
+        --config "${run_config_path}" \
+        --include-model-points \
+        --resume-matching-progress \
+        --n-iter 100 \
+        --out "${out_path}" \
+        --seed "${current_seed}"; } 2>&1 | tee "${log_path}"
+done

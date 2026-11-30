@@ -1,0 +1,164 @@
+{
+  "base_models": {
+    "model_a": "/root/qwen3_4B/instruct2507",
+    "model_b": "/root/qwen3_4B/math",
+    "model_c": "/root/qwen3_4B/ohcode",
+    "base_model": "/root/qwen3_4B/base",
+    "tokenizer_source": "/root/qwen3_4B/instruct2507"
+  },
+  "merge": {
+    "strategy": "ties_3way",
+    "params": [
+      {
+        "name": "weight_a",
+        "lower": 0.0,
+        "upper": 1.0,
+        "slug_precision": 3
+      },
+      {
+        "name": "weight_b",
+        "lower": 0.0,
+        "upper": 1.0,
+        "slug_precision": 3
+      },
+      {
+        "name": "density_a",
+        "lower": 0.01,
+        "upper": 1.0,
+        "slug_precision": 3
+      },
+      {
+        "name": "density_b",
+        "lower": 0.01,
+        "upper": 1.0,
+        "slug_precision": 3
+      },
+      {
+        "name": "density_c",
+        "lower": 0.01,
+        "upper": 1.0,
+        "slug_precision": 3
+      },
+      {
+        "name": "lambda",
+        "lower": 0.0,
+        "upper": 2.0,
+        "slug_precision": 3
+      }
+    ],
+    "dtype": "float16",
+    "output_root": "/root/qwen3_4B/merges/bo_ties_abc",
+    "reuse": false,
+    "cleanup_after_eval": true,
+    "extra": {
+      "ties_normalize": true,
+      "ties_int8_mask": true
+    }
+  },
+  "objectives": [
+    {
+      "name": "ifeval",
+      "task": "ifeval",
+      "metric": "inst_level_strict_acc,none",
+      "batch_size": 128,
+      "dtype": "float16",
+      "device": "cuda",
+      "cuda_visible_devices": null,
+      "temperature": 0.0,
+      "max_gen_toks": null,
+      "num_fewshot": 0,
+      "limit": null,
+      "split": null,
+      "shuffle_samples": false,
+      "split_ratio": 0.3,
+      "split_partition": "primary",
+      "split_seed": 4203,
+      "sample_seed": null,
+      "seed": 46,
+      "gen_kwargs": {},
+      "lm_eval_kwargs": {},
+      "tokenizer_kwargs": {},
+      "model_kwargs": {
+        "max_model_len": 2048,
+        "enforce_eager": false,
+        "max_num_seqs": 128,
+        "gpu_memory_utilization": 0.95
+      },
+      "output_path_template": "artifacts/qwen3_4B/ties_3way/ABC/evals/{slug}_ifeval-ties.json"
+    },
+    {
+      "name": "gsm8k",
+      "task": "gsm8k_cot_zeroshot",
+      "metric": "exact_match,flexible-extract",
+      "batch_size": 128,
+      "dtype": "float16",
+      "device": "cuda",
+      "cuda_visible_devices": null,
+      "temperature": 0.0,
+      "max_gen_toks": 1024,
+      "num_fewshot": 0,
+      "limit": null,
+      "split": "test",
+      "shuffle_samples": false,
+      "split_ratio": 0.3,
+      "split_partition": "primary",
+      "split_seed": 4203,
+      "sample_seed": null,
+      "seed": 46,
+      "gen_kwargs": {},
+      "lm_eval_kwargs": {},
+      "tokenizer_kwargs": {},
+      "model_kwargs": {
+        "max_model_len": 2048,
+        "enforce_eager": false,
+        "max_num_seqs": 128,
+        "gpu_memory_utilization": 0.95
+      },
+      "output_path_template": "artifacts/qwen3_4B/ties_3way/ABC/evals/{slug}_gsm8k-ties.json"
+    },
+    {
+      "name": "humaneval",
+      "task": "humaneval_instruct",
+      "metric": "pass@1,create_test",
+      "batch_size": 128,
+      "dtype": "float16",
+      "device": "cuda",
+      "cuda_visible_devices": null,
+      "temperature": 0.0,
+      "max_gen_toks": 1024,
+      "num_fewshot": 0,
+      "limit": null,
+      "split": "test",
+      "shuffle_samples": false,
+      "split_ratio": 0.3,
+      "split_partition": "primary",
+      "split_seed": 4203,
+      "sample_seed": null,
+      "seed": 46,
+      "gen_kwargs": {},
+      "lm_eval_kwargs": {},
+      "tokenizer_kwargs": {},
+      "model_kwargs": {
+        "max_model_len": 2048,
+        "enforce_eager": false,
+        "max_num_seqs": 128,
+        "gpu_memory_utilization": 0.95
+      },
+      "output_path_template": "artifacts/qwen3_4B/ties_3way/ABC/evals/{slug}_humaneval-ties.json"
+    }
+  ],
+  "bo": {
+    "n_init": 14,
+    "n_iter": 100,
+    "q": 1,
+    "seed": 46,
+    "device": "cpu",
+    "dtype": "double",
+    "ref_point": [
+      0.32,
+      0.64,
+      0.66
+    ],
+    "out_path": "results/qwen3_4B_all/ties_3way/ABC/bo/moo_pareto_ties-ABC-bo.json"
+  }
+}

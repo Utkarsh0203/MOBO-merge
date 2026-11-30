@@ -1,0 +1,11 @@
+{
+  "completed_utc": "2026-09-16T23:19:42.148583+00:00",
+  "config_snapshot_sha256": "5ced157a87fe6e0bbdf02313318933a6efccd5f19e7624f2f19c94c94c70002f",
+  "evaluation_seed": 42,
+  "method": "bayesian",
+  "schema_version": 2,
+  "search_seed": 42,
+  "started_utc": "2026-09-16T10:18:23.284025+00:00",
+  "state": "completed",
+  "summary": "/workspace/code/MAP/results/map_llm/qwen3_4b_ab/seed-42/bayesian/summary.json"
+}

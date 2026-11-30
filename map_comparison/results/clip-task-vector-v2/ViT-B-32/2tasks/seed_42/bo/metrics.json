@@ -1,0 +1,71 @@
+{
+  "accuracy_unit": "fraction",
+  "frozen_final_ids": [
+    "shared-0005",
+    "bo-0001",
+    "bo-0011",
+    "bo-0016",
+    "bo-0021",
+    "bo-0027",
+    "bo-0032",
+    "bo-0034",
+    "bo-0036",
+    "bo-0037",
+    "bo-0038",
+    "bo-0040",
+    "bo-0042",
+    "bo-0044",
+    "bo-0045",
+    "bo-0049",
+    "bo-0050",
+    "bo-0051",
+    "bo-0053",
+    "bo-0057",
+    "bo-0058",
+    "bo-0059"
+  ],
+  "model": "ViT-B-32",
+  "objective_order": [
+    "MNIST",
+    "SVHN"
+  ],
+  "selection_split": "validation",
+  "shared_initial_hypervolume": 0.33837568,
+  "test_all_final_candidates_hypervolume_diagnostic": 0.33818507221880767,
+  "test_final_hypervolume": 0.33818507221880767,
+  "test_hypervolume_selection": "validation Pareto only; no selection using test scores",
+  "test_reference": [
+    0.4825,
+    0.3160725261216964
+  ],
+  "validation_all_measured_hypervolume": 0.34548808,
+  "validation_final_hypervolume": 0.34548808,
+  "validation_pareto_ids": [
+    "shared-0005",
+    "bo-0001",
+    "bo-0011",
+    "bo-0016",
+    "bo-0021",
+    "bo-0027",
+    "bo-0032",
+    "bo-0034",
+    "bo-0036",
+    "bo-0037",
+    "bo-0038",
+    "bo-0040",
+    "bo-0042",
+    "bo-0044",
+    "bo-0045",
+    "bo-0049",
+    "bo-0050",
+    "bo-0051",
+    "bo-0053",
+    "bo-0057",
+    "bo-0058",
+    "bo-0059"
+  ],
+  "validation_reference": [
+    0.4818,
+    0.292
+  ]
+}

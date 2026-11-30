@@ -1,0 +1,6040 @@
+{
+  "attempts": [
+    {
+      "completed_at": "2026-09-21T18:18:41.669925+00:00",
+      "correct": 4964,
+      "encoder_merges_performed": 1,
+      "id": 0,
+      "owner": "bo",
+      "record_id": "bo-0000",
+      "split": "validation",
+      "started_at": "2026-09-21T18:18:37.879769+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:18:45.202920+00:00",
+      "correct": 4454,
+      "encoder_merges_performed": 0,
+      "id": 1,
+      "owner": "bo",
+      "record_id": "bo-0000",
+      "split": "validation",
+      "started_at": "2026-09-21T18:18:41.701272+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:18:50.370356+00:00",
+      "correct": 4931,
+      "encoder_merges_performed": 1,
+      "id": 2,
+      "owner": "bo",
+      "record_id": "bo-0001",
+      "split": "validation",
+      "started_at": "2026-09-21T18:18:46.546060+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:18:53.852596+00:00",
+      "correct": 4725,
+      "encoder_merges_performed": 0,
+      "id": 3,
+      "owner": "bo",
+      "record_id": "bo-0001",
+      "split": "validation",
+      "started_at": "2026-09-21T18:18:50.408231+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:18:58.862088+00:00",
+      "correct": 4974,
+      "encoder_merges_performed": 1,
+      "id": 4,
+      "owner": "bo",
+      "record_id": "bo-0002",
+      "split": "validation",
+      "started_at": "2026-09-21T18:18:55.032748+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:19:02.355091+00:00",
+      "correct": 4328,
+      "encoder_merges_performed": 0,
+      "id": 5,
+      "owner": "bo",
+      "record_id": "bo-0002",
+      "split": "validation",
+      "started_at": "2026-09-21T18:18:58.878010+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:19:07.046360+00:00",
+      "correct": 4260,
+      "encoder_merges_performed": 1,
+      "id": 6,
+      "owner": "bo",
+      "record_id": "bo-0003",
+      "split": "validation",
+      "started_at": "2026-09-21T18:19:03.339377+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:19:10.492886+00:00",
+      "correct": 4816,
+      "encoder_merges_performed": 0,
+      "id": 7,
+      "owner": "bo",
+      "record_id": "bo-0003",
+      "split": "validation",
+      "started_at": "2026-09-21T18:19:07.051076+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:19:15.485828+00:00",
+      "correct": 4852,
+      "encoder_merges_performed": 1,
+      "id": 8,
+      "owner": "bo",
+      "record_id": "bo-0004",
+      "split": "validation",
+      "started_at": "2026-09-21T18:19:11.630982+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:19:19.010854+00:00",
+      "correct": 4790,
+      "encoder_merges_performed": 0,
+      "id": 9,
+      "owner": "bo",
+      "record_id": "bo-0004",
+      "split": "validation",
+      "started_at": "2026-09-21T18:19:15.521109+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:19:24.000429+00:00",
+      "correct": 4952,
+      "encoder_merges_performed": 1,
+      "id": 10,
+      "owner": "bo",
+      "record_id": "bo-0005",
+      "split": "validation",
+      "started_at": "2026-09-21T18:19:20.135271+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:19:27.477283+00:00",
+      "correct": 4654,
+      "encoder_merges_performed": 0,
+      "id": 11,
+      "owner": "bo",
+      "record_id": "bo-0005",
+      "split": "validation",
+      "started_at": "2026-09-21T18:19:24.037054+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:19:32.489709+00:00",
+      "correct": 4975,
+      "encoder_merges_performed": 1,
+      "id": 12,
+      "owner": "bo",
+      "record_id": "bo-0006",
+      "split": "validation",
+      "started_at": "2026-09-21T18:19:28.643666+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:19:35.975432+00:00",
+      "correct": 3570,
+      "encoder_merges_performed": 0,
+      "id": 13,
+      "owner": "bo",
+      "record_id": "bo-0006",
+      "split": "validation",
+      "started_at": "2026-09-21T18:19:32.502173+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:19:41.242139+00:00",
+      "correct": 4824,
+      "encoder_merges_performed": 1,
+      "id": 14,
+      "owner": "bo",
+      "record_id": "bo-0007",
+      "split": "validation",
+      "started_at": "2026-09-21T18:19:37.444476+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:19:44.757114+00:00",
+      "correct": 4797,
+      "encoder_merges_performed": 0,
+      "id": 15,
+      "owner": "bo",
+      "record_id": "bo-0007",
+      "split": "validation",
+      "started_at": "2026-09-21T18:19:41.270419+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:19:49.853343+00:00",
+      "correct": 4979,
+      "encoder_merges_performed": 1,
+      "id": 16,
+      "owner": "bo",
+      "record_id": "bo-0008",
+      "split": "validation",
+      "started_at": "2026-09-21T18:19:46.032994+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:19:53.289857+00:00",
+      "correct": 3478,
+      "encoder_merges_performed": 0,
+      "id": 17,
+      "owner": "bo",
+      "record_id": "bo-0008",
+      "split": "validation",
+      "started_at": "2026-09-21T18:19:49.889417+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:19:58.420774+00:00",
+      "correct": 4519,
+      "encoder_merges_performed": 1,
+      "id": 18,
+      "owner": "bo",
+      "record_id": "bo-0009",
+      "split": "validation",
+      "started_at": "2026-09-21T18:19:54.566074+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:20:01.933046+00:00",
+      "correct": 4825,
+      "encoder_merges_performed": 0,
+      "id": 19,
+      "owner": "bo",
+      "record_id": "bo-0009",
+      "split": "validation",
+      "started_at": "2026-09-21T18:19:58.451646+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:20:06.789219+00:00",
+      "correct": 4232,
+      "encoder_merges_performed": 1,
+      "id": 20,
+      "owner": "bo",
+      "record_id": "bo-0010",
+      "split": "validation",
+      "started_at": "2026-09-21T18:20:03.111585+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:20:10.274556+00:00",
+      "correct": 4828,
+      "encoder_merges_performed": 0,
+      "id": 21,
+      "owner": "bo",
+      "record_id": "bo-0010",
+      "split": "validation",
+      "started_at": "2026-09-21T18:20:06.798554+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:20:15.386501+00:00",
+      "correct": 4980,
+      "encoder_merges_performed": 1,
+      "id": 22,
+      "owner": "bo",
+      "record_id": "bo-0011",
+      "split": "validation",
+      "started_at": "2026-09-21T18:20:11.540760+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:20:18.870949+00:00",
+      "correct": 2290,
+      "encoder_merges_performed": 0,
+      "id": 23,
+      "owner": "bo",
+      "record_id": "bo-0011",
+      "split": "validation",
+      "started_at": "2026-09-21T18:20:15.416237+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:20:24.086206+00:00",
+      "correct": 4972,
+      "encoder_merges_performed": 1,
+      "id": 24,
+      "owner": "bo",
+      "record_id": "bo-0012",
+      "split": "validation",
+      "started_at": "2026-09-21T18:20:20.221228+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:20:27.581195+00:00",
+      "correct": 4352,
+      "encoder_merges_performed": 0,
+      "id": 25,
+      "owner": "bo",
+      "record_id": "bo-0012",
+      "split": "validation",
+      "started_at": "2026-09-21T18:20:24.119492+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:20:32.759449+00:00",
+      "correct": 4704,
+      "encoder_merges_performed": 1,
+      "id": 26,
+      "owner": "bo",
+      "record_id": "bo-0013",
+      "split": "validation",
+      "started_at": "2026-09-21T18:20:28.954578+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:20:36.301484+00:00",
+      "correct": 4776,
+      "encoder_merges_performed": 0,
+      "id": 27,
+      "owner": "bo",
+      "record_id": "bo-0013",
+      "split": "validation",
+      "started_at": "2026-09-21T18:20:32.792858+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:20:41.603683+00:00",
+      "correct": 4973,
+      "encoder_merges_performed": 1,
+      "id": 28,
+      "owner": "bo",
+      "record_id": "bo-0014",
+      "split": "validation",
+      "started_at": "2026-09-21T18:20:37.692439+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:20:45.048525+00:00",
+      "correct": 4566,
+      "encoder_merges_performed": 0,
+      "id": 29,
+      "owner": "bo",
+      "record_id": "bo-0014",
+      "split": "validation",
+      "started_at": "2026-09-21T18:20:41.610238+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:20:50.411008+00:00",
+      "correct": 4960,
+      "encoder_merges_performed": 1,
+      "id": 30,
+      "owner": "bo",
+      "record_id": "bo-0015",
+      "split": "validation",
+      "started_at": "2026-09-21T18:20:46.569131+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:20:53.890595+00:00",
+      "correct": 4542,
+      "encoder_merges_performed": 0,
+      "id": 31,
+      "owner": "bo",
+      "record_id": "bo-0015",
+      "split": "validation",
+      "started_at": "2026-09-21T18:20:50.446355+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:20:59.261788+00:00",
+      "correct": 4974,
+      "encoder_merges_performed": 1,
+      "id": 32,
+      "owner": "bo",
+      "record_id": "bo-0016",
+      "split": "validation",
+      "started_at": "2026-09-21T18:20:55.373554+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:21:02.754143+00:00",
+      "correct": 4200,
+      "encoder_merges_performed": 0,
+      "id": 33,
+      "owner": "bo",
+      "record_id": "bo-0016",
+      "split": "validation",
+      "started_at": "2026-09-21T18:20:59.302455+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:21:07.976589+00:00",
+      "correct": 4978,
+      "encoder_merges_performed": 1,
+      "id": 34,
+      "owner": "bo",
+      "record_id": "bo-0017",
+      "split": "validation",
+      "started_at": "2026-09-21T18:21:04.122064+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:21:11.502070+00:00",
+      "correct": 3310,
+      "encoder_merges_performed": 0,
+      "id": 35,
+      "owner": "bo",
+      "record_id": "bo-0017",
+      "split": "validation",
+      "started_at": "2026-09-21T18:21:08.012992+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:21:16.718574+00:00",
+      "correct": 4697,
+      "encoder_merges_performed": 1,
+      "id": 36,
+      "owner": "bo",
+      "record_id": "bo-0018",
+      "split": "validation",
+      "started_at": "2026-09-21T18:21:12.823384+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:21:20.179103+00:00",
+      "correct": 4808,
+      "encoder_merges_performed": 0,
+      "id": 37,
+      "owner": "bo",
+      "record_id": "bo-0018",
+      "split": "validation",
+      "started_at": "2026-09-21T18:21:16.740179+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:21:25.272002+00:00",
+      "correct": 4544,
+      "encoder_merges_performed": 1,
+      "id": 38,
+      "owner": "bo",
+      "record_id": "bo-0019",
+      "split": "validation",
+      "started_at": "2026-09-21T18:21:21.365909+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:21:28.749015+00:00",
+      "correct": 4826,
+      "encoder_merges_performed": 0,
+      "id": 39,
+      "owner": "bo",
+      "record_id": "bo-0019",
+      "split": "validation",
+      "started_at": "2026-09-21T18:21:25.278978+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:21:34.111589+00:00",
+      "correct": 4978,
+      "encoder_merges_performed": 1,
+      "id": 40,
+      "owner": "bo",
+      "record_id": "bo-0020",
+      "split": "validation",
+      "started_at": "2026-09-21T18:21:30.155160+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:21:37.599865+00:00",
+      "correct": 4079,
+      "encoder_merges_performed": 0,
+      "id": 41,
+      "owner": "bo",
+      "record_id": "bo-0020",
+      "split": "validation",
+      "started_at": "2026-09-21T18:21:34.158560+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:21:42.639698+00:00",
+      "correct": 4977,
+      "encoder_merges_performed": 1,
+      "id": 42,
+      "owner": "bo",
+      "record_id": "bo-0021",
+      "split": "validation",
+      "started_at": "2026-09-21T18:21:38.763715+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:21:46.226144+00:00",
+      "correct": 2848,
+      "encoder_merges_performed": 0,
+      "id": 43,
+      "owner": "bo",
+      "record_id": "bo-0021",
+      "split": "validation",
+      "started_at": "2026-09-21T18:21:42.647235+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:21:51.220241+00:00",
+      "correct": 4977,
+      "encoder_merges_performed": 1,
+      "id": 44,
+      "owner": "bo",
+      "record_id": "bo-0022",
+      "split": "validation",
+      "started_at": "2026-09-21T18:21:47.496589+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:21:54.721514+00:00",
+      "correct": 2323,
+      "encoder_merges_performed": 0,
+      "id": 45,
+      "owner": "bo",
+      "record_id": "bo-0022",
+      "split": "validation",
+      "started_at": "2026-09-21T18:21:51.227869+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:22:00.185570+00:00",
+      "correct": 4885,
+      "encoder_merges_performed": 1,
+      "id": 46,
+      "owner": "bo",
+      "record_id": "bo-0023",
+      "split": "validation",
+      "started_at": "2026-09-21T18:21:56.305514+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:22:03.672289+00:00",
+      "correct": 4768,
+      "encoder_merges_performed": 0,
+      "id": 47,
+      "owner": "bo",
+      "record_id": "bo-0023",
+      "split": "validation",
+      "started_at": "2026-09-21T18:22:00.192683+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:22:10.859401+00:00",
+      "correct": 4978,
+      "encoder_merges_performed": 1,
+      "id": 48,
+      "owner": "bo",
+      "record_id": "bo-0024",
+      "split": "validation",
+      "started_at": "2026-09-21T18:22:06.996409+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:22:14.397717+00:00",
+      "correct": 3050,
+      "encoder_merges_performed": 0,
+      "id": 49,
+      "owner": "bo",
+      "record_id": "bo-0024",
+      "split": "validation",
+      "started_at": "2026-09-21T18:22:10.892445+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:22:19.605512+00:00",
+      "correct": 4957,
+      "encoder_merges_performed": 1,
+      "id": 50,
+      "owner": "bo",
+      "record_id": "bo-0025",
+      "split": "validation",
+      "started_at": "2026-09-21T18:22:15.683061+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:22:23.159225+00:00",
+      "correct": 4680,
+      "encoder_merges_performed": 0,
+      "id": 51,
+      "owner": "bo",
+      "record_id": "bo-0025",
+      "split": "validation",
+      "started_at": "2026-09-21T18:22:19.613024+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:22:28.716289+00:00",
+      "correct": 4732,
+      "encoder_merges_performed": 1,
+      "id": 52,
+      "owner": "bo",
+      "record_id": "bo-0026",
+      "split": "validation",
+      "started_at": "2026-09-21T18:22:24.853278+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:22:33.148951+00:00",
+      "correct": 4811,
+      "encoder_merges_performed": 0,
+      "id": 53,
+      "owner": "bo",
+      "record_id": "bo-0026",
+      "split": "validation",
+      "started_at": "2026-09-21T18:22:28.750001+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:22:42.543259+00:00",
+      "correct": 4975,
+      "encoder_merges_performed": 1,
+      "id": 54,
+      "owner": "bo",
+      "record_id": "bo-0027",
+      "split": "validation",
+      "started_at": "2026-09-21T18:22:35.033495+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:22:49.513381+00:00",
+      "correct": 4107,
+      "encoder_merges_performed": 0,
+      "id": 55,
+      "owner": "bo",
+      "record_id": "bo-0027",
+      "split": "validation",
+      "started_at": "2026-09-21T18:22:42.581596+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:22:58.452225+00:00",
+      "correct": 4981,
+      "encoder_merges_performed": 1,
+      "id": 56,
+      "owner": "bo",
+      "record_id": "bo-0028",
+      "split": "validation",
+      "started_at": "2026-09-21T18:22:51.067555+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:23:05.426828+00:00",
+      "correct": 3735,
+      "encoder_merges_performed": 0,
+      "id": 57,
+      "owner": "bo",
+      "record_id": "bo-0028",
+      "split": "validation",
+      "started_at": "2026-09-21T18:22:58.460928+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:23:14.229982+00:00",
+      "correct": 4974,
+      "encoder_merges_performed": 1,
+      "id": 58,
+      "owner": "bo",
+      "record_id": "bo-0029",
+      "split": "validation",
+      "started_at": "2026-09-21T18:23:06.968253+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:23:21.248988+00:00",
+      "correct": 4416,
+      "encoder_merges_performed": 0,
+      "id": 59,
+      "owner": "bo",
+      "record_id": "bo-0029",
+      "split": "validation",
+      "started_at": "2026-09-21T18:23:14.245974+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:23:31.417113+00:00",
+      "correct": 4969,
+      "encoder_merges_performed": 1,
+      "id": 60,
+      "owner": "bo",
+      "record_id": "bo-0030",
+      "split": "validation",
+      "started_at": "2026-09-21T18:23:22.977251+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:23:38.696943+00:00",
+      "correct": 4504,
+      "encoder_merges_performed": 0,
+      "id": 61,
+      "owner": "bo",
+      "record_id": "bo-0030",
+      "split": "validation",
+      "started_at": "2026-09-21T18:23:31.433598+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:23:47.673793+00:00",
+      "correct": 4641,
+      "encoder_merges_performed": 1,
+      "id": 62,
+      "owner": "bo",
+      "record_id": "bo-0031",
+      "split": "validation",
+      "started_at": "2026-09-21T18:23:40.175803+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:23:54.851823+00:00",
+      "correct": 4822,
+      "encoder_merges_performed": 0,
+      "id": 63,
+      "owner": "bo",
+      "record_id": "bo-0031",
+      "split": "validation",
+      "started_at": "2026-09-21T18:23:47.712977+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:24:03.556686+00:00",
+      "correct": 4413,
+      "encoder_merges_performed": 1,
+      "id": 64,
+      "owner": "bo",
+      "record_id": "bo-0032",
+      "split": "validation",
+      "started_at": "2026-09-21T18:23:56.292581+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:24:10.854076+00:00",
+      "correct": 4826,
+      "encoder_merges_performed": 0,
+      "id": 65,
+      "owner": "bo",
+      "record_id": "bo-0032",
+      "split": "validation",
+      "started_at": "2026-09-21T18:24:03.587403+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:24:21.696991+00:00",
+      "correct": 4968,
+      "encoder_merges_performed": 1,
+      "id": 66,
+      "owner": "bo",
+      "record_id": "bo-0033",
+      "split": "validation",
+      "started_at": "2026-09-21T18:24:14.236243+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:24:28.413401+00:00",
+      "correct": 4634,
+      "encoder_merges_performed": 0,
+      "id": 67,
+      "owner": "bo",
+      "record_id": "bo-0033",
+      "split": "validation",
+      "started_at": "2026-09-21T18:24:21.740555+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:24:38.926780+00:00",
+      "correct": 4978,
+      "encoder_merges_performed": 1,
+      "id": 68,
+      "owner": "bo",
+      "record_id": "bo-0034",
+      "split": "validation",
+      "started_at": "2026-09-21T18:24:31.542553+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:24:45.997089+00:00",
+      "correct": 2725,
+      "encoder_merges_performed": 0,
+      "id": 69,
+      "owner": "bo",
+      "record_id": "bo-0034",
+      "split": "validation",
+      "started_at": "2026-09-21T18:24:38.934476+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:24:56.461974+00:00",
+      "correct": 4779,
+      "encoder_merges_performed": 1,
+      "id": 70,
+      "owner": "bo",
+      "record_id": "bo-0035",
+      "split": "validation",
+      "started_at": "2026-09-21T18:24:48.850155+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:25:03.676104+00:00",
+      "correct": 4804,
+      "encoder_merges_performed": 0,
+      "id": 71,
+      "owner": "bo",
+      "record_id": "bo-0035",
+      "split": "validation",
+      "started_at": "2026-09-21T18:24:56.479764+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:25:14.709240+00:00",
+      "correct": 4979,
+      "encoder_merges_performed": 1,
+      "id": 72,
+      "owner": "bo",
+      "record_id": "bo-0036",
+      "split": "validation",
+      "started_at": "2026-09-21T18:25:07.708809+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:25:21.430737+00:00",
+      "correct": 2467,
+      "encoder_merges_performed": 0,
+      "id": 73,
+      "owner": "bo",
+      "record_id": "bo-0036",
+      "split": "validation",
+      "started_at": "2026-09-21T18:25:14.718024+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:25:32.394000+00:00",
+      "correct": 4945,
+      "encoder_merges_performed": 1,
+      "id": 74,
+      "owner": "bo",
+      "record_id": "bo-0037",
+      "split": "validation",
+      "started_at": "2026-09-21T18:25:25.557880+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:25:39.109881+00:00",
+      "correct": 4709,
+      "encoder_merges_performed": 0,
+      "id": 75,
+      "owner": "bo",
+      "record_id": "bo-0037",
+      "split": "validation",
+      "started_at": "2026-09-21T18:25:32.438822+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:25:51.208597+00:00",
+      "correct": 4971,
+      "encoder_merges_performed": 1,
+      "id": 76,
+      "owner": "bo",
+      "record_id": "bo-0038",
+      "split": "validation",
+      "started_at": "2026-09-21T18:25:43.689978+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:25:58.424593+00:00",
+      "correct": 3412,
+      "encoder_merges_performed": 0,
+      "id": 77,
+      "owner": "bo",
+      "record_id": "bo-0038",
+      "split": "validation",
+      "started_at": "2026-09-21T18:25:51.216251+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:26:10.715189+00:00",
+      "correct": 4975,
+      "encoder_merges_performed": 1,
+      "id": 78,
+      "owner": "bo",
+      "record_id": "bo-0039",
+      "split": "validation",
+      "started_at": "2026-09-21T18:26:03.143019+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:26:17.898217+00:00",
+      "correct": 2808,
+      "encoder_merges_performed": 0,
+      "id": 79,
+      "owner": "bo",
+      "record_id": "bo-0039",
+      "split": "validation",
+      "started_at": "2026-09-21T18:26:10.755647+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:26:30.197892+00:00",
+      "correct": 4976,
+      "encoder_merges_performed": 1,
+      "id": 80,
+      "owner": "bo",
+      "record_id": "bo-0040",
+      "split": "validation",
+      "started_at": "2026-09-21T18:26:22.660814+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:26:37.285953+00:00",
+      "correct": 3944,
+      "encoder_merges_performed": 0,
+      "id": 81,
+      "owner": "bo",
+      "record_id": "bo-0040",
+      "split": "validation",
+      "started_at": "2026-09-21T18:26:30.214838+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:26:49.549597+00:00",
+      "correct": 4375,
+      "encoder_merges_performed": 1,
+      "id": 82,
+      "owner": "bo",
+      "record_id": "bo-0041",
+      "split": "validation",
+      "started_at": "2026-09-21T18:26:42.208399+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:26:56.539319+00:00",
+      "correct": 4826,
+      "encoder_merges_performed": 0,
+      "id": 83,
+      "owner": "bo",
+      "record_id": "bo-0041",
+      "split": "validation",
+      "started_at": "2026-09-21T18:26:49.566050+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:27:07.248749+00:00",
+      "correct": 4977,
+      "encoder_merges_performed": 1,
+      "id": 84,
+      "owner": "bo",
+      "record_id": "bo-0042",
+      "split": "validation",
+      "started_at": "2026-09-21T18:26:59.941766+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:27:14.304084+00:00",
+      "correct": 4114,
+      "encoder_merges_performed": 0,
+      "id": 85,
+      "owner": "bo",
+      "record_id": "bo-0042",
+      "split": "validation",
+      "started_at": "2026-09-21T18:27:07.255522+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:27:26.919872+00:00",
+      "correct": 4977,
+      "encoder_merges_performed": 1,
+      "id": 86,
+      "owner": "bo",
+      "record_id": "bo-0043",
+      "split": "validation",
+      "started_at": "2026-09-21T18:27:19.577969+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:27:33.688247+00:00",
+      "correct": 3570,
+      "encoder_merges_performed": 0,
+      "id": 87,
+      "owner": "bo",
+      "record_id": "bo-0043",
+      "split": "validation",
+      "started_at": "2026-09-21T18:27:26.936861+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:27:44.428114+00:00",
+      "correct": 4900,
+      "encoder_merges_performed": 1,
+      "id": 88,
+      "owner": "bo",
+      "record_id": "bo-0044",
+      "split": "validation",
+      "started_at": "2026-09-21T18:27:37.529740+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:27:51.292122+00:00",
+      "correct": 4768,
+      "encoder_merges_performed": 0,
+      "id": 89,
+      "owner": "bo",
+      "record_id": "bo-0044",
+      "split": "validation",
+      "started_at": "2026-09-21T18:27:44.436572+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:28:03.621035+00:00",
+      "correct": 4226,
+      "encoder_merges_performed": 1,
+      "id": 90,
+      "owner": "bo",
+      "record_id": "bo-0045",
+      "split": "validation",
+      "started_at": "2026-09-21T18:27:55.996732+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:28:10.769531+00:00",
+      "correct": 4826,
+      "encoder_merges_performed": 0,
+      "id": 91,
+      "owner": "bo",
+      "record_id": "bo-0045",
+      "split": "validation",
+      "started_at": "2026-09-21T18:28:03.649845+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:28:23.093064+00:00",
+      "correct": 4973,
+      "encoder_merges_performed": 1,
+      "id": 92,
+      "owner": "bo",
+      "record_id": "bo-0046",
+      "split": "validation",
+      "started_at": "2026-09-21T18:28:15.583448+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:28:30.123040+00:00",
+      "correct": 4527,
+      "encoder_merges_performed": 0,
+      "id": 93,
+      "owner": "bo",
+      "record_id": "bo-0046",
+      "split": "validation",
+      "started_at": "2026-09-21T18:28:23.110250+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:28:42.251079+00:00",
+      "correct": 4674,
+      "encoder_merges_performed": 1,
+      "id": 94,
+      "owner": "bo",
+      "record_id": "bo-0047",
+      "split": "validation",
+      "started_at": "2026-09-21T18:28:34.746783+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:28:49.496412+00:00",
+      "correct": 4816,
+      "encoder_merges_performed": 0,
+      "id": 95,
+      "owner": "bo",
+      "record_id": "bo-0047",
+      "split": "validation",
+      "started_at": "2026-09-21T18:28:42.268612+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:29:01.488698+00:00",
+      "correct": 4490,
+      "encoder_merges_performed": 1,
+      "id": 96,
+      "owner": "bo",
+      "record_id": "bo-0048",
+      "split": "validation",
+      "started_at": "2026-09-21T18:28:53.963214+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:29:08.736394+00:00",
+      "correct": 4825,
+      "encoder_merges_performed": 0,
+      "id": 97,
+      "owner": "bo",
+      "record_id": "bo-0048",
+      "split": "validation",
+      "started_at": "2026-09-21T18:29:01.498044+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:29:19.704325+00:00",
+      "correct": 4965,
+      "encoder_merges_performed": 1,
+      "id": 98,
+      "owner": "bo",
+      "record_id": "bo-0049",
+      "split": "validation",
+      "started_at": "2026-09-21T18:29:12.520606+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:29:26.529190+00:00",
+      "correct": 4418,
+      "encoder_merges_performed": 0,
+      "id": 99,
+      "owner": "bo",
+      "record_id": "bo-0049",
+      "split": "validation",
+      "started_at": "2026-09-21T18:29:19.713224+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:29:35.651397+00:00",
+      "correct": 4973,
+      "encoder_merges_performed": 1,
+      "id": 100,
+      "owner": "bo",
+      "record_id": "bo-0050",
+      "split": "validation",
+      "started_at": "2026-09-21T18:29:28.564921+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:29:42.517530+00:00",
+      "correct": 2324,
+      "encoder_merges_performed": 0,
+      "id": 101,
+      "owner": "bo",
+      "record_id": "bo-0050",
+      "split": "validation",
+      "started_at": "2026-09-21T18:29:35.658390+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:29:50.361086+00:00",
+      "correct": 4979,
+      "encoder_merges_performed": 1,
+      "id": 102,
+      "owner": "bo",
+      "record_id": "bo-0051",
+      "split": "validation",
+      "started_at": "2026-09-21T18:29:46.554563+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:29:53.857434+00:00",
+      "correct": 2855,
+      "encoder_merges_performed": 0,
+      "id": 103,
+      "owner": "bo",
+      "record_id": "bo-0051",
+      "split": "validation",
+      "started_at": "2026-09-21T18:29:50.379062+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:30:00.043094+00:00",
+      "correct": 4874,
+      "encoder_merges_performed": 1,
+      "id": 104,
+      "owner": "bo",
+      "record_id": "bo-0052",
+      "split": "validation",
+      "started_at": "2026-09-21T18:29:56.255867+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:30:03.502354+00:00",
+      "correct": 4785,
+      "encoder_merges_performed": 0,
+      "id": 105,
+      "owner": "bo",
+      "record_id": "bo-0052",
+      "split": "validation",
+      "started_at": "2026-09-21T18:30:00.051889+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:30:09.820138+00:00",
+      "correct": 4982,
+      "encoder_merges_performed": 1,
+      "id": 106,
+      "owner": "bo",
+      "record_id": "bo-0053",
+      "split": "validation",
+      "started_at": "2026-09-21T18:30:06.087224+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:30:13.375057+00:00",
+      "correct": 2215,
+      "encoder_merges_performed": 0,
+      "id": 107,
+      "owner": "bo",
+      "record_id": "bo-0053",
+      "split": "validation",
+      "started_at": "2026-09-21T18:30:09.861843+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:30:19.672300+00:00",
+      "correct": 4976,
+      "encoder_merges_performed": 1,
+      "id": 108,
+      "owner": "bo",
+      "record_id": "bo-0054",
+      "split": "validation",
+      "started_at": "2026-09-21T18:30:15.892520+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:30:23.135673+00:00",
+      "correct": 3765,
+      "encoder_merges_performed": 0,
+      "id": 109,
+      "owner": "bo",
+      "record_id": "bo-0054",
+      "split": "validation",
+      "started_at": "2026-09-21T18:30:19.681032+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:30:29.211528+00:00",
+      "correct": 4968,
+      "encoder_merges_performed": 1,
+      "id": 110,
+      "owner": "bo",
+      "record_id": "bo-0055",
+      "split": "validation",
+      "started_at": "2026-09-21T18:30:25.338090+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:30:32.756016+00:00",
+      "correct": 4612,
+      "encoder_merges_performed": 0,
+      "id": 111,
+      "owner": "bo",
+      "record_id": "bo-0055",
+      "split": "validation",
+      "started_at": "2026-09-21T18:30:29.230025+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:30:44.386077+00:00",
+      "correct": 4597,
+      "encoder_merges_performed": 1,
+      "id": 112,
+      "owner": "bo",
+      "record_id": "bo-0056",
+      "split": "validation",
+      "started_at": "2026-09-21T18:30:40.622060+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:30:47.840989+00:00",
+      "correct": 4818,
+      "encoder_merges_performed": 0,
+      "id": 113,
+      "owner": "bo",
+      "record_id": "bo-0056",
+      "split": "validation",
+      "started_at": "2026-09-21T18:30:44.394968+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:30:56.974073+00:00",
+      "correct": 4978,
+      "encoder_merges_performed": 1,
+      "id": 114,
+      "owner": "bo",
+      "record_id": "bo-0057",
+      "split": "validation",
+      "started_at": "2026-09-21T18:30:53.216345+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:31:00.903255+00:00",
+      "correct": 3934,
+      "encoder_merges_performed": 0,
+      "id": 115,
+      "owner": "bo",
+      "record_id": "bo-0057",
+      "split": "validation",
+      "started_at": "2026-09-21T18:30:56.981995+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:31:07.968407+00:00",
+      "correct": 4958,
+      "encoder_merges_performed": 1,
+      "id": 116,
+      "owner": "bo",
+      "record_id": "bo-0058",
+      "split": "validation",
+      "started_at": "2026-09-21T18:31:03.390578+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:31:12.102465+00:00",
+      "correct": 4663,
+      "encoder_merges_performed": 0,
+      "id": 117,
+      "owner": "bo",
+      "record_id": "bo-0058",
+      "split": "validation",
+      "started_at": "2026-09-21T18:31:08.002004+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:31:21.043710+00:00",
+      "correct": 4932,
+      "encoder_merges_performed": 1,
+      "id": 118,
+      "owner": "bo",
+      "record_id": "bo-0059",
+      "split": "validation",
+      "started_at": "2026-09-21T18:31:16.540436+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:31:24.659430+00:00",
+      "correct": 4726,
+      "encoder_merges_performed": 0,
+      "id": 119,
+      "owner": "bo",
+      "record_id": "bo-0059",
+      "split": "validation",
+      "started_at": "2026-09-21T18:31:21.053026+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 5000
+    },
+    {
+      "completed_at": "2026-09-21T18:31:31.706776+00:00",
+      "correct": 9863,
+      "encoder_merges_performed": 1,
+      "id": 120,
+      "owner": "bo",
+      "record_id": "shared-0002",
+      "split": "test",
+      "started_at": "2026-09-21T18:31:24.749839+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:31:48.361791+00:00",
+      "correct": 25181,
+      "encoder_merges_performed": 0,
+      "id": 121,
+      "owner": "bo",
+      "record_id": "shared-0002",
+      "split": "test",
+      "started_at": "2026-09-21T18:31:31.716522+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:31:55.509230+00:00",
+      "correct": 9950,
+      "encoder_merges_performed": 1,
+      "id": 122,
+      "owner": "bo",
+      "record_id": "shared-0004",
+      "split": "test",
+      "started_at": "2026-09-21T18:31:48.398590+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:32:12.033518+00:00",
+      "correct": 23309,
+      "encoder_merges_performed": 0,
+      "id": 123,
+      "owner": "bo",
+      "record_id": "shared-0004",
+      "split": "test",
+      "started_at": "2026-09-21T18:31:55.544379+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:32:18.953705+00:00",
+      "correct": 9757,
+      "encoder_merges_performed": 1,
+      "id": 124,
+      "owner": "bo",
+      "record_id": "bo-0004",
+      "split": "test",
+      "started_at": "2026-09-21T18:32:12.079585+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:32:35.204439+00:00",
+      "correct": 25315,
+      "encoder_merges_performed": 0,
+      "id": 125,
+      "owner": "bo",
+      "record_id": "bo-0004",
+      "split": "test",
+      "started_at": "2026-09-21T18:32:18.991025+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:32:42.126039+00:00",
+      "correct": 9700,
+      "encoder_merges_performed": 1,
+      "id": 126,
+      "owner": "bo",
+      "record_id": "bo-0007",
+      "split": "test",
+      "started_at": "2026-09-21T18:32:35.240896+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:32:58.402346+00:00",
+      "correct": 25346,
+      "encoder_merges_performed": 0,
+      "id": 127,
+      "owner": "bo",
+      "record_id": "bo-0007",
+      "split": "test",
+      "started_at": "2026-09-21T18:32:42.143961+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:33:05.259132+00:00",
+      "correct": 8643,
+      "encoder_merges_performed": 1,
+      "id": 128,
+      "owner": "bo",
+      "record_id": "bo-0010",
+      "split": "test",
+      "started_at": "2026-09-21T18:32:58.449728+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:33:21.445710+00:00",
+      "correct": 25384,
+      "encoder_merges_performed": 0,
+      "id": 129,
+      "owner": "bo",
+      "record_id": "bo-0010",
+      "split": "test",
+      "started_at": "2026-09-21T18:33:05.277968+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:33:28.294147+00:00",
+      "correct": 9933,
+      "encoder_merges_performed": 1,
+      "id": 130,
+      "owner": "bo",
+      "record_id": "bo-0014",
+      "split": "test",
+      "started_at": "2026-09-21T18:33:21.480423+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:33:44.470011+00:00",
+      "correct": 24369,
+      "encoder_merges_performed": 0,
+      "id": 131,
+      "owner": "bo",
+      "record_id": "bo-0014",
+      "split": "test",
+      "started_at": "2026-09-21T18:33:28.313912+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:33:51.303367+00:00",
+      "correct": 9221,
+      "encoder_merges_performed": 1,
+      "id": 132,
+      "owner": "bo",
+      "record_id": "bo-0019",
+      "split": "test",
+      "started_at": "2026-09-21T18:33:44.515577+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:34:08.541829+00:00",
+      "correct": 25390,
+      "encoder_merges_performed": 0,
+      "id": 133,
+      "owner": "bo",
+      "record_id": "bo-0019",
+      "split": "test",
+      "started_at": "2026-09-21T18:33:51.312760+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:34:15.461716+00:00",
+      "correct": 9952,
+      "encoder_merges_performed": 1,
+      "id": 134,
+      "owner": "bo",
+      "record_id": "bo-0020",
+      "split": "test",
+      "started_at": "2026-09-21T18:34:08.576737+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:34:31.466444+00:00",
+      "correct": 22385,
+      "encoder_merges_performed": 0,
+      "id": 135,
+      "owner": "bo",
+      "record_id": "bo-0020",
+      "split": "test",
+      "started_at": "2026-09-21T18:34:15.471708+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:34:38.304656+00:00",
+      "correct": 9909,
+      "encoder_merges_performed": 1,
+      "id": 136,
+      "owner": "bo",
+      "record_id": "bo-0025",
+      "split": "test",
+      "started_at": "2026-09-21T18:34:31.511951+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:34:54.573024+00:00",
+      "correct": 24856,
+      "encoder_merges_performed": 0,
+      "id": 137,
+      "owner": "bo",
+      "record_id": "bo-0025",
+      "split": "test",
+      "started_at": "2026-09-21T18:34:38.314818+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:35:01.350300+00:00",
+      "correct": 9531,
+      "encoder_merges_performed": 1,
+      "id": 138,
+      "owner": "bo",
+      "record_id": "bo-0026",
+      "split": "test",
+      "started_at": "2026-09-21T18:34:54.609045+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:35:17.517648+00:00",
+      "correct": 25375,
+      "encoder_merges_performed": 0,
+      "id": 139,
+      "owner": "bo",
+      "record_id": "bo-0026",
+      "split": "test",
+      "started_at": "2026-09-21T18:35:01.359648+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:35:24.403893+00:00",
+      "correct": 9961,
+      "encoder_merges_performed": 1,
+      "id": 140,
+      "owner": "bo",
+      "record_id": "bo-0028",
+      "split": "test",
+      "started_at": "2026-09-21T18:35:17.554522+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:35:40.682173+00:00",
+      "correct": 20924,
+      "encoder_merges_performed": 0,
+      "id": 141,
+      "owner": "bo",
+      "record_id": "bo-0028",
+      "split": "test",
+      "started_at": "2026-09-21T18:35:24.413781+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:35:47.734337+00:00",
+      "correct": 9941,
+      "encoder_merges_performed": 1,
+      "id": 142,
+      "owner": "bo",
+      "record_id": "bo-0029",
+      "split": "test",
+      "started_at": "2026-09-21T18:35:40.721548+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:36:04.035159+00:00",
+      "correct": 23799,
+      "encoder_merges_performed": 0,
+      "id": 143,
+      "owner": "bo",
+      "record_id": "bo-0029",
+      "split": "test",
+      "started_at": "2026-09-21T18:35:47.777834+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:36:11.036576+00:00",
+      "correct": 9383,
+      "encoder_merges_performed": 1,
+      "id": 144,
+      "owner": "bo",
+      "record_id": "bo-0031",
+      "split": "test",
+      "started_at": "2026-09-21T18:36:04.083458+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:36:28.271152+00:00",
+      "correct": 25388,
+      "encoder_merges_performed": 0,
+      "id": 145,
+      "owner": "bo",
+      "record_id": "bo-0031",
+      "split": "test",
+      "started_at": "2026-09-21T18:36:11.086795+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:36:38.332875+00:00",
+      "correct": 9924,
+      "encoder_merges_performed": 1,
+      "id": 146,
+      "owner": "bo",
+      "record_id": "bo-0033",
+      "split": "test",
+      "started_at": "2026-09-21T18:36:28.320564+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:36:59.301428+00:00",
+      "correct": 24642,
+      "encoder_merges_performed": 0,
+      "id": 147,
+      "owner": "bo",
+      "record_id": "bo-0033",
+      "split": "test",
+      "started_at": "2026-09-21T18:36:38.351653+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:37:06.204989+00:00",
+      "correct": 9640,
+      "encoder_merges_performed": 1,
+      "id": 148,
+      "owner": "bo",
+      "record_id": "bo-0035",
+      "split": "test",
+      "started_at": "2026-09-21T18:36:59.337876+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:37:23.897579+00:00",
+      "correct": 25355,
+      "encoder_merges_performed": 0,
+      "id": 149,
+      "owner": "bo",
+      "record_id": "bo-0035",
+      "split": "test",
+      "started_at": "2026-09-21T18:37:06.225325+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:37:34.520969+00:00",
+      "correct": 9894,
+      "encoder_merges_performed": 1,
+      "id": 150,
+      "owner": "bo",
+      "record_id": "bo-0037",
+      "split": "test",
+      "started_at": "2026-09-21T18:37:23.934848+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:38:01.075864+00:00",
+      "correct": 25003,
+      "encoder_merges_performed": 0,
+      "id": 151,
+      "owner": "bo",
+      "record_id": "bo-0037",
+      "split": "test",
+      "started_at": "2026-09-21T18:37:34.529405+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:38:12.227273+00:00",
+      "correct": 9833,
+      "encoder_merges_performed": 1,
+      "id": 152,
+      "owner": "bo",
+      "record_id": "bo-0044",
+      "split": "test",
+      "started_at": "2026-09-21T18:38:01.111449+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:38:32.066991+00:00",
+      "correct": 25235,
+      "encoder_merges_performed": 0,
+      "id": 153,
+      "owner": "bo",
+      "record_id": "bo-0044",
+      "split": "test",
+      "started_at": "2026-09-21T18:38:12.245728+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:38:39.056265+00:00",
+      "correct": 9438,
+      "encoder_merges_performed": 1,
+      "id": 154,
+      "owner": "bo",
+      "record_id": "bo-0047",
+      "split": "test",
+      "started_at": "2026-09-21T18:38:32.112250+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:38:55.432626+00:00",
+      "correct": 25386,
+      "encoder_merges_performed": 0,
+      "id": 155,
+      "owner": "bo",
+      "record_id": "bo-0047",
+      "split": "test",
+      "started_at": "2026-09-21T18:38:39.066144+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:39:02.323051+00:00",
+      "correct": 9791,
+      "encoder_merges_performed": 1,
+      "id": 156,
+      "owner": "bo",
+      "record_id": "bo-0052",
+      "split": "test",
+      "started_at": "2026-09-21T18:38:55.469590+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:39:20.144879+00:00",
+      "correct": 25294,
+      "encoder_merges_performed": 0,
+      "id": 157,
+      "owner": "bo",
+      "record_id": "bo-0052",
+      "split": "test",
+      "started_at": "2026-09-21T18:39:02.333005+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:39:30.074222+00:00",
+      "correct": 9970,
+      "encoder_merges_performed": 1,
+      "id": 158,
+      "owner": "bo",
+      "record_id": "bo-0053",
+      "split": "test",
+      "started_at": "2026-09-21T18:39:20.183492+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:39:54.226049+00:00",
+      "correct": 13074,
+      "encoder_merges_performed": 0,
+      "id": 159,
+      "owner": "bo",
+      "record_id": "bo-0053",
+      "split": "test",
+      "started_at": "2026-09-21T18:39:30.082645+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:40:04.399754+00:00",
+      "correct": 9911,
+      "encoder_merges_performed": 1,
+      "id": 160,
+      "owner": "bo",
+      "record_id": "bo-0058",
+      "split": "test",
+      "started_at": "2026-09-21T18:39:54.263082+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:40:28.890615+00:00",
+      "correct": 24767,
+      "encoder_merges_performed": 0,
+      "id": 161,
+      "owner": "bo",
+      "record_id": "bo-0058",
+      "split": "test",
+      "started_at": "2026-09-21T18:40:04.444404+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    },
+    {
+      "completed_at": "2026-09-21T18:40:39.344048+00:00",
+      "correct": 9879,
+      "encoder_merges_performed": 1,
+      "id": 162,
+      "owner": "bo",
+      "record_id": "bo-0059",
+      "split": "test",
+      "started_at": "2026-09-21T18:40:28.926385+00:00",
+      "status": "complete",
+      "task": "MNIST",
+      "total": 10000
+    },
+    {
+      "completed_at": "2026-09-21T18:41:04.266792+00:00",
+      "correct": 25091,
+      "encoder_merges_performed": 0,
+      "id": 163,
+      "owner": "bo",
+      "record_id": "bo-0059",
+      "split": "test",
+      "started_at": "2026-09-21T18:40:39.354988+00:00",
+      "status": "complete",
+      "task": "SVHN",
+      "total": 26032
+    }
+  ],
+  "configuration_id": "606fa5fe348e000a86357b4fce6c402b749e5ddc47cf13b97a7ada9f6a4808ea",
+  "frozen_final_ids": [
+    "shared-0002",
+    "shared-0004",
+    "bo-0004",
+    "bo-0007",
+    "bo-0010",
+    "bo-0014",
+    "bo-0019",
+    "bo-0020",
+    "bo-0025",
+    "bo-0026",
+    "bo-0028",
+    "bo-0029",
+    "bo-0031",
+    "bo-0033",
+    "bo-0035",
+    "bo-0037",
+    "bo-0044",
+    "bo-0047",
+    "bo-0052",
+    "bo-0053",
+    "bo-0058",
+    "bo-0059"
+  ],
+  "progress": [
+    {
+      "candidate_id": "shared-0000",
+      "complete_objective_vectors": 1,
+      "hypervolume": 0.07486752,
+      "logical_search_merges": 1,
+      "phase": "shared_initial",
+      "validation_task_evaluations": 2
+    },
+    {
+      "candidate_id": "shared-0001",
+      "complete_objective_vectors": 2,
+      "hypervolume": 0.26431392000000004,
+      "logical_search_merges": 2,
+      "phase": "shared_initial",
+      "validation_task_evaluations": 4
+    },
+    {
+      "candidate_id": "shared-0002",
+      "complete_objective_vectors": 3,
+      "hypervolume": 0.33768960000000003,
+      "logical_search_merges": 3,
+      "phase": "shared_initial",
+      "validation_task_evaluations": 6
+    },
+    {
+      "candidate_id": "shared-0003",
+      "complete_objective_vectors": 4,
+      "hypervolume": 0.34071120000000005,
+      "logical_search_merges": 4,
+      "phase": "shared_initial",
+      "validation_task_evaluations": 8
+    },
+    {
+      "candidate_id": "shared-0004",
+      "complete_objective_vectors": 5,
+      "hypervolume": 0.3427064,
+      "logical_search_merges": 5,
+      "phase": "shared_initial",
+      "validation_task_evaluations": 10
+    },
+    {
+      "candidate_id": "shared-0005",
+      "complete_objective_vectors": 6,
+      "hypervolume": 0.3427064,
+      "logical_search_merges": 6,
+      "phase": "shared_initial",
+      "validation_task_evaluations": 12
+    },
+    {
+      "candidate_id": "bo-0000",
+      "complete_objective_vectors": 7,
+      "hypervolume": 0.342971,
+      "logical_search_merges": 7,
+      "phase": "bo",
+      "validation_task_evaluations": 14
+    },
+    {
+      "candidate_id": "bo-0001",
+      "complete_objective_vectors": 8,
+      "hypervolume": 0.34310108,
+      "logical_search_merges": 8,
+      "phase": "bo",
+      "validation_task_evaluations": 16
+    },
+    {
+      "candidate_id": "bo-0002",
+      "complete_objective_vectors": 9,
+      "hypervolume": 0.34310948,
+      "logical_search_merges": 9,
+      "phase": "bo",
+      "validation_task_evaluations": 18
+    },
+    {
+      "candidate_id": "bo-0003",
+      "complete_objective_vectors": 10,
+      "hypervolume": 0.34325996000000003,
+      "logical_search_merges": 10,
+      "phase": "bo",
+      "validation_task_evaluations": 20
+    },
+    {
+      "candidate_id": "bo-0004",
+      "complete_objective_vectors": 11,
+      "hypervolume": 0.34420716,
+      "logical_search_merges": 11,
+      "phase": "bo",
+      "validation_task_evaluations": 22
+    },
+    {
+      "candidate_id": "bo-0005",
+      "complete_objective_vectors": 12,
+      "hypervolume": 0.34437516,
+      "logical_search_merges": 12,
+      "phase": "bo",
+      "validation_task_evaluations": 24
+    },
+    {
+      "candidate_id": "bo-0006",
+      "complete_objective_vectors": 13,
+      "hypervolume": 0.34437516,
+      "logical_search_merges": 13,
+      "phase": "bo",
+      "validation_task_evaluations": 26
+    },
+    {
+      "candidate_id": "bo-0007",
+      "complete_objective_vectors": 14,
+      "hypervolume": 0.34453308,
+      "logical_search_merges": 14,
+      "phase": "bo",
+      "validation_task_evaluations": 28
+    },
+    {
+      "candidate_id": "bo-0008",
+      "complete_objective_vectors": 15,
+      "hypervolume": 0.34453556,
+      "logical_search_merges": 15,
+      "phase": "bo",
+      "validation_task_evaluations": 30
+    },
+    {
+      "candidate_id": "bo-0009",
+      "complete_objective_vectors": 16,
+      "hypervolume": 0.34484616,
+      "logical_search_merges": 16,
+      "phase": "bo",
+      "validation_task_evaluations": 32
+    },
+    {
+      "candidate_id": "bo-0010",
+      "complete_objective_vectors": 17,
+      "hypervolume": 0.34484964,
+      "logical_search_merges": 17,
+      "phase": "bo",
+      "validation_task_evaluations": 34
+    },
+    {
+      "candidate_id": "bo-0011",
+      "complete_objective_vectors": 18,
+      "hypervolume": 0.34485372,
+      "logical_search_merges": 18,
+      "phase": "bo",
+      "validation_task_evaluations": 36
+    },
+    {
+      "candidate_id": "bo-0012",
+      "complete_objective_vectors": 19,
+      "hypervolume": 0.3448614,
+      "logical_search_merges": 19,
+      "phase": "bo",
+      "validation_task_evaluations": 38
+    },
+    {
+      "candidate_id": "bo-0013",
+      "complete_objective_vectors": 20,
+      "hypervolume": 0.3448614,
+      "logical_search_merges": 20,
+      "phase": "bo",
+      "validation_task_evaluations": 40
+    },
+    {
+      "candidate_id": "bo-0014",
+      "complete_objective_vectors": 21,
+      "hypervolume": 0.34499315999999997,
+      "logical_search_merges": 21,
+      "phase": "bo",
+      "validation_task_evaluations": 42
+    },
+    {
+      "candidate_id": "bo-0015",
+      "complete_objective_vectors": 22,
+      "hypervolume": 0.34499315999999997,
+      "logical_search_merges": 22,
+      "phase": "bo",
+      "validation_task_evaluations": 44
+    },
+    {
+      "candidate_id": "bo-0016",
+      "complete_objective_vectors": 23,
+      "hypervolume": 0.34499315999999997,
+      "logical_search_merges": 23,
+      "phase": "bo",
+      "validation_task_evaluations": 46
+    },
+    {
+      "candidate_id": "bo-0017",
+      "complete_objective_vectors": 24,
+      "hypervolume": 0.34499315999999997,
+      "logical_search_merges": 24,
+      "phase": "bo",
+      "validation_task_evaluations": 48
+    },
+    {
+      "candidate_id": "bo-0018",
+      "complete_objective_vectors": 25,
+      "hypervolume": 0.34507148,
+      "logical_search_merges": 25,
+      "phase": "bo",
+      "validation_task_evaluations": 50
+    },
+    {
+      "candidate_id": "bo-0019",
+      "complete_objective_vectors": 26,
+      "hypervolume": 0.34510095999999996,
+      "logical_search_merges": 26,
+      "phase": "bo",
+      "validation_task_evaluations": 52
+    },
+    {
+      "candidate_id": "bo-0020",
+      "complete_objective_vectors": 27,
+      "hypervolume": 0.34512499999999996,
+      "logical_search_merges": 27,
+      "phase": "bo",
+      "validation_task_evaluations": 54
+    },
+    {
+      "candidate_id": "bo-0021",
+      "complete_objective_vectors": 28,
+      "hypervolume": 0.34512499999999996,
+      "logical_search_merges": 28,
+      "phase": "bo",
+      "validation_task_evaluations": 56
+    },
+    {
+      "candidate_id": "bo-0022",
+      "complete_objective_vectors": 29,
+      "hypervolume": 0.34512499999999996,
+      "logical_search_merges": 29,
+      "phase": "bo",
+      "validation_task_evaluations": 58
+    },
+    {
+      "candidate_id": "bo-0023",
+      "complete_objective_vectors": 30,
+      "hypervolume": 0.34514875999999994,
+      "logical_search_merges": 30,
+      "phase": "bo",
+      "validation_task_evaluations": 60
+    },
+    {
+      "candidate_id": "bo-0024",
+      "complete_objective_vectors": 31,
+      "hypervolume": 0.34514875999999994,
+      "logical_search_merges": 31,
+      "phase": "bo",
+      "validation_task_evaluations": 62
+    },
+    {
+      "candidate_id": "bo-0025",
+      "complete_objective_vectors": 32,
+      "hypervolume": 0.34519339999999993,
+      "logical_search_merges": 32,
+      "phase": "bo",
+      "validation_task_evaluations": 64
+    },
+    {
+      "candidate_id": "bo-0026",
+      "complete_objective_vectors": 33,
+      "hypervolume": 0.34523135999999993,
+      "logical_search_merges": 33,
+      "phase": "bo",
+      "validation_task_evaluations": 66
+    },
+    {
+      "candidate_id": "bo-0027",
+      "complete_objective_vectors": 34,
+      "hypervolume": 0.34523135999999993,
+      "logical_search_merges": 34,
+      "phase": "bo",
+      "validation_task_evaluations": 68
+    },
+    {
+      "candidate_id": "bo-0028",
+      "complete_objective_vectors": 35,
+      "hypervolume": 0.3453904399999999,
+      "logical_search_merges": 35,
+      "phase": "bo",
+      "validation_task_evaluations": 70
+    },
+    {
+      "candidate_id": "bo-0029",
+      "complete_objective_vectors": 36,
+      "hypervolume": 0.3453939599999999,
+      "logical_search_merges": 36,
+      "phase": "bo",
+      "validation_task_evaluations": 72
+    },
+    {
+      "candidate_id": "bo-0030",
+      "complete_objective_vectors": 37,
+      "hypervolume": 0.3453939599999999,
+      "logical_search_merges": 37,
+      "phase": "bo",
+      "validation_task_evaluations": 74
+    },
+    {
+      "candidate_id": "bo-0031",
+      "complete_objective_vectors": 38,
+      "hypervolume": 0.34543663999999985,
+      "logical_search_merges": 38,
+      "phase": "bo",
+      "validation_task_evaluations": 76
+    },
+    {
+      "candidate_id": "bo-0032",
+      "complete_objective_vectors": 39,
+      "hypervolume": 0.34543663999999985,
+      "logical_search_merges": 39,
+      "phase": "bo",
+      "validation_task_evaluations": 78
+    },
+    {
+      "candidate_id": "bo-0033",
+      "complete_objective_vectors": 40,
+      "hypervolume": 0.34546655999999987,
+      "logical_search_merges": 40,
+      "phase": "bo",
+      "validation_task_evaluations": 80
+    },
+    {
+      "candidate_id": "bo-0034",
+      "complete_objective_vectors": 41,
+      "hypervolume": 0.34546655999999987,
+      "logical_search_merges": 41,
+      "phase": "bo",
+      "validation_task_evaluations": 82
+    },
+    {
+      "candidate_id": "bo-0035",
+      "complete_objective_vectors": 42,
+      "hypervolume": 0.3454797199999999,
+      "logical_search_merges": 42,
+      "phase": "bo",
+      "validation_task_evaluations": 84
+    },
+    {
+      "candidate_id": "bo-0036",
+      "complete_objective_vectors": 43,
+      "hypervolume": 0.3454797199999999,
+      "logical_search_merges": 43,
+      "phase": "bo",
+      "validation_task_evaluations": 86
+    },
+    {
+      "candidate_id": "bo-0037",
+      "complete_objective_vectors": 44,
+      "hypervolume": 0.34549595999999994,
+      "logical_search_merges": 44,
+      "phase": "bo",
+      "validation_task_evaluations": 88
+    },
+    {
+      "candidate_id": "bo-0038",
+      "complete_objective_vectors": 45,
+      "hypervolume": 0.34549595999999994,
+      "logical_search_merges": 45,
+      "phase": "bo",
+      "validation_task_evaluations": 90
+    },
+    {
+      "candidate_id": "bo-0039",
+      "complete_objective_vectors": 46,
+      "hypervolume": 0.34549595999999994,
+      "logical_search_merges": 46,
+      "phase": "bo",
+      "validation_task_evaluations": 92
+    },
+    {
+      "candidate_id": "bo-0040",
+      "complete_objective_vectors": 47,
+      "hypervolume": 0.34549595999999994,
+      "logical_search_merges": 47,
+      "phase": "bo",
+      "validation_task_evaluations": 94
+    },
+    {
+      "candidate_id": "bo-0041",
+      "complete_objective_vectors": 48,
+      "hypervolume": 0.34549595999999994,
+      "logical_search_merges": 48,
+      "phase": "bo",
+      "validation_task_evaluations": 96
+    },
+    {
+      "candidate_id": "bo-0042",
+      "complete_objective_vectors": 49,
+      "hypervolume": 0.34549595999999994,
+      "logical_search_merges": 49,
+      "phase": "bo",
+      "validation_task_evaluations": 98
+    },
+    {
+      "candidate_id": "bo-0043",
+      "complete_objective_vectors": 50,
+      "hypervolume": 0.34549595999999994,
+      "logical_search_merges": 50,
+      "phase": "bo",
+      "validation_task_evaluations": 100
+    },
+    {
+      "candidate_id": "bo-0044",
+      "complete_objective_vectors": 51,
+      "hypervolume": 0.34550675999999997,
+      "logical_search_merges": 51,
+      "phase": "bo",
+      "validation_task_evaluations": 102
+    },
+    {
+      "candidate_id": "bo-0045",
+      "complete_objective_vectors": 52,
+      "hypervolume": 0.34550675999999997,
+      "logical_search_merges": 52,
+      "phase": "bo",
+      "validation_task_evaluations": 104
+    },
+    {
+      "candidate_id": "bo-0046",
+      "complete_objective_vectors": 53,
+      "hypervolume": 0.34550675999999997,
+      "logical_search_merges": 53,
+      "phase": "bo",
+      "validation_task_evaluations": 106
+    },
+    {
+      "candidate_id": "bo-0047",
+      "complete_objective_vectors": 54,
+      "hypervolume": 0.34551335999999994,
+      "logical_search_merges": 54,
+      "phase": "bo",
+      "validation_task_evaluations": 108
+    },
+    {
+      "candidate_id": "bo-0048",
+      "complete_objective_vectors": 55,
+      "hypervolume": 0.34551335999999994,
+      "logical_search_merges": 55,
+      "phase": "bo",
+      "validation_task_evaluations": 110
+    },
+    {
+      "candidate_id": "bo-0049",
+      "complete_objective_vectors": 56,
+      "hypervolume": 0.34551335999999994,
+      "logical_search_merges": 56,
+      "phase": "bo",
+      "validation_task_evaluations": 112
+    },
+    {
+      "candidate_id": "bo-0050",
+      "complete_objective_vectors": 57,
+      "hypervolume": 0.34551335999999994,
+      "logical_search_merges": 57,
+      "phase": "bo",
+      "validation_task_evaluations": 114
+    },
+    {
+      "candidate_id": "bo-0051",
+      "complete_objective_vectors": 58,
+      "hypervolume": 0.34551335999999994,
+      "logical_search_merges": 58,
+      "phase": "bo",
+      "validation_task_evaluations": 116
+    },
+    {
+      "candidate_id": "bo-0052",
+      "complete_objective_vectors": 59,
+      "hypervolume": 0.34552831999999994,
+      "logical_search_merges": 59,
+      "phase": "bo",
+      "validation_task_evaluations": 118
+    },
+    {
+      "candidate_id": "bo-0053",
+      "complete_objective_vectors": 60,
+      "hypervolume": 0.3455585199999999,
+      "logical_search_merges": 60,
+      "phase": "bo",
+      "validation_task_evaluations": 120
+    },
+    {
+      "candidate_id": "bo-0054",
+      "complete_objective_vectors": 61,
+      "hypervolume": 0.3455585199999999,
+      "logical_search_merges": 61,
+      "phase": "bo",
+      "validation_task_evaluations": 122
+    },
+    {
+      "candidate_id": "bo-0055",
+      "complete_objective_vectors": 62,
+      "hypervolume": 0.3455585199999999,
+      "logical_search_merges": 62,
+      "phase": "bo",
+      "validation_task_evaluations": 124
+    },
+    {
+      "candidate_id": "bo-0056",
+      "complete_objective_vectors": 63,
+      "hypervolume": 0.3455585199999999,
+      "logical_search_merges": 63,
+      "phase": "bo",
+      "validation_task_evaluations": 126
+    },
+    {
+      "candidate_id": "bo-0057",
+      "complete_objective_vectors": 64,
+      "hypervolume": 0.3455585199999999,
+      "logical_search_merges": 64,
+      "phase": "bo",
+      "validation_task_evaluations": 128
+    },
+    {
+      "candidate_id": "bo-0058",
+      "complete_objective_vectors": 65,
+      "hypervolume": 0.3455596799999999,
+      "logical_search_merges": 65,
+      "phase": "bo",
+      "validation_task_evaluations": 130
+    },
+    {
+      "candidate_id": "bo-0059",
+      "complete_objective_vectors": 66,
+      "hypervolume": 0.34556083999999987,
+      "logical_search_merges": 66,
+      "phase": "bo",
+      "validation_task_evaluations": 132
+    }
+  ],
+  "records": [
+    {
+      "coefficient_key": "4b235c67aa692fe5f58600f10d3c946de74f89b9ba16b26597170032c322ed5c",
+      "coefficients": [
+        1.0,
+        0.0
+      ],
+      "id": "shared-0000",
+      "measurement_origin": "shared/state.json",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.996,
+            "completed_at": "2026-09-21T18:17:56.652112+00:00",
+            "correct": 4980,
+            "encoder_merges_performed": 1,
+            "seconds": 3.673273974098265,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:17:52.978830+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.4376,
+            "completed_at": "2026-09-21T18:18:00.092268+00:00",
+            "correct": 2188,
+            "encoder_merges_performed": 0,
+            "seconds": 3.4207160470541567,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:17:56.671543+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "shared_initial",
+      "proposal": {},
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "be9a17d821690b9fdf2006eaa7812444d8d5b41b52f3d77971d2e8ba981f1edb",
+      "coefficients": [
+        0.0,
+        1.0
+      ],
+      "id": "shared-0001",
+      "measurement_origin": "shared/state.json",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.8406,
+            "completed_at": "2026-09-21T18:18:03.868155+00:00",
+            "correct": 4203,
+            "encoder_merges_performed": 1,
+            "seconds": 3.7648572109173983,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:18:00.103288+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9656,
+            "completed_at": "2026-09-21T18:18:07.311575+00:00",
+            "correct": 4828,
+            "encoder_merges_performed": 0,
+            "seconds": 3.43339986493811,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:18:03.878167+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "shared_initial",
+      "proposal": {},
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "e9e97a65f171173dfd152a5db34355a626436970628da6b4f6de6672c9f8def6",
+      "coefficients": [
+        0.42158690094947815,
+        0.8337422013282776
+      ],
+      "id": "shared-0002",
+      "measurement_origin": "shared/state.json",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.9863,
+            "completed_at": "2026-09-21T18:31:31.705265+00:00",
+            "correct": 9863,
+            "encoder_merges_performed": 1,
+            "seconds": 6.948700611013919,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:31:24.756558+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.9673094652735095,
+            "completed_at": "2026-09-21T18:31:48.356772+00:00",
+            "correct": 25181,
+            "encoder_merges_performed": 0,
+            "seconds": 16.633441667072475,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:31:31.723322+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9838,
+            "completed_at": "2026-09-21T18:18:11.206106+00:00",
+            "correct": 4919,
+            "encoder_merges_performed": 1,
+            "seconds": 3.884038613876328,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:18:07.322059+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.95,
+            "completed_at": "2026-09-21T18:18:14.627147+00:00",
+            "correct": 4750,
+            "encoder_merges_performed": 0,
+            "seconds": 3.410218568984419,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:18:11.216921+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "shared_initial",
+      "proposal": {},
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "0aef495dce4a7f8e695578265c196a15a22e6316b8d3562e1c1c743d813babfc",
+      "coefficients": [
+        0.7876116633415222,
+        0.2934079170227051
+      ],
+      "id": "shared-0003",
+      "measurement_origin": "shared/state.json",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9958,
+            "completed_at": "2026-09-21T18:18:18.403280+00:00",
+            "correct": 4979,
+            "encoder_merges_performed": 1,
+            "seconds": 3.7678031558170915,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:18:14.635469+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.6894,
+            "completed_at": "2026-09-21T18:18:21.813781+00:00",
+            "correct": 3447,
+            "encoder_merges_performed": 0,
+            "seconds": 3.3915633249562234,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:18:18.422209+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "shared_initial",
+      "proposal": {},
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "f0e5f34d3391058f8cdba36d4efe0ae0a9a70d23fe4c5729e0c79b3c488635c9",
+      "coefficients": [
+        0.7246204614639282,
+        0.5782369375228882
+      ],
+      "id": "shared-0004",
+      "measurement_origin": "shared/state.json",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.995,
+            "completed_at": "2026-09-21T18:31:55.507669+00:00",
+            "correct": 9950,
+            "encoder_merges_performed": 1,
+            "seconds": 7.101615241030231,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:31:48.406045+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.8953979717271051,
+            "completed_at": "2026-09-21T18:32:12.029518+00:00",
+            "correct": 23309,
+            "encoder_merges_performed": 0,
+            "seconds": 16.478266480844468,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:31:55.551243+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9954,
+            "completed_at": "2026-09-21T18:18:25.596423+00:00",
+            "correct": 4977,
+            "encoder_merges_performed": 1,
+            "seconds": 3.7723991458769888,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:18:21.824017+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.8614,
+            "completed_at": "2026-09-21T18:18:29.133668+00:00",
+            "correct": 4307,
+            "encoder_merges_performed": 0,
+            "seconds": 3.526995118940249,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:18:25.606664+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "shared_initial",
+      "proposal": {},
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "2191e999f8c1540541ff92da400388409d87bada406023a2928bc1f80a766089",
+      "coefficients": [
+        0.1086013987660408,
+        0.04070645570755005
+      ],
+      "id": "shared-0005",
+      "measurement_origin": "shared/state.json",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.8048,
+            "completed_at": "2026-09-21T18:18:33.079709+00:00",
+            "correct": 4024,
+            "encoder_merges_performed": 1,
+            "seconds": 3.927297247108072,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:18:29.152404+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.4202,
+            "completed_at": "2026-09-21T18:18:36.555547+00:00",
+            "correct": 2101,
+            "encoder_merges_performed": 0,
+            "seconds": 3.4567437830846757,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:18:33.098795+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "shared_initial",
+      "proposal": {},
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "f2c48bf1aa663196c22266c6a2197e3eb0d0b6720f2db8678953cf618c2b9117",
+      "coefficients": [
+        1.0,
+        1.0
+      ],
+      "id": "bo-0000",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9928,
+            "completed_at": "2026-09-21T18:18:41.668990+00:00",
+            "correct": 4964,
+            "encoder_merges_performed": 1,
+            "seconds": 3.7855343939736485,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:18:37.883446+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.8908,
+            "completed_at": "2026-09-21T18:18:45.201760+00:00",
+            "correct": 4454,
+            "encoder_merges_performed": 0,
+            "seconds": 3.4965613840613514,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:18:41.705190+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 3670652958
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "8274c9750057fcf9ff2eda577af62639505233b64c919d37528b7a1ff604dd74",
+      "coefficients": [
+        0.5527692509363089,
+        0.9449024369825009
+      ],
+      "id": "bo-0001",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9862,
+            "completed_at": "2026-09-21T18:18:50.369527+00:00",
+            "correct": 4931,
+            "encoder_merges_performed": 1,
+            "seconds": 3.8194615580141544,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:18:46.550056+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.945,
+            "completed_at": "2026-09-21T18:18:53.851776+00:00",
+            "correct": 4725,
+            "encoder_merges_performed": 0,
+            "seconds": 3.4391460800543427,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:18:50.412618+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 2737840382
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "d6859dc77861589b1a91d16e3f3b067328cd0ff809985e229f67a867cb42f2ad",
+      "coefficients": [
+        0.8849812388895555,
+        0.7484310637346401
+      ],
+      "id": "bo-0002",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9948,
+            "completed_at": "2026-09-21T18:18:58.861230+00:00",
+            "correct": 4974,
+            "encoder_merges_performed": 1,
+            "seconds": 3.824979478958994,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:18:55.036242+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.8656,
+            "completed_at": "2026-09-21T18:19:02.354191+00:00",
+            "correct": 4328,
+            "encoder_merges_performed": 0,
+            "seconds": 3.472358863102272,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:18:58.881823+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 1476405738
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "2fa7cfce07067acdcfffd175a487e116928e95524540e8858a818f530ee0b8b9",
+      "coefficients": [
+        0.0,
+        0.8193395274587898
+      ],
+      "id": "bo-0003",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.852,
+            "completed_at": "2026-09-21T18:19:07.045230+00:00",
+            "correct": 4260,
+            "encoder_merges_performed": 1,
+            "seconds": 3.7022009170614183,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:19:03.343018+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9632,
+            "completed_at": "2026-09-21T18:19:10.492100+00:00",
+            "correct": 4816,
+            "encoder_merges_performed": 0,
+            "seconds": 3.436971321934834,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:19:07.055119+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 1579865009
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "0454474ca85002158bc4172175c5c193b5563c63f31a7508705aaf253cdad736",
+      "coefficients": [
+        0.3607619131919255,
+        1.0
+      ],
+      "id": "bo-0004",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.9757,
+            "completed_at": "2026-09-21T18:32:18.951946+00:00",
+            "correct": 9757,
+            "encoder_merges_performed": 1,
+            "seconds": 6.864413528004661,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:32:12.087524+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.9724569760295021,
+            "completed_at": "2026-09-21T18:32:35.199426+00:00",
+            "correct": 25315,
+            "encoder_merges_performed": 0,
+            "seconds": 16.2016945858486,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:32:18.997722+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9704,
+            "completed_at": "2026-09-21T18:19:15.484918+00:00",
+            "correct": 4852,
+            "encoder_merges_performed": 1,
+            "seconds": 3.849885222967714,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:19:11.635025+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.958,
+            "completed_at": "2026-09-21T18:19:19.009815+00:00",
+            "correct": 4790,
+            "encoder_merges_performed": 0,
+            "seconds": 3.4843526089098305,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:19:15.525449+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 3769784494
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "e7239caec18101a8dafda9f30da4e60be26d75d359eae3a7f6b1ed5c0b93d622",
+      "coefficients": [
+        0.7568912440255029,
+        1.0
+      ],
+      "id": "bo-0005",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9904,
+            "completed_at": "2026-09-21T18:19:23.999344+00:00",
+            "correct": 4952,
+            "encoder_merges_performed": 1,
+            "seconds": 3.860105104977265,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:19:20.139229+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9308,
+            "completed_at": "2026-09-21T18:19:27.476403+00:00",
+            "correct": 4654,
+            "encoder_merges_performed": 0,
+            "seconds": 3.4354214819613844,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:19:24.040974+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 477351130
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "e6c1f0559832a889ab0f79f686ca5e393fb0ed32248158a9586818c961098f4b",
+      "coefficients": [
+        1.0,
+        0.46037194861274877
+      ],
+      "id": "bo-0006",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.995,
+            "completed_at": "2026-09-21T18:19:32.488888+00:00",
+            "correct": 4975,
+            "encoder_merges_performed": 1,
+            "seconds": 3.8411337570287287,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:19:28.647747+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.714,
+            "completed_at": "2026-09-21T18:19:35.974429+00:00",
+            "correct": 3570,
+            "encoder_merges_performed": 0,
+            "seconds": 3.4683848989661783,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:19:32.506033+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 3638853
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "dbea48066ed9eaefa6a511628fc0135dcc10de1ebf5bcd035b04ab8b71e87157",
+      "coefficients": [
+        0.2623822222585734,
+        0.8898450243013781
+      ],
+      "id": "bo-0007",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.97,
+            "completed_at": "2026-09-21T18:32:42.124479+00:00",
+            "correct": 9700,
+            "encoder_merges_performed": 1,
+            "seconds": 6.874366812873632,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:32:35.250103+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.9736478180700676,
+            "completed_at": "2026-09-21T18:32:58.397750+00:00",
+            "correct": 25346,
+            "encoder_merges_performed": 0,
+            "seconds": 16.24694374902174,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:32:42.150796+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9648,
+            "completed_at": "2026-09-21T18:19:41.241190+00:00",
+            "correct": 4824,
+            "encoder_merges_performed": 1,
+            "seconds": 3.792409566929564,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:19:37.448772+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9594,
+            "completed_at": "2026-09-21T18:19:44.756139+00:00",
+            "correct": 4797,
+            "encoder_merges_performed": 0,
+            "seconds": 3.4811577410437167,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:19:41.274966+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 1535248646
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "17ffe26708fd4cdfbda00d685db92bb14d9d0631fe01f20dcfedc482b448bb6f",
+      "coefficients": [
+        0.8915030825329721,
+        0.36213173168693286
+      ],
+      "id": "bo-0008",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9958,
+            "completed_at": "2026-09-21T18:19:49.852443+00:00",
+            "correct": 4979,
+            "encoder_merges_performed": 1,
+            "seconds": 3.8149303630925715,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:19:46.037505+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.6956,
+            "completed_at": "2026-09-21T18:19:53.289010+00:00",
+            "correct": 3478,
+            "encoder_merges_performed": 0,
+            "seconds": 3.393328688805923,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:19:49.895674+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 2544224547
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "3689e0a88a06c4ef496b11e9ded194432fb34ef32696f81b0317d1540b325403",
+      "coefficients": [
+        0.07768835096730985,
+        0.9042884897296729
+      ],
+      "id": "bo-0009",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9038,
+            "completed_at": "2026-09-21T18:19:58.419908+00:00",
+            "correct": 4519,
+            "encoder_merges_performed": 1,
+            "seconds": 3.849074714118615,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:19:54.570825+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.965,
+            "completed_at": "2026-09-21T18:20:01.932152+00:00",
+            "correct": 4825,
+            "encoder_merges_performed": 0,
+            "seconds": 3.4757091749925166,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:19:58.456434+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 1091850049
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "a083f225c7c872b5e6c21b759ab6e9fd8691428a036d5f3dfc53f0e13482e3f0",
+      "coefficients": [
+        0.0,
+        0.9154206350724159
+      ],
+      "id": "bo-0010",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.8643,
+            "completed_at": "2026-09-21T18:33:05.257614+00:00",
+            "correct": 8643,
+            "encoder_merges_performed": 1,
+            "seconds": 6.800766258034855,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:32:58.456840+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.9751075599262446,
+            "completed_at": "2026-09-21T18:33:21.440813+00:00",
+            "correct": 25384,
+            "encoder_merges_performed": 0,
+            "seconds": 16.15450517903082,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:33:05.286300+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.8464,
+            "completed_at": "2026-09-21T18:20:06.788124+00:00",
+            "correct": 4232,
+            "encoder_merges_performed": 1,
+            "seconds": 3.6723102920223027,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:20:03.115802+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9656,
+            "completed_at": "2026-09-21T18:20:10.273627+00:00",
+            "correct": 4828,
+            "encoder_merges_performed": 0,
+            "seconds": 3.47049005003646,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:20:06.803128+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 4246201119
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "a5db08ad9d98a9b3e3d76458ed413fd290ca0c0ce1c68917e624edb58a55db69",
+      "coefficients": [
+        0.8580275176560916,
+        0.011807552237020874
+      ],
+      "id": "bo-0011",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.996,
+            "completed_at": "2026-09-21T18:20:15.385567+00:00",
+            "correct": 4980,
+            "encoder_merges_performed": 1,
+            "seconds": 3.840173600008711,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:20:11.545385+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.458,
+            "completed_at": "2026-09-21T18:20:18.870033+00:00",
+            "correct": 2290,
+            "encoder_merges_performed": 0,
+            "seconds": 3.449184386059642,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:20:15.420836+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 130104938
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "b860631b6af24669012cd7d8522d152dcf8e3cb90f07f0b07caa93450d9fadaf",
+      "coefficients": [
+        0.570600422378017,
+        0.47859308132309336
+      ],
+      "id": "bo-0012",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9944,
+            "completed_at": "2026-09-21T18:20:24.085291+00:00",
+            "correct": 4972,
+            "encoder_merges_performed": 1,
+            "seconds": 3.859752368880436,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:20:20.225531+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.8704,
+            "completed_at": "2026-09-21T18:20:27.580279+00:00",
+            "correct": 4352,
+            "encoder_merges_performed": 0,
+            "seconds": 3.4552377259824425,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:20:24.125033+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 2598263376
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "ff8994035ec3dee6bd165b735eb45db5fd58e4afd80cd48bd0c4a5766ed91fdc",
+      "coefficients": [
+        0.13679556228572357,
+        0.686963828937108
+      ],
+      "id": "bo-0013",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9408,
+            "completed_at": "2026-09-21T18:20:32.758621+00:00",
+            "correct": 4704,
+            "encoder_merges_performed": 1,
+            "seconds": 3.799448279198259,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:20:28.959161+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9552,
+            "completed_at": "2026-09-21T18:20:36.300437+00:00",
+            "correct": 4776,
+            "encoder_merges_performed": 0,
+            "seconds": 3.5020855378825217,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:20:32.798338+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 1337498325
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "05407af4c55a3f058c78a50dc639f67065f0f649039ba5e3ced332b692720413",
+      "coefficients": [
+        0.6214181609901607,
+        0.6795265117554654
+      ],
+      "id": "bo-0014",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.9933,
+            "completed_at": "2026-09-21T18:33:28.291463+00:00",
+            "correct": 9933,
+            "encoder_merges_performed": 1,
+            "seconds": 6.803674797061831,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:33:21.487776+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.9361170866625691,
+            "completed_at": "2026-09-21T18:33:44.464646+00:00",
+            "correct": 24369,
+            "encoder_merges_performed": 0,
+            "seconds": 16.142976722912863,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:33:28.321659+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9946,
+            "completed_at": "2026-09-21T18:20:41.602726+00:00",
+            "correct": 4973,
+            "encoder_merges_performed": 1,
+            "seconds": 3.906032884027809,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:20:37.696684+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9132,
+            "completed_at": "2026-09-21T18:20:45.047657+00:00",
+            "correct": 4566,
+            "encoder_merges_performed": 0,
+            "seconds": 3.43295267294161,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:20:41.614695+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 3826915766
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "63de0b96796fd8473fded03834759e793e87ccdd2c58056a8572fbd92e833cdd",
+      "coefficients": [
+        0.9087451952923127,
+        1.0
+      ],
+      "id": "bo-0015",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.992,
+            "completed_at": "2026-09-21T18:20:50.409934+00:00",
+            "correct": 4960,
+            "encoder_merges_performed": 1,
+            "seconds": 3.836514151887968,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:20:46.573410+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9084,
+            "completed_at": "2026-09-21T18:20:53.889680+00:00",
+            "correct": 4542,
+            "encoder_merges_performed": 0,
+            "seconds": 3.438775810878724,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:20:50.450895+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 1816022577
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "39aeeb14d7d9c641a8dccd71bd6368b2b6ccb632f7287d19273693820c450a14",
+      "coefficients": [
+        1.0,
+        0.7695366108937158
+      ],
+      "id": "bo-0016",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9948,
+            "completed_at": "2026-09-21T18:20:59.260640+00:00",
+            "correct": 4974,
+            "encoder_merges_performed": 1,
+            "seconds": 3.882636922877282,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:20:55.377993+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.84,
+            "completed_at": "2026-09-21T18:21:02.753143+00:00",
+            "correct": 4200,
+            "encoder_merges_performed": 0,
+            "seconds": 3.4454876671079546,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:20:59.307647+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 1117691484
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "9114cf5d670160b95fabed322741f6df7d748bd62e7b8eec1731818b4ea829c9",
+      "coefficients": [
+        0.6714041268068753,
+        0.20483177467736233
+      ],
+      "id": "bo-0017",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9956,
+            "completed_at": "2026-09-21T18:21:07.975458+00:00",
+            "correct": 4978,
+            "encoder_merges_performed": 1,
+            "seconds": 3.8488140529952943,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:21:04.126631+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.662,
+            "completed_at": "2026-09-21T18:21:11.501172+00:00",
+            "correct": 3310,
+            "encoder_merges_performed": 0,
+            "seconds": 3.4833357129245996,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:21:08.017829+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 2510419088
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "93c1bfe5bcbc985c4d36dd879d0ef1b7e31d5bb8e93d631d4d62a97a6e66a50d",
+      "coefficients": [
+        0.15559905949208663,
+        0.8306931773222591
+      ],
+      "id": "bo-0018",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9394,
+            "completed_at": "2026-09-21T18:21:16.717765+00:00",
+            "correct": 4697,
+            "encoder_merges_performed": 1,
+            "seconds": 3.889898930909112,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:21:12.827857+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9616,
+            "completed_at": "2026-09-21T18:21:20.178253+00:00",
+            "correct": 4808,
+            "encoder_merges_performed": 0,
+            "seconds": 3.433398374123499,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:21:16.744846+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 2120711320
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "a19c8bb65d00f69ee8bb69848e0d4188b1c552b770fc47885067fdcc9bf8ec11",
+      "coefficients": [
+        0.11852811227567452,
+        1.0
+      ],
+      "id": "bo-0019",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.9221,
+            "completed_at": "2026-09-21T18:33:51.301727+00:00",
+            "correct": 9221,
+            "encoder_merges_performed": 1,
+            "seconds": 6.7787299240008,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:33:44.522987+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.9753380454824832,
+            "completed_at": "2026-09-21T18:34:08.535911+00:00",
+            "correct": 25390,
+            "encoder_merges_performed": 0,
+            "seconds": 17.216176833957434,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:33:51.319723+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9088,
+            "completed_at": "2026-09-21T18:21:25.271105+00:00",
+            "correct": 4544,
+            "encoder_merges_performed": 1,
+            "seconds": 3.8995690760202706,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:21:21.371526+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9652,
+            "completed_at": "2026-09-21T18:21:28.748121+00:00",
+            "correct": 4826,
+            "encoder_merges_performed": 0,
+            "seconds": 3.4645624831318855,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:21:25.283549+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 3111798222
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "59a8a63db355d8e9b1cd779164747f0b09dd2f531669c57b41282ec4aafab7b3",
+      "coefficients": [
+        0.6794052661303978,
+        0.4366472684868449
+      ],
+      "id": "bo-0020",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.9952,
+            "completed_at": "2026-09-21T18:34:15.460277+00:00",
+            "correct": 9952,
+            "encoder_merges_performed": 1,
+            "seconds": 6.876914370106533,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:34:08.583356+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.8599031960663799,
+            "completed_at": "2026-09-21T18:34:31.462482+00:00",
+            "correct": 22385,
+            "encoder_merges_performed": 0,
+            "seconds": 15.98400322208181,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:34:15.478468+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9956,
+            "completed_at": "2026-09-21T18:21:34.110351+00:00",
+            "correct": 4978,
+            "encoder_merges_performed": 1,
+            "seconds": 3.9504247158765793,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:21:30.159916+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.8158,
+            "completed_at": "2026-09-21T18:21:37.598909+00:00",
+            "correct": 4079,
+            "encoder_merges_performed": 0,
+            "seconds": 3.4354540759231895,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:21:34.163446+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 1728525969
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "1fb9eb8f4fc6a2fe24466f792a9348cad833b72741cdbe0d70c751cacaa0faaf",
+      "coefficients": [
+        0.9586454533435071,
+        0.1988421337283725
+      ],
+      "id": "bo-0021",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9954,
+            "completed_at": "2026-09-21T18:21:42.638708+00:00",
+            "correct": 4977,
+            "encoder_merges_performed": 1,
+            "seconds": 3.8700328648556024,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:21:38.768667+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.5696,
+            "completed_at": "2026-09-21T18:21:46.225299+00:00",
+            "correct": 2848,
+            "encoder_merges_performed": 0,
+            "seconds": 3.5731386030092835,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:21:42.652151+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 1740029698
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "82a041179c35daba99027289348b89f293dde056b56d54219f3e39c6dc2ad504",
+      "coefficients": [
+        0.701567362903925,
+        0.0
+      ],
+      "id": "bo-0022",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9954,
+            "completed_at": "2026-09-21T18:21:51.219342+00:00",
+            "correct": 4977,
+            "encoder_merges_performed": 1,
+            "seconds": 3.7176789860241115,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:21:47.501655+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.4646,
+            "completed_at": "2026-09-21T18:21:54.720629+00:00",
+            "correct": 2323,
+            "encoder_merges_performed": 0,
+            "seconds": 3.487698920071125,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:21:51.232919+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 1270993194
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "f4153c17996ccfe9c925af9a485d09dabe8c38fa8c30946723113d179a7ada7f",
+      "coefficients": [
+        0.3076818695365623,
+        0.7663222024853885
+      ],
+      "id": "bo-0023",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.977,
+            "completed_at": "2026-09-21T18:22:00.184738+00:00",
+            "correct": 4885,
+            "encoder_merges_performed": 1,
+            "seconds": 3.8744487850926816,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:21:56.310279+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9536,
+            "completed_at": "2026-09-21T18:22:03.671228+00:00",
+            "correct": 4768,
+            "encoder_merges_performed": 0,
+            "seconds": 3.473960995906964,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:22:00.197259+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 1911490350
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "16e337062098b663ab6b20e0bdbfeb3ff2458a9b48b91bb1229550c519de0ab8",
+      "coefficients": [
+        0.7542531484354822,
+        0.17397342102091173
+      ],
+      "id": "bo-0024",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9956,
+            "completed_at": "2026-09-21T18:22:10.858601+00:00",
+            "correct": 4978,
+            "encoder_merges_performed": 1,
+            "seconds": 3.8569425200112164,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:22:07.001654+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.61,
+            "completed_at": "2026-09-21T18:22:14.396405+00:00",
+            "correct": 3050,
+            "encoder_merges_performed": 0,
+            "seconds": 3.4980279828887433,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:22:10.898365+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 79307101
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "c1fb3219545e4faaafcbc92a3e0449bd35d6cd628de77ddcca8f899079ac31a3",
+      "coefficients": [
+        0.5453683741248316,
+        0.7687183785728557
+      ],
+      "id": "bo-0025",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.9909,
+            "completed_at": "2026-09-21T18:34:38.303140+00:00",
+            "correct": 9909,
+            "encoder_merges_performed": 1,
+            "seconds": 6.782275805948302,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:34:31.520858+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.9548248309772588,
+            "completed_at": "2026-09-21T18:34:54.568614+00:00",
+            "correct": 24856,
+            "encoder_merges_performed": 0,
+            "seconds": 16.24666613410227,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:34:38.321937+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9914,
+            "completed_at": "2026-09-21T18:22:19.604458+00:00",
+            "correct": 4957,
+            "encoder_merges_performed": 1,
+            "seconds": 3.916744093876332,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:22:15.687703+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.936,
+            "completed_at": "2026-09-21T18:22:23.158309+00:00",
+            "correct": 4680,
+            "encoder_merges_performed": 0,
+            "seconds": 3.539642198011279,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:22:19.618661+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 3500955253
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "60b4f5eca2f1051c80125afa0296567a411d24f6b94c9324bee2598220bc2710",
+      "coefficients": [
+        0.22204707977234564,
+        1.0
+      ],
+      "id": "bo-0026",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.9531,
+            "completed_at": "2026-09-21T18:35:01.348625+00:00",
+            "correct": 9531,
+            "encoder_merges_performed": 1,
+            "seconds": 6.732383348979056,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:34:54.616232+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.9747618315918869,
+            "completed_at": "2026-09-21T18:35:17.512103+00:00",
+            "correct": 25375,
+            "encoder_merges_performed": 0,
+            "seconds": 16.143317284993827,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:35:01.368776+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9464,
+            "completed_at": "2026-09-21T18:22:28.715090+00:00",
+            "correct": 4732,
+            "encoder_merges_performed": 1,
+            "seconds": 3.8532010740600526,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:22:24.861879+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9622,
+            "completed_at": "2026-09-21T18:22:33.148165+00:00",
+            "correct": 4811,
+            "encoder_merges_performed": 0,
+            "seconds": 4.393122696084902,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:22:28.755033+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 2127222498
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "b06c25d7ee2466d489018e29c069a1823aee977c672163193ba856cd390e11df",
+      "coefficients": [
+        0.9485199247714703,
+        0.6630560936105024
+      ],
+      "id": "bo-0027",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.995,
+            "completed_at": "2026-09-21T18:22:42.542448+00:00",
+            "correct": 4975,
+            "encoder_merges_performed": 1,
+            "seconds": 7.503358860965818,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:22:35.039081+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.8214,
+            "completed_at": "2026-09-21T18:22:49.512589+00:00",
+            "correct": 4107,
+            "encoder_merges_performed": 0,
+            "seconds": 6.925618818961084,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:22:42.586963+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 3076031764
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "e9be9f29cf14713bf9ca97d33a51b21b0d7363b4e0b201754dcdc624210946da",
+      "coefficients": [
+        0.6787487091062626,
+        0.32581593247190793
+      ],
+      "id": "bo-0028",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.9961,
+            "completed_at": "2026-09-21T18:35:24.401769+00:00",
+            "correct": 9961,
+            "encoder_merges_performed": 1,
+            "seconds": 6.840445924084634,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:35:17.561312+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.803779963122311,
+            "completed_at": "2026-09-21T18:35:40.676442+00:00",
+            "correct": 20924,
+            "encoder_merges_performed": 0,
+            "seconds": 16.25551438704133,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:35:24.420917+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9962,
+            "completed_at": "2026-09-21T18:22:58.451105+00:00",
+            "correct": 4981,
+            "encoder_merges_performed": 1,
+            "seconds": 7.3785421589855105,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:22:51.072552+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.747,
+            "completed_at": "2026-09-21T18:23:05.425917+00:00",
+            "correct": 3735,
+            "encoder_merges_performed": 0,
+            "seconds": 6.959222078090534,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:22:58.466686+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 1413269855
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "8aec6904e46c1274b3ffa5881671d25d4be1ade952d36989e70cd72cfb545d53",
+      "coefficients": [
+        0.632249699261771,
+        0.5665805213464932
+      ],
+      "id": "bo-0029",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.9941,
+            "completed_at": "2026-09-21T18:35:47.731999+00:00",
+            "correct": 9941,
+            "encoder_merges_performed": 1,
+            "seconds": 7.00212391000241,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:35:40.729868+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.9142209588199139,
+            "completed_at": "2026-09-21T18:36:04.029733+00:00",
+            "correct": 23799,
+            "encoder_merges_performed": 0,
+            "seconds": 16.244001511950046,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:35:47.785722+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9948,
+            "completed_at": "2026-09-21T18:23:14.228887+00:00",
+            "correct": 4974,
+            "encoder_merges_performed": 1,
+            "seconds": 7.254802957875654,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:23:06.974074+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.8832,
+            "completed_at": "2026-09-21T18:23:21.248038+00:00",
+            "correct": 4416,
+            "encoder_merges_performed": 0,
+            "seconds": 6.996350123081356,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:23:14.251677+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 1104085862
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "ff5b1acd95343fd560301736e88b88751aaa5aadb1f01f3fe4ea27930d7a85b1",
+      "coefficients": [
+        0.7817370182637119,
+        0.7800875137430616
+      ],
+      "id": "bo-0030",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9938,
+            "completed_at": "2026-09-21T18:23:31.415812+00:00",
+            "correct": 4969,
+            "encoder_merges_performed": 1,
+            "seconds": 8.432755087967962,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:23:22.983046+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9008,
+            "completed_at": "2026-09-21T18:23:38.696181+00:00",
+            "correct": 4504,
+            "encoder_merges_performed": 0,
+            "seconds": 7.257444855058566,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:23:31.438727+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 3997608620
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "898cf7295754c2b3428f2dfc0cd14b34a3da8212f6149de5f0a57f98bbc8fff2",
+      "coefficients": [
+        0.16561098697100188,
+        1.0
+      ],
+      "id": "bo-0031",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.9383,
+            "completed_at": "2026-09-21T18:36:11.034844+00:00",
+            "correct": 9383,
+            "encoder_merges_performed": 1,
+            "seconds": 6.943321964936331,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:36:04.091515+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.9752612169637369,
+            "completed_at": "2026-09-21T18:36:28.266189+00:00",
+            "correct": 25388,
+            "encoder_merges_performed": 0,
+            "seconds": 17.170128456084058,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:36:11.096051+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9282,
+            "completed_at": "2026-09-21T18:23:47.672780+00:00",
+            "correct": 4641,
+            "encoder_merges_performed": 1,
+            "seconds": 7.491283549927175,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:23:40.181488+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9644,
+            "completed_at": "2026-09-21T18:23:54.850825+00:00",
+            "correct": 4822,
+            "encoder_merges_performed": 0,
+            "seconds": 7.132170035038143,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:23:47.718645+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 2987225145
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "a4fbd268b031cbeaab22e7bd0836a9a1cfafe0583b9611eb7cab9b5810310dd1",
+      "coefficients": [
+        0.061349586549809175,
+        1.0
+      ],
+      "id": "bo-0032",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.8826,
+            "completed_at": "2026-09-21T18:24:03.555833+00:00",
+            "correct": 4413,
+            "encoder_merges_performed": 1,
+            "seconds": 7.257415470900014,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:23:56.298409+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9652,
+            "completed_at": "2026-09-21T18:24:10.853007+00:00",
+            "correct": 4826,
+            "encoder_merges_performed": 0,
+            "seconds": 7.259351796936244,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:24:03.593647+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 2085977700
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "6875d7a715391ba4c08f969e30d97a70e9816bd13d1884da9907b1c6bb749478",
+      "coefficients": [
+        0.5834531963573453,
+        0.7213192748478977
+      ],
+      "id": "bo-0033",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.9924,
+            "completed_at": "2026-09-21T18:36:38.331017+00:00",
+            "correct": 9924,
+            "encoder_merges_performed": 1,
+            "seconds": 10.003505530999973,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:36:28.327503+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.9466041794714198,
+            "completed_at": "2026-09-21T18:36:59.297290+00:00",
+            "correct": 24642,
+            "encoder_merges_performed": 0,
+            "seconds": 20.93749985890463,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:36:38.359786+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9936,
+            "completed_at": "2026-09-21T18:24:21.695867+00:00",
+            "correct": 4968,
+            "encoder_merges_performed": 1,
+            "seconds": 7.454222026048228,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:24:14.241632+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9268,
+            "completed_at": "2026-09-21T18:24:28.412456+00:00",
+            "correct": 4634,
+            "encoder_merges_performed": 0,
+            "seconds": 6.665313687175512,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:24:21.747134+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 3768421141
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "83dc035faccd5fb293a627e02dc7553f20731762760f4850053d2d277025bcc3",
+      "coefficients": [
+        1.0,
+        0.17530721833132296
+      ],
+      "id": "bo-0034",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9956,
+            "completed_at": "2026-09-21T18:24:38.925839+00:00",
+            "correct": 4978,
+            "encoder_merges_performed": 1,
+            "seconds": 7.378069843864068,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:24:31.547759+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.545,
+            "completed_at": "2026-09-21T18:24:45.996189+00:00",
+            "correct": 2725,
+            "encoder_merges_performed": 0,
+            "seconds": 7.056240648962557,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:24:38.939939+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 372489989
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "7462e2f9cbfa1b78f5192bd97e643c4189df3ba98b2420370d17a1eaaf221a91",
+      "coefficients": [
+        0.27062470268682276,
+        1.0
+      ],
+      "id": "bo-0035",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.964,
+            "completed_at": "2026-09-21T18:37:06.202534+00:00",
+            "correct": 9640,
+            "encoder_merges_performed": 1,
+            "seconds": 6.856836377875879,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:36:59.345686+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.9739935464044254,
+            "completed_at": "2026-09-21T18:37:23.893165+00:00",
+            "correct": 25355,
+            "encoder_merges_performed": 0,
+            "seconds": 17.66032707085833,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:37:06.232827+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9558,
+            "completed_at": "2026-09-21T18:24:56.461181+00:00",
+            "correct": 4779,
+            "encoder_merges_performed": 1,
+            "seconds": 7.605997558915988,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:24:48.855175+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9608,
+            "completed_at": "2026-09-21T18:25:03.675021+00:00",
+            "correct": 4804,
+            "encoder_merges_performed": 0,
+            "seconds": 7.189172123093158,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:24:56.485840+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 2727514961
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "ae64ea6bc18ef06f35e28632323d3c45b3b27155f3e2cb9ec0efb65c25122bdd",
+      "coefficients": [
+        0.9266402111413811,
+        0.07553516999391839
+      ],
+      "id": "bo-0036",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9958,
+            "completed_at": "2026-09-21T18:25:14.707817+00:00",
+            "correct": 4979,
+            "encoder_merges_performed": 1,
+            "seconds": 6.993651372846216,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:25:07.714155+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.4934,
+            "completed_at": "2026-09-21T18:25:21.429681+00:00",
+            "correct": 2467,
+            "encoder_merges_performed": 0,
+            "seconds": 6.705956376856193,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:25:14.723717+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 2656337307
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "fb89bfd8a9b0c5cfb18ef82fe020a1e593cfdd129c9a1ce6ec7a8428467be0c4",
+      "coefficients": [
+        0.4977730998678895,
+        0.7869185799504472
+      ],
+      "id": "bo-0037",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.9894,
+            "completed_at": "2026-09-21T18:37:34.519321+00:00",
+            "correct": 9894,
+            "encoder_merges_performed": 1,
+            "seconds": 10.577718907035887,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:37:23.941592+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.9604717271051014,
+            "completed_at": "2026-09-21T18:38:01.071641+00:00",
+            "correct": 25003,
+            "encoder_merges_performed": 0,
+            "seconds": 26.53458172804676,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:37:34.537050+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.989,
+            "completed_at": "2026-09-21T18:25:32.393097+00:00",
+            "correct": 4945,
+            "encoder_merges_performed": 1,
+            "seconds": 6.829120594076812,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:25:25.563964+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9418,
+            "completed_at": "2026-09-21T18:25:39.108634+00:00",
+            "correct": 4709,
+            "encoder_merges_performed": 0,
+            "seconds": 6.663756912807003,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:25:32.444865+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 3739002940
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "0f5cf977aced6a8d40e41869f09fff0bc3c2ce4eacfd61fe8c0b6c36e3d37b2b",
+      "coefficients": [
+        0.530925318360205,
+        0.1856530887677769
+      ],
+      "id": "bo-0038",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9942,
+            "completed_at": "2026-09-21T18:25:51.207664+00:00",
+            "correct": 4971,
+            "encoder_merges_performed": 1,
+            "seconds": 7.511753108818084,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:25:43.695903+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.6824,
+            "completed_at": "2026-09-21T18:25:58.423708+00:00",
+            "correct": 3412,
+            "encoder_merges_performed": 0,
+            "seconds": 7.202099489979446,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:25:51.221599+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 3163639459
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "316f4d23120bb0ca36dd527827b2f0bae737d06cb1a33d47464fc2601fb9b8fd",
+      "coefficients": [
+        0.6092004384193372,
+        0.08720260825464533
+      ],
+      "id": "bo-0039",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.995,
+            "completed_at": "2026-09-21T18:26:10.714295+00:00",
+            "correct": 4975,
+            "encoder_merges_performed": 1,
+            "seconds": 7.565564131829888,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:26:03.148724+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.5616,
+            "completed_at": "2026-09-21T18:26:17.897322+00:00",
+            "correct": 2808,
+            "encoder_merges_performed": 0,
+            "seconds": 7.135740822181106,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:26:10.761574+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 1685788911
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "0a597549116e10d1e43491ed2618503ff2fd7a1a6f0c3af0c83e778313380150",
+      "coefficients": [
+        0.587655202954222,
+        0.3348879557162861
+      ],
+      "id": "bo-0040",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9952,
+            "completed_at": "2026-09-21T18:26:30.196653+00:00",
+            "correct": 4976,
+            "encoder_merges_performed": 1,
+            "seconds": 7.5304476278834045,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:26:22.666198+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.7888,
+            "completed_at": "2026-09-21T18:26:37.285160+00:00",
+            "correct": 3944,
+            "encoder_merges_performed": 0,
+            "seconds": 7.063961288891733,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:26:30.221190+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 3910622293
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "9061e0909694275fceb1a50e4f5bdcc8a3b1cfb0c458c6c9e964ed1fba30d466",
+      "coefficients": [
+        0.04316178093270251,
+        0.950618567761254
+      ],
+      "id": "bo-0041",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.875,
+            "completed_at": "2026-09-21T18:26:49.548716+00:00",
+            "correct": 4375,
+            "encoder_merges_performed": 1,
+            "seconds": 7.333210618933663,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:26:42.215496+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9652,
+            "completed_at": "2026-09-21T18:26:56.538460+00:00",
+            "correct": 4826,
+            "encoder_merges_performed": 0,
+            "seconds": 6.9661838337779045,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:26:49.572267+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 2860505002
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "fc205d9a358214a7cf9c5614f304c1e3d1319e44d837289f6cbeece7fcace1a3",
+      "coefficients": [
+        0.8028994767152775,
+        0.5337476539285964
+      ],
+      "id": "bo-0042",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9954,
+            "completed_at": "2026-09-21T18:27:07.247869+00:00",
+            "correct": 4977,
+            "encoder_merges_performed": 1,
+            "seconds": 7.300735923927277,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:26:59.947125+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.8228,
+            "completed_at": "2026-09-21T18:27:14.303153+00:00",
+            "correct": 4114,
+            "encoder_merges_performed": 0,
+            "seconds": 7.041764335008338,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:27:07.261379+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 1478506486
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "01c6679563a5765e82c5603249695f45ea395950895d4350eacb67f6b891729b",
+      "coefficients": [
+        0.6207108536618178,
+        0.2526724394526602
+      ],
+      "id": "bo-0043",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9954,
+            "completed_at": "2026-09-21T18:27:26.918818+00:00",
+            "correct": 4977,
+            "encoder_merges_performed": 1,
+            "seconds": 7.335020685102791,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:27:19.583784+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.714,
+            "completed_at": "2026-09-21T18:27:33.687402+00:00",
+            "correct": 3570,
+            "encoder_merges_performed": 0,
+            "seconds": 6.7443496629130095,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:27:26.943044+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 411353603
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "1ac68abc7e8edbd34294aacbdf56b1abf6d354560dce8e04b5e673e18ff5388e",
+      "coefficients": [
+        0.4497849563311792,
+        0.9817755098271795
+      ],
+      "id": "bo-0044",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.9833,
+            "completed_at": "2026-09-21T18:38:12.225200+00:00",
+            "correct": 9833,
+            "encoder_merges_performed": 1,
+            "seconds": 11.101060029119253,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:38:01.124135+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.9693838352796558,
+            "completed_at": "2026-09-21T18:38:32.061991+00:00",
+            "correct": 25235,
+            "encoder_merges_performed": 0,
+            "seconds": 19.806583540979773,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:38:12.255400+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.98,
+            "completed_at": "2026-09-21T18:27:44.427200+00:00",
+            "correct": 4900,
+            "encoder_merges_performed": 1,
+            "seconds": 6.890144961886108,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:27:37.537048+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9536,
+            "completed_at": "2026-09-21T18:27:51.291099+00:00",
+            "correct": 4768,
+            "encoder_merges_performed": 0,
+            "seconds": 6.847746379906312,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:27:44.443343+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 2155823294
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "7ffd5ae6128585ff272100c36706d7d3d705b89b6c0f97af7bebc6ff806f2b32",
+      "coefficients": [
+        0.0,
+        0.9498353077381548
+      ],
+      "id": "bo-0045",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.8452,
+            "completed_at": "2026-09-21T18:28:03.620164+00:00",
+            "correct": 4226,
+            "encoder_merges_performed": 1,
+            "seconds": 7.615520956926048,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:27:56.004636+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9652,
+            "completed_at": "2026-09-21T18:28:10.768425+00:00",
+            "correct": 4826,
+            "encoder_merges_performed": 0,
+            "seconds": 7.111884000943974,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:28:03.656530+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 3956658455
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "94bfd655624f5b5880bf364567188cd421a39ee33b830eb9d0d6ce1fd19763cb",
+      "coefficients": [
+        0.7014600395969537,
+        0.7190079113905411
+      ],
+      "id": "bo-0046",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9946,
+            "completed_at": "2026-09-21T18:28:23.092188+00:00",
+            "correct": 4973,
+            "encoder_merges_performed": 1,
+            "seconds": 7.502408474916592,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:28:15.589770+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9054,
+            "completed_at": "2026-09-21T18:28:30.122087+00:00",
+            "correct": 4527,
+            "encoder_merges_performed": 0,
+            "seconds": 7.005394533043727,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:28:23.116684+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 1561366715
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "7db646c0ab69a8c165132067a66c7132e44938b0acd1315ec4225933bc5b4571",
+      "coefficients": [
+        0.1674933880870067,
+        0.9473799667269568
+      ],
+      "id": "bo-0047",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.9438,
+            "completed_at": "2026-09-21T18:38:39.054333+00:00",
+            "correct": 9438,
+            "encoder_merges_performed": 1,
+            "seconds": 6.9334253838751465,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:38:32.120898+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.9751843884449908,
+            "completed_at": "2026-09-21T18:38:55.427785+00:00",
+            "correct": 25386,
+            "encoder_merges_performed": 0,
+            "seconds": 16.354121807962656,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:38:39.073649+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9348,
+            "completed_at": "2026-09-21T18:28:42.250293+00:00",
+            "correct": 4674,
+            "encoder_merges_performed": 1,
+            "seconds": 7.497452307026833,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:28:34.752833+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9632,
+            "completed_at": "2026-09-21T18:28:49.495590+00:00",
+            "correct": 4816,
+            "encoder_merges_performed": 0,
+            "seconds": 7.220328563125804,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:28:42.275252+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 1716685948
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "f4e64d9706158f5a9e90409d10249929f7837c03c137f55ea351f88858b3c6e7",
+      "coefficients": [
+        0.07882119463568467,
+        0.9600518359132396
+      ],
+      "id": "bo-0048",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.898,
+            "completed_at": "2026-09-21T18:29:01.487786+00:00",
+            "correct": 4490,
+            "encoder_merges_performed": 1,
+            "seconds": 7.517206291202456,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:28:53.970572+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.965,
+            "completed_at": "2026-09-21T18:29:08.735529+00:00",
+            "correct": 4825,
+            "encoder_merges_performed": 0,
+            "seconds": 7.231615237891674,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:29:01.503905+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 4165296266
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "9cf3786dfc651fd15fb0a788313b79338a7a299fc9c1faf9aed1541ad40d30ad",
+      "coefficients": [
+        0.47706475386755864,
+        0.4544088754788672
+      ],
+      "id": "bo-0049",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.993,
+            "completed_at": "2026-09-21T18:29:19.703262+00:00",
+            "correct": 4965,
+            "encoder_merges_performed": 1,
+            "seconds": 7.175266434904188,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:29:12.527985+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.8836,
+            "completed_at": "2026-09-21T18:29:26.528053+00:00",
+            "correct": 4418,
+            "encoder_merges_performed": 0,
+            "seconds": 6.808603218058124,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:29:19.719441+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 2616842631
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "09d03ff2bc74026516ba2bcd35990f7f58a02c26daef77c829f9c8fcb6a726d0",
+      "coefficients": [
+        0.583044453005347,
+        0.0
+      ],
+      "id": "bo-0050",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9946,
+            "completed_at": "2026-09-21T18:29:35.650429+00:00",
+            "correct": 4973,
+            "encoder_merges_performed": 1,
+            "seconds": 7.079842975828797,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:29:28.570577+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.4648,
+            "completed_at": "2026-09-21T18:29:42.516292+00:00",
+            "correct": 2324,
+            "encoder_merges_performed": 0,
+            "seconds": 6.851814863039181,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:29:35.664467+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 555010743
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "4798d0935c1ab181d636290f22295c6a82414629109531ab0f87ac2d03500400",
+      "coefficients": [
+        0.8272613035560639,
+        0.15235915840916855
+      ],
+      "id": "bo-0051",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9958,
+            "completed_at": "2026-09-21T18:29:50.360145+00:00",
+            "correct": 4979,
+            "encoder_merges_performed": 1,
+            "seconds": 3.7993815359659493,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:29:46.560754+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.571,
+            "completed_at": "2026-09-21T18:29:53.856483+00:00",
+            "correct": 2855,
+            "encoder_merges_performed": 0,
+            "seconds": 3.4709305700380355,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:29:50.385541+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 299171666
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "a81438ea5b450dbfd615f507df0c5d2c64eed16cd095a7ceec49917a2f1a5b30",
+      "coefficients": [
+        0.39494585784325065,
+        0.9892076103891951
+      ],
+      "id": "bo-0052",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.9791,
+            "completed_at": "2026-09-21T18:39:02.321454+00:00",
+            "correct": 9791,
+            "encoder_merges_performed": 1,
+            "seconds": 6.843962675193325,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:38:55.477483+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.9716502765826674,
+            "completed_at": "2026-09-21T18:39:20.139486+00:00",
+            "correct": 25294,
+            "encoder_merges_performed": 0,
+            "seconds": 17.79966554301791,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:39:02.339809+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9748,
+            "completed_at": "2026-09-21T18:30:00.042222+00:00",
+            "correct": 4874,
+            "encoder_merges_performed": 1,
+            "seconds": 3.7797999060712755,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:29:56.262414+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.957,
+            "completed_at": "2026-09-21T18:30:03.501056+00:00",
+            "correct": 4785,
+            "encoder_merges_performed": 0,
+            "seconds": 3.442065805895254,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:30:00.058980+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 3316451511
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "cdc034860a734ce96498ed3589294becb60cbdd98826bf977a182d0caf8373dd",
+      "coefficients": [
+        0.9297944825108547,
+        0.0
+      ],
+      "id": "bo-0053",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.997,
+            "completed_at": "2026-09-21T18:39:30.072697+00:00",
+            "correct": 9970,
+            "encoder_merges_performed": 1,
+            "seconds": 9.881441918900236,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:39:20.191234+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.5022280270436386,
+            "completed_at": "2026-09-21T18:39:54.221369+00:00",
+            "correct": 13074,
+            "encoder_merges_performed": 0,
+            "seconds": 24.13139022095129,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:39:30.089967+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9964,
+            "completed_at": "2026-09-21T18:30:09.819238+00:00",
+            "correct": 4982,
+            "encoder_merges_performed": 1,
+            "seconds": 3.724219463998452,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:30:06.095010+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.443,
+            "completed_at": "2026-09-21T18:30:13.374033+00:00",
+            "correct": 2215,
+            "encoder_merges_performed": 0,
+            "seconds": 3.504722042940557,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:30:09.869303+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 782171530
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "d39c7d6628ed8bc8f6c97481b829156e2209dbd2e89025e1481fe2035dafd1da",
+      "coefficients": [
+        0.943005082510299,
+        0.49871290450658695
+      ],
+      "id": "bo-0054",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9952,
+            "completed_at": "2026-09-21T18:30:19.671382+00:00",
+            "correct": 4976,
+            "encoder_merges_performed": 1,
+            "seconds": 3.7721780291758478,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:30:15.899194+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.753,
+            "completed_at": "2026-09-21T18:30:23.134784+00:00",
+            "correct": 3765,
+            "encoder_merges_performed": 0,
+            "seconds": 3.4462712940294296,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:30:19.688503+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 2532010163
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "2a534f5aa0912be300cc63804ff11aa804252bb572b55db0617d87a47252ea42",
+      "coefficients": [
+        0.6676035060754112,
+        0.7865620271782718
+      ],
+      "id": "bo-0055",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9936,
+            "completed_at": "2026-09-21T18:30:29.210617+00:00",
+            "correct": 4968,
+            "encoder_merges_performed": 1,
+            "seconds": 3.86596032907255,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:30:25.344649+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9224,
+            "completed_at": "2026-09-21T18:30:32.755082+00:00",
+            "correct": 4612,
+            "encoder_merges_performed": 0,
+            "seconds": 3.5170446548145264,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:30:29.238029+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 3265197136
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "9e466c0bc07810fcfc0531f287540de7d3194195d992249fdb1f7302861bb41d",
+      "coefficients": [
+        0.12632320747788545,
+        0.9552626147136827
+      ],
+      "id": "bo-0056",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9194,
+            "completed_at": "2026-09-21T18:30:44.385210+00:00",
+            "correct": 4597,
+            "encoder_merges_performed": 1,
+            "seconds": 3.7563527568709105,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:30:40.628849+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9636,
+            "completed_at": "2026-09-21T18:30:47.840065+00:00",
+            "correct": 4818,
+            "encoder_merges_performed": 0,
+            "seconds": 3.438056763028726,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:30:44.401999+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 1037990863
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "81e447d8c082d06282ba4bb391f39c2819ceb5abb2fb29bbfb72896161310412",
+      "coefficients": [
+        0.7598588947372502,
+        0.4288072210095217
+      ],
+      "id": "bo-0057",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9956,
+            "completed_at": "2026-09-21T18:30:56.973116+00:00",
+            "correct": 4978,
+            "encoder_merges_performed": 1,
+            "seconds": 3.74970026104711,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:30:53.223410+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.7868,
+            "completed_at": "2026-09-21T18:31:00.902155+00:00",
+            "correct": 3934,
+            "encoder_merges_performed": 0,
+            "seconds": 3.9134295089170337,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:30:56.988715+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 3779980014
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "6633057a5e63af18227c7d1c4f1fa3bc3d82ee612cb7ed7f6d3d6879ed455ee7",
+      "coefficients": [
+        0.6380610745255147,
+        0.8448889519556667
+      ],
+      "id": "bo-0058",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.9911,
+            "completed_at": "2026-09-21T18:40:04.398052+00:00",
+            "correct": 9911,
+            "encoder_merges_performed": 1,
+            "seconds": 10.127728504827246,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:39:54.270315+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.9514059618930547,
+            "completed_at": "2026-09-21T18:40:28.886748+00:00",
+            "correct": 24767,
+            "encoder_merges_performed": 0,
+            "seconds": 24.434628270100802,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:40:04.452110+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9916,
+            "completed_at": "2026-09-21T18:31:07.967428+00:00",
+            "correct": 4958,
+            "encoder_merges_performed": 1,
+            "seconds": 4.570271193049848,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:31:03.397146+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9326,
+            "completed_at": "2026-09-21T18:31:12.101383+00:00",
+            "correct": 4663,
+            "encoder_merges_performed": 0,
+            "seconds": 4.091354405973107,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:31:08.010021+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 3169318070
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    },
+    {
+      "coefficient_key": "265fad57e98249dc6a005cdc065f504988832a9d70b4d33f821e20c18b5f4d76",
+      "coefficients": [
+        0.4335523996158913,
+        0.762995595218143
+      ],
+      "id": "bo-0059",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.9879,
+            "completed_at": "2026-09-21T18:40:39.342571+00:00",
+            "correct": 9879,
+            "encoder_merges_performed": 1,
+            "seconds": 10.408661210909486,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:40:28.933900+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.9638521819299324,
+            "completed_at": "2026-09-21T18:41:04.261874+00:00",
+            "correct": 25091,
+            "encoder_merges_performed": 0,
+            "seconds": 24.89933424582705,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:40:39.362530+00:00",
+            "total": 26032
+          }
+        },
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.9864,
+            "completed_at": "2026-09-21T18:31:21.042903+00:00",
+            "correct": 4932,
+            "encoder_merges_performed": 1,
+            "seconds": 4.495054001919925,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:31:16.547840+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.9452,
+            "completed_at": "2026-09-21T18:31:24.658495+00:00",
+            "correct": 4726,
+            "encoder_merges_performed": 0,
+            "seconds": 3.5987832800019532,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:31:21.059702+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "bo",
+      "proposal": {
+        "duplicate_rejections": 0,
+        "seed": 2370862191
+      },
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ],
+      "search_complete": true
+    }
+  ],
+  "references": {
+    "test": {
+      "coefficient_key": null,
+      "coefficients": null,
+      "id": "reference-test",
+      "measurements": {
+        "test": {
+          "MNIST": {
+            "accuracy": 0.4825,
+            "completed_at": "2026-09-21T18:23:44.568045+00:00",
+            "correct": 4825,
+            "encoder_merges_performed": 0,
+            "seconds": 10.989348585018888,
+            "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+            "started_at": "2026-09-21T18:23:33.578688+00:00",
+            "total": 10000
+          },
+          "SVHN": {
+            "accuracy": 0.3160725261216964,
+            "completed_at": "2026-09-21T18:24:11.564078+00:00",
+            "correct": 8228,
+            "encoder_merges_performed": 0,
+            "seconds": 26.975796509999782,
+            "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+            "started_at": "2026-09-21T18:23:44.588270+00:00",
+            "total": 26032
+          }
+        }
+      },
+      "phase": "reference",
+      "proposal": {},
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ]
+    },
+    "validation": {
+      "coefficient_key": null,
+      "coefficients": null,
+      "id": "reference-validation",
+      "measurements": {
+        "validation": {
+          "MNIST": {
+            "accuracy": 0.4818,
+            "completed_at": "2026-09-21T18:17:49.629302+00:00",
+            "correct": 2409,
+            "encoder_merges_performed": 0,
+            "seconds": 3.678589668124914,
+            "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+            "started_at": "2026-09-21T18:17:45.950706+00:00",
+            "total": 5000
+          },
+          "SVHN": {
+            "accuracy": 0.292,
+            "completed_at": "2026-09-21T18:17:52.959548+00:00",
+            "correct": 1460,
+            "encoder_merges_performed": 0,
+            "seconds": 3.320561608998105,
+            "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+            "started_at": "2026-09-21T18:17:49.638977+00:00",
+            "total": 5000
+          }
+        }
+      },
+      "phase": "reference",
+      "proposal": {},
+      "requested_tasks": [
+        "MNIST",
+        "SVHN"
+      ]
+    }
+  },
+  "selection_frozen_at": "2026-09-21T18:31:24.699308+00:00",
+  "selection_split": "validation",
+  "shared_identity": "d336053200ef35e7432e07963d109a6f4fcb3b89666e8fa46134134db51a273f",
+  "shared_initial_hypervolume": 0.3427064,
+  "status": "complete",
+  "test_selection_rule": "all validation-Pareto configurations from shared initialization + BO search",
+  "validation_pareto_ids": [
+    "shared-0002",
+    "shared-0004",
+    "bo-0004",
+    "bo-0007",
+    "bo-0010",
+    "bo-0014",
+    "bo-0019",
+    "bo-0020",
+    "bo-0025",
+    "bo-0026",
+    "bo-0028",
+    "bo-0029",
+    "bo-0031",
+    "bo-0033",
+    "bo-0035",
+    "bo-0037",
+    "bo-0044",
+    "bo-0047",
+    "bo-0052",
+    "bo-0053",
+    "bo-0058",
+    "bo-0059"
+  ],
+  "warmup_count": 6
+}

@@ -1,0 +1,30 @@
+{
+  "accuracy_unit": "fraction",
+  "frozen_final_ids": null,
+  "model": "ViT-B-32",
+  "objective_order": [
+    "MNIST",
+    "SVHN",
+    "GTSRB",
+    "Cars",
+    "DTD",
+    "EuroSAT"
+  ],
+  "selection_split": null,
+  "shared_initial_hypervolume": 0.0,
+  "test_all_final_candidates_hypervolume_diagnostic": null,
+  "test_final_hypervolume": null,
+  "test_hypervolume_selection": "validation Pareto only; no selection using test scores",
+  "test_reference": null,
+  "validation_all_measured_hypervolume": 0.0037474753511145932,
+  "validation_final_hypervolume": 0.0,
+  "validation_pareto_ids": null,
+  "validation_reference": [
+    0.4818,
+    0.292,
+    0.32995495495495497,
+    0.5663390663390664,
+    0.425531914893617,
+    0.3800925925925926
+  ]
+}

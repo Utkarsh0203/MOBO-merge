@@ -1,0 +1,301 @@
+{
+  "active_config_sha256": "030ec88910d7635fb5cadc87f2d3aa42d6e43e64e155162a8d7f31205a2cedce",
+  "config": {
+    "evaluation": {
+      "backend": "vllm",
+      "device": "cuda",
+      "dtype": "float16",
+      "model_kwargs": {
+        "enforce_eager": false,
+        "gpu_memory_utilization": 0.95,
+        "max_model_len": 2048,
+        "max_num_seqs": 64
+      },
+      "seed": 42
+    },
+    "map": {
+      "bayesian_initial_points": 6,
+      "bayesian_iterations": 38,
+      "bayesian_update_points": 1,
+      "generations": 25,
+      "pareto_eval_points": 25,
+      "plain_points": 81,
+      "population_size": 100,
+      "ref_point": [
+        0.31,
+        0.48
+      ],
+      "results_root": "results/map_llm",
+      "seed": 42
+    },
+    "merge": {
+      "cleanup_after_eval": true,
+      "dtype": "float16",
+      "mergekit_args": [
+        "--cuda",
+        "--read-to-gpu",
+        "--quiet"
+      ],
+      "mergekit_bin": "mergekit-yaml",
+      "output_root": "models/map_llm/llama3_8b_ab/seed-42/plain",
+      "strategy": "task_arithmetic"
+    },
+    "models": {
+      "base_model": "/root/llama3_8B/base",
+      "expert_names": [
+        "instruction",
+        "math"
+      ],
+      "experts": [
+        "/root/llama3_8B/instruct",
+        "/root/llama3_8B/nvmath"
+      ],
+      "tokenizer_source": "/root/llama3_8B/instruct"
+    },
+    "name": "llama3_8b_ab",
+    "objectives": [
+      {
+        "batch_size": 64,
+        "gen_kwargs": {},
+        "lm_eval_kwargs": {},
+        "max_gen_toks": null,
+        "metric": "inst_level_strict_acc,none",
+        "name": "ifeval",
+        "num_fewshot": 0,
+        "split": null,
+        "split_ratio": 0.3,
+        "split_seed": 4203,
+        "task": "ifeval"
+      },
+      {
+        "batch_size": 64,
+        "gen_kwargs": {},
+        "lm_eval_kwargs": {},
+        "max_gen_toks": 1024,
+        "metric": "exact_match,flexible-extract",
+        "name": "gsm8k",
+        "num_fewshot": 0,
+        "split": "test",
+        "split_ratio": 0.3,
+        "split_seed": 4203,
+        "task": "gsm8k_cot_zeroshot"
+      }
+    ]
+  },
+  "config_history": [
+    {
+      "activated_utc": "2026-09-15T07:13:00.526036+00:00",
+      "config": {
+        "evaluation": {
+          "backend": "vllm",
+          "device": "cuda",
+          "dtype": "float16",
+          "model_kwargs": {
+            "enforce_eager": false,
+            "gpu_memory_utilization": 0.95,
+            "max_model_len": 2048,
+            "max_num_seqs": 64
+          },
+          "seed": 42
+        },
+        "map": {
+          "bayesian_initial_points": 6,
+          "bayesian_iterations": 38,
+          "bayesian_update_points": 1,
+          "generations": 25,
+          "pareto_eval_points": 25,
+          "plain_points": 81,
+          "population_size": 100,
+          "ref_point": [
+            0.31,
+            0.48
+          ],
+          "results_root": "results/map_llm",
+          "seed": 42
+        },
+        "merge": {
+          "cleanup_after_eval": true,
+          "dtype": "float16",
+          "mergekit_args": [
+            "--cuda",
+            "--read-to-gpu",
+            "--quiet"
+          ],
+          "mergekit_bin": "mergekit-yaml",
+          "output_root": "models/map_llm/llama3_8b_ab/seed-42/plain",
+          "strategy": "task_arithmetic"
+        },
+        "models": {
+          "base_model": "/root/llama3_8B/base",
+          "expert_names": [
+            "instruction",
+            "math"
+          ],
+          "experts": [
+            "/root/llama3_8B/instruct",
+            "/root/llama3_8B/nvmath"
+          ],
+          "tokenizer_source": "/root/llama3_8B/instruct"
+        },
+        "name": "llama3_8b_ab",
+        "objectives": [
+          {
+            "batch_size": 64,
+            "gen_kwargs": {},
+            "lm_eval_kwargs": {},
+            "max_gen_toks": null,
+            "metric": "inst_level_strict_acc,none",
+            "name": "ifeval",
+            "num_fewshot": 0,
+            "split": null,
+            "split_ratio": 0.3,
+            "split_seed": 4203,
+            "task": "ifeval"
+          },
+          {
+            "batch_size": 64,
+            "gen_kwargs": {},
+            "lm_eval_kwargs": {},
+            "max_gen_toks": 1024,
+            "metric": "exact_match,flexible-extract",
+            "name": "gsm8k",
+            "num_fewshot": 0,
+            "split": "test",
+            "split_ratio": 0.3,
+            "split_seed": 4203,
+            "task": "gsm8k_cot_zeroshot"
+          }
+        ]
+      },
+      "config_sha256": "030ec88910d7635fb5cadc87f2d3aa42d6e43e64e155162a8d7f31205a2cedce"
+    }
+  ],
+  "created_utc": "2026-09-15T07:13:00.526036+00:00",
+  "evaluation_seed": 42,
+  "fingerprint": "8fb07ab04920a6dfac9f4cfad6889f7e92019b5cc7f9812edcec066c5ff32eb5",
+  "fingerprint_inputs": {
+    "method": "plain",
+    "models": {
+      "base_model": {
+        "configured_path": "/root/llama3_8B/base",
+        "file_count": 10,
+        "inventory_sha256": "992f94bc68a6bc3d1d5bed133098622a5ac9794dc57fc2eccce96033aef2578c",
+        "latest_mtime_ns": 1788328649000000000,
+        "resolved_path": "/root/llama3_8B/base",
+        "state": "present",
+        "total_size": 16077841846
+      },
+      "expert:instruction": {
+        "configured_path": "/root/llama3_8B/instruct",
+        "file_count": 11,
+        "inventory_sha256": "8f7c17bd526d6bcb9b92b990c2d81d65f842e8263f0d150a1cbf808850c0cf03",
+        "latest_mtime_ns": 1788328751000000000,
+        "resolved_path": "/root/llama3_8B/instruct",
+        "state": "present",
+        "total_size": 16077846488
+      },
+      "expert:math": {
+        "configured_path": "/root/llama3_8B/nvmath",
+        "file_count": 11,
+        "inventory_sha256": "60b15bd5c78e825cd0966cdb31ccadc7275409d5f78824d515213e028d952048",
+        "latest_mtime_ns": 1788328854000000000,
+        "resolved_path": "/root/llama3_8B/nvmath",
+        "state": "present",
+        "total_size": 16077846396
+      },
+      "tokenizer_source": {
+        "configured_path": "/root/llama3_8B/instruct",
+        "file_count": 11,
+        "inventory_sha256": "8f7c17bd526d6bcb9b92b990c2d81d65f842e8263f0d150a1cbf808850c0cf03",
+        "latest_mtime_ns": 1788328751000000000,
+        "resolved_path": "/root/llama3_8B/instruct",
+        "state": "present",
+        "total_size": 16077846488
+      }
+    },
+    "package_versions": {
+      "deap": "1.4.4",
+      "lm_eval": "0.4.9.2",
+      "mergekit": "0.1.4",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "torch": "2.7.1+cu126",
+      "transformers": "4.57.3",
+      "vllm": "0.10.1"
+    },
+    "score_config": {
+      "evaluation": {
+        "backend": "vllm",
+        "device": "cuda",
+        "dtype": "float16",
+        "model_kwargs": {
+          "enforce_eager": false,
+          "gpu_memory_utilization": 0.95,
+          "max_model_len": 2048,
+          "max_num_seqs": 64
+        },
+        "seed": 42
+      },
+      "map": {
+        "seed": 42
+      },
+      "merge": {
+        "dtype": "float16",
+        "mergekit_args": [
+          "--cuda",
+          "--read-to-gpu",
+          "--quiet"
+        ],
+        "mergekit_bin": "mergekit-yaml",
+        "strategy": "task_arithmetic"
+      },
+      "models": {
+        "base_model": "/root/llama3_8B/base",
+        "expert_names": [
+          "instruction",
+          "math"
+        ],
+        "experts": [
+          "/root/llama3_8B/instruct",
+          "/root/llama3_8B/nvmath"
+        ],
+        "tokenizer_source": "/root/llama3_8B/instruct"
+      },
+      "objectives": [
+        {
+          "batch_size": 64,
+          "gen_kwargs": {},
+          "lm_eval_kwargs": {},
+          "max_gen_toks": null,
+          "metric": "inst_level_strict_acc,none",
+          "name": "ifeval",
+          "num_fewshot": 0,
+          "split": null,
+          "split_ratio": 0.3,
+          "split_seed": 4203,
+          "task": "ifeval"
+        },
+        {
+          "batch_size": 64,
+          "gen_kwargs": {},
+          "lm_eval_kwargs": {},
+          "max_gen_toks": 1024,
+          "metric": "exact_match,flexible-extract",
+          "name": "gsm8k",
+          "num_fewshot": 0,
+          "split": "test",
+          "split_ratio": 0.3,
+          "split_seed": 4203,
+          "task": "gsm8k_cot_zeroshot"
+        }
+      ]
+    },
+    "source_sha256": "e63ca8dae58acccb6563cd0342799c7cbfc42282923960482abdb6f035e5cda6"
+  },
+  "method": "plain",
+  "runtime": {
+    "python": "3.10.20 (main, Jun 11 2026, 15:17:37) [GCC 14.3.0]"
+  },
+  "schema_version": 3,
+  "search_seed": 42
+}

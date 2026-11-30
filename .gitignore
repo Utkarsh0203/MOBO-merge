@@ -1,0 +1,36 @@
+
+lm_eval_results/
+models
+wandb/
+__pycache__/
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+plots/.ipynb_checkpoints/
+
+results/bo/
+results/qwen3_4B/linear/AB/evals/
+results/qwen3_4B/linear0.1/AB/evals/
+results/qwen3_4B/linear0.1_2/AB/evals/
+results/qwen3_4B/slerp/AB/evals/
+temp_TODOs.md
+
+artifacts/
+results/llama3_8B-full
+results/qwen3_4B-full
+analysis_hyperparams_searchspaces/
+
+# Pre-alignment seed-42 tv_linear runs, parked on disk for reference only.
+**/prealign_s42/
+# Merge-tool leftovers.
+*.orig
+
+.vscode/
+
+# Fetched by map_comparison/setup_upstream.sh or by hand; not ours to ship.
+map_comparison/external/
+map_comparison/MAP.py
+map_comparison/utils.py
+map_comparison/Sampling.py
+map_comparison/models/
+map_comparison/logs/
+.run.lock

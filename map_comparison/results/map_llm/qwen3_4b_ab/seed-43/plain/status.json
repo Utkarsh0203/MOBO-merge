@@ -1,0 +1,11 @@
+{
+  "completed_utc": "2026-09-16T11:02:16.989388+00:00",
+  "config_snapshot_sha256": "bba216c6844cdfca3d11cbe29fb781ed54c6a54d3438ec00535ac27cccda7807",
+  "evaluation_seed": 42,
+  "method": "plain",
+  "schema_version": 2,
+  "search_seed": 43,
+  "started_utc": "2026-09-15T20:59:59.758700+00:00",
+  "state": "completed",
+  "summary": "/workspace/code/MAP/results/map_llm/qwen3_4b_ab/seed-43/plain/summary.json"
+}

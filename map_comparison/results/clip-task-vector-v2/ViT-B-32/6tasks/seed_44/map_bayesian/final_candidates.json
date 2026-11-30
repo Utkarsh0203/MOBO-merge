@@ -1,0 +1,4202 @@
+[
+  {
+    "coefficient_key": "f06c11009ef2edba4fd3830911269c98e1451144ab211a526a97be53458d7613",
+    "coefficients": [
+      0.989379888471591,
+      0.21291368764449625,
+      0.001014597678174911,
+      0.9290328311370146,
+      0.38128096467654715,
+      0.02857722352925743
+    ],
+    "id": "final-0000",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.45533714854441404,
+          "completed_at": "2026-09-22T04:38:21.643902+00:00",
+          "correct": 3660,
+          "encoder_merges_performed": 0,
+          "seconds": 12.435277396114543,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:38:09.208617+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.34379989356040447,
+          "completed_at": "2026-09-22T04:38:25.132196+00:00",
+          "correct": 646,
+          "encoder_merges_performed": 0,
+          "seconds": 2.291183670051396,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:38:22.841004+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.19777777777777777,
+          "completed_at": "2026-09-22T04:38:29.419719+00:00",
+          "correct": 534,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2786050180438906,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:38:27.141108+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.12953285827395092,
+          "completed_at": "2026-09-22T04:38:06.751886+00:00",
+          "correct": 1636,
+          "encoder_merges_performed": 0,
+          "seconds": 8.566049186047167,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:37:58.185833+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.9965,
+          "completed_at": "2026-09-22T04:37:35.269851+00:00",
+          "correct": 9965,
+          "encoder_merges_performed": 0,
+          "seconds": 6.6814459229353815,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:37:28.588398+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.5888521819299324,
+          "completed_at": "2026-09-22T04:37:55.851722+00:00",
+          "correct": 15329,
+          "encoder_merges_performed": 0,
+          "seconds": 16.86359714786522,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:37:38.988123+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.5417690417690417,
+          "completed_at": "2026-09-22T04:38:09.172558+00:00",
+          "correct": 441,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3794068871065974,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:38:06.793143+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.3776595744680851,
+          "completed_at": "2026-09-22T04:38:22.790828+00:00",
+          "correct": 142,
+          "encoder_merges_performed": 0,
+          "seconds": 1.091746544931084,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:38:21.699074+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.1912037037037037,
+          "completed_at": "2026-09-22T04:38:27.096940+00:00",
+          "correct": 413,
+          "encoder_merges_performed": 0,
+          "seconds": 1.9269222379662097,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:38:25.170010+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.13063063063063063,
+          "completed_at": "2026-09-22T04:37:58.139613+00:00",
+          "correct": 348,
+          "encoder_merges_performed": 0,
+          "seconds": 2.25291850999929,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:37:55.886685+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.9944,
+          "completed_at": "2026-09-22T04:37:28.555655+00:00",
+          "correct": 4972,
+          "encoder_merges_performed": 1,
+          "seconds": 4.568400060990825,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:37:23.987247+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.5404,
+          "completed_at": "2026-09-22T04:37:38.953083+00:00",
+          "correct": 2702,
+          "encoder_merges_performed": 0,
+          "seconds": 3.650175917893648,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:37:35.302898+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.989379888471591,
+        0.21291368764449625,
+        0.001014597678174911,
+        0.9290328311370146,
+        0.38128096467654715,
+        0.02857722352925743
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9998531415895676,
+        0.6218158047158262,
+        0.16283895314220392,
+        3.0491681804497176e-123,
+        1.6541659523327382e-127,
+        1.9971097839005283e-69
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "ab8024eb516af1cbd19996fbd35e4778571315ad3ff21231cdaf5344d9e2f6b0",
+    "coefficients": [
+      0.0057759121698140615,
+      0.9406755634074249,
+      0.7361489888118665,
+      0.9978507374548503,
+      0.13698390150104,
+      0.001053467016174179
+    ],
+    "id": "final-0001",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.32060213983578006,
+          "completed_at": "2026-09-22T04:39:27.773590+00:00",
+          "correct": 2577,
+          "encoder_merges_performed": 0,
+          "seconds": 12.518671855097637,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:39:15.254913+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.1692389568919638,
+          "completed_at": "2026-09-22T04:39:31.377945+00:00",
+          "correct": 318,
+          "encoder_merges_performed": 0,
+          "seconds": 2.354264182969928,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:39:29.023675+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.12703703703703703,
+          "completed_at": "2026-09-22T04:39:35.667191+00:00",
+          "correct": 343,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2983458200469613,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:39:33.368842+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.8612034837688044,
+          "completed_at": "2026-09-22T04:39:12.815905+00:00",
+          "correct": 10877,
+          "encoder_merges_performed": 0,
+          "seconds": 8.79046540800482,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:39:04.025433+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.7907,
+          "completed_at": "2026-09-22T04:38:40.720493+00:00",
+          "correct": 7907,
+          "encoder_merges_performed": 0,
+          "seconds": 6.856558870989829,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:38:33.863924+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.9408036263060848,
+          "completed_at": "2026-09-22T04:39:01.658241+00:00",
+          "correct": 24491,
+          "encoder_merges_performed": 0,
+          "seconds": 17.083512229844928,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:38:44.574722+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.3820638820638821,
+          "completed_at": "2026-09-22T04:39:15.216155+00:00",
+          "correct": 311,
+          "encoder_merges_performed": 0,
+          "seconds": 2.352441028924659,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:39:12.863706+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.18617021276595744,
+          "completed_at": "2026-09-22T04:39:28.973972+00:00",
+          "correct": 70,
+          "encoder_merges_performed": 0,
+          "seconds": 1.1504412998910993,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:39:27.823519+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.12083333333333333,
+          "completed_at": "2026-09-22T04:39:33.320482+00:00",
+          "correct": 261,
+          "encoder_merges_performed": 0,
+          "seconds": 1.90289912908338,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:39:31.417575+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.9166666666666666,
+          "completed_at": "2026-09-22T04:39:03.982155+00:00",
+          "correct": 2442,
+          "encoder_merges_performed": 0,
+          "seconds": 2.276438697008416,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:39:01.705710+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.7838,
+          "completed_at": "2026-09-22T04:38:33.830506+00:00",
+          "correct": 3919,
+          "encoder_merges_performed": 1,
+          "seconds": 4.326059428974986,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:38:29.504440+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.9292,
+          "completed_at": "2026-09-22T04:38:44.538061+00:00",
+          "correct": 4646,
+          "encoder_merges_performed": 0,
+          "seconds": 3.780832221964374,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:38:40.757224+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.0057759121698140615,
+        0.9406755634074249,
+        0.7361489888118665,
+        0.9978507374548503,
+        0.13698390150104,
+        0.001053467016174179
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9874108001949411,
+        0.987561028051791,
+        0.9945977542805113,
+        1.8624240386722611e-94,
+        7.124576406741285e-218,
+        1.7650942224032618e-128
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "1368d411c04ec0a64de4892e522094166be7ee40c43e6c5f860cdd28287048be",
+    "coefficients": [
+      0.012980966662827515,
+      0.26137020598924005,
+      0.9987410959496275,
+      0.9994251973708151,
+      0.0013660516347785978,
+      0.0016885098621866631
+    ],
+    "id": "final-0002",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.4516048768350336,
+          "completed_at": "2026-09-22T04:40:33.289775+00:00",
+          "correct": 3630,
+          "encoder_merges_performed": 0,
+          "seconds": 12.679981712950394,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:40:20.609788+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.16870675891431614,
+          "completed_at": "2026-09-22T04:40:36.886958+00:00",
+          "correct": 317,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3984646210446954,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:40:34.488482+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.11444444444444445,
+          "completed_at": "2026-09-22T04:40:41.197292+00:00",
+          "correct": 309,
+          "encoder_merges_performed": 0,
+          "seconds": 2.289276442024857,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:40:38.908010+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.9806809184481393,
+          "completed_at": "2026-09-22T04:40:18.254834+00:00",
+          "correct": 12386,
+          "encoder_merges_performed": 0,
+          "seconds": 8.553593587130308,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:40:09.701228+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.5315,
+          "completed_at": "2026-09-22T04:39:46.759571+00:00",
+          "correct": 5315,
+          "encoder_merges_performed": 0,
+          "seconds": 6.692294388078153,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:39:40.067270+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.6547326367547633,
+          "completed_at": "2026-09-22T04:40:07.403776+00:00",
+          "correct": 17044,
+          "encoder_merges_performed": 0,
+          "seconds": 16.901992561062798,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:39:50.501775+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.5356265356265356,
+          "completed_at": "2026-09-22T04:40:20.559902+00:00",
+          "correct": 436,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2628093829844147,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:40:18.297085+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.18617021276595744,
+          "completed_at": "2026-09-22T04:40:34.440377+00:00",
+          "correct": 70,
+          "encoder_merges_performed": 0,
+          "seconds": 1.0989726439584047,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:40:33.341395+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.10555555555555556,
+          "completed_at": "2026-09-22T04:40:38.861544+00:00",
+          "correct": 228,
+          "encoder_merges_performed": 0,
+          "seconds": 1.9333559880033135,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:40:36.928180+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.996996996996997,
+          "completed_at": "2026-09-22T04:40:09.649210+00:00",
+          "correct": 2656,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2055663659702986,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:40:07.443637+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.5348,
+          "completed_at": "2026-09-22T04:39:40.033178+00:00",
+          "correct": 2674,
+          "encoder_merges_performed": 1,
+          "seconds": 4.291446155169979,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:39:35.741723+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.6258,
+          "completed_at": "2026-09-22T04:39:50.466870+00:00",
+          "correct": 3129,
+          "encoder_merges_performed": 0,
+          "seconds": 3.6733268979005516,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:39:46.793536+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.012980966662827515,
+        0.26137020598924005,
+        0.9987410959496275,
+        0.9994251973708151,
+        0.0013660516347785978,
+        0.0016885098621866631
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9166654380912297,
+        0.8900822800946616,
+        0.999844522657699,
+        1.0,
+        1.0,
+        7.124576406741285e-218
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "009bcaa439c824ee5db748b41e904a8cedcae2e09741dfc873cc45585f1161f6",
+    "coefficients": [
+      0.24001685435473785,
+      0.12154581359936378,
+      0.21113137120231662,
+      0.9841013752733123,
+      0.005280955016363421,
+      0.015681827773537604
+    ],
+    "id": "final-0003",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.761259019656631,
+          "completed_at": "2026-09-22T04:41:39.111309+00:00",
+          "correct": 6119,
+          "encoder_merges_performed": 0,
+          "seconds": 12.584450633032247,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:41:26.526853+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.3571048430015966,
+          "completed_at": "2026-09-22T04:41:42.697273+00:00",
+          "correct": 671,
+          "encoder_merges_performed": 0,
+          "seconds": 2.421387729002163,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:41:40.275878+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.3337037037037037,
+          "completed_at": "2026-09-22T04:41:47.051312+00:00",
+          "correct": 901,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3362676580436528,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:41:44.715036+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.61298495645289,
+          "completed_at": "2026-09-22T04:41:24.222967+00:00",
+          "correct": 7742,
+          "encoder_merges_performed": 0,
+          "seconds": 8.548060282832012,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:41:15.674897+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.9463,
+          "completed_at": "2026-09-22T04:40:52.339211+00:00",
+          "correct": 9463,
+          "encoder_merges_performed": 0,
+          "seconds": 6.729207917116582,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:40:45.609995+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.6355639213275968,
+          "completed_at": "2026-09-22T04:41:13.297452+00:00",
+          "correct": 16545,
+          "encoder_merges_performed": 0,
+          "seconds": 17.1322214580141,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:40:56.165222+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.9041769041769042,
+          "completed_at": "2026-09-22T04:41:26.477776+00:00",
+          "correct": 736,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2139381649903953,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:41:24.263829+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.34308510638297873,
+          "completed_at": "2026-09-22T04:41:40.233363+00:00",
+          "correct": 129,
+          "encoder_merges_performed": 0,
+          "seconds": 1.0775754619389772,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:41:39.155779+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.3282407407407407,
+          "completed_at": "2026-09-22T04:41:44.673517+00:00",
+          "correct": 709,
+          "encoder_merges_performed": 0,
+          "seconds": 1.9343723370693624,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:41:42.739137+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.6201201201201201,
+          "completed_at": "2026-09-22T04:41:15.633837+00:00",
+          "correct": 1652,
+          "encoder_merges_performed": 0,
+          "seconds": 2.294625024078414,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:41:13.339207+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.9442,
+          "completed_at": "2026-09-22T04:40:45.569160+00:00",
+          "correct": 4721,
+          "encoder_merges_performed": 1,
+          "seconds": 4.289879804942757,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:40:41.279273+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.591,
+          "completed_at": "2026-09-22T04:40:56.130756+00:00",
+          "correct": 2955,
+          "encoder_merges_performed": 0,
+          "seconds": 3.755647972924635,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:40:52.375101+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.24001685435473785,
+        0.12154581359936378,
+        0.21113137120231662,
+        0.9841013752733123,
+        0.005280955016363421,
+        0.015681827773537604
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.967257537278056,
+        0.6518162890201679,
+        0.7883096934121359,
+        1.0,
+        0.9999999999999987,
+        1.0124538511322777e-28
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "0015ffa1e480d6dfd92e040d684472fd7caf187e6ccb40f8c1722a8514849988",
+    "coefficients": [
+      0.9927926637467424,
+      0.21308218178075997,
+      0.0646638649988609,
+      0.930498752886785,
+      0.37608781816878045,
+      0.17908816991685914
+    ],
+    "id": "final-0004",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.43082856431948247,
+          "completed_at": "2026-09-22T04:42:44.853684+00:00",
+          "correct": 3463,
+          "encoder_merges_performed": 0,
+          "seconds": 12.826494454871863,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:42:32.027182+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.33102714209686,
+          "completed_at": "2026-09-22T04:42:48.364803+00:00",
+          "correct": 622,
+          "encoder_merges_performed": 0,
+          "seconds": 2.380894193891436,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:42:45.983902+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.24703703703703703,
+          "completed_at": "2026-09-22T04:42:52.562458+00:00",
+          "correct": 667,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2404490280896425,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:42:50.322001+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.15114806017418844,
+          "completed_at": "2026-09-22T04:42:29.639703+00:00",
+          "correct": 1909,
+          "encoder_merges_performed": 0,
+          "seconds": 8.531809056876227,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:42:21.107878+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.9964,
+          "completed_at": "2026-09-22T04:41:58.068314+00:00",
+          "correct": 9964,
+          "encoder_merges_performed": 0,
+          "seconds": 6.599981131032109,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:41:51.468329+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.5883527965580824,
+          "completed_at": "2026-09-22T04:42:18.735748+00:00",
+          "correct": 15316,
+          "encoder_merges_performed": 0,
+          "seconds": 16.834536843933165,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:42:01.901203+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.5098280098280098,
+          "completed_at": "2026-09-22T04:42:31.980647+00:00",
+          "correct": 415,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2982903770171106,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:42:29.682347+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.3617021276595745,
+          "completed_at": "2026-09-22T04:42:45.935727+00:00",
+          "correct": 136,
+          "encoder_merges_performed": 0,
+          "seconds": 1.038942325860262,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:42:44.896776+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.25277777777777777,
+          "completed_at": "2026-09-22T04:42:50.278226+00:00",
+          "correct": 546,
+          "encoder_merges_performed": 0,
+          "seconds": 1.8620640290901065,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:42:48.416155+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.15503003003003002,
+          "completed_at": "2026-09-22T04:42:21.062522+00:00",
+          "correct": 413,
+          "encoder_merges_performed": 0,
+          "seconds": 2.287650021025911,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:42:18.774866+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.9942,
+          "completed_at": "2026-09-22T04:41:51.422962+00:00",
+          "correct": 4971,
+          "encoder_merges_performed": 1,
+          "seconds": 4.286117146955803,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:41:47.136835+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.5394,
+          "completed_at": "2026-09-22T04:42:01.857162+00:00",
+          "correct": 2697,
+          "encoder_merges_performed": 0,
+          "seconds": 3.74385400605388,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:41:58.113290+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.9927926637467424,
+        0.21308218178075997,
+        0.0646638649988609,
+        0.930498752886785,
+        0.37608781816878045,
+        0.17908816991685914
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9997084933282733,
+        0.5719976791278404,
+        0.2057098407706144,
+        3.109562985840651e-93,
+        1.0,
+        7.124576406741285e-218
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "00ed58cb095b1df1a5da92c5c1f5cd1de4b76e0e0cce3e6a355ceadb8946356c",
+    "coefficients": [
+      0.027274334682383772,
+      0.1324464278607076,
+      0.2574485304723695,
+      0.03952327277852871,
+      0.0046943845561063235,
+      0.01248102848676556
+    ],
+    "id": "final-0005",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.6001492908683752,
+          "completed_at": "2026-09-22T04:43:50.643422+00:00",
+          "correct": 4824,
+          "encoder_merges_performed": 0,
+          "seconds": 12.60264233709313,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:43:38.040772+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.42096860031931876,
+          "completed_at": "2026-09-22T04:43:54.185348+00:00",
+          "correct": 791,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3507800209335983,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:43:51.834559+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.3537037037037037,
+          "completed_at": "2026-09-22T04:43:58.533993+00:00",
+          "correct": 955,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2646548880729824,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:43:56.269330+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.8152810768012668,
+          "completed_at": "2026-09-22T04:43:35.625793+00:00",
+          "correct": 10297,
+          "encoder_merges_performed": 0,
+          "seconds": 8.515855228994042,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:43:27.109927+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.7236,
+          "completed_at": "2026-09-22T04:43:03.900549+00:00",
+          "correct": 7236,
+          "encoder_merges_performed": 0,
+          "seconds": 6.777825026074424,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:42:57.122716+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.6909188690842041,
+          "completed_at": "2026-09-22T04:43:24.720854+00:00",
+          "correct": 17986,
+          "encoder_merges_performed": 0,
+          "seconds": 17.003110494930297,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:43:07.717737+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.5872235872235873,
+          "completed_at": "2026-09-22T04:43:37.992715+00:00",
+          "correct": 478,
+          "encoder_merges_performed": 0,
+          "seconds": 2.319192530820146,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:43:35.673519+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.4175531914893617,
+          "completed_at": "2026-09-22T04:43:51.787645+00:00",
+          "correct": 157,
+          "encoder_merges_performed": 0,
+          "seconds": 1.1011305919382721,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:43:50.686507+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.37037037037037035,
+          "completed_at": "2026-09-22T04:43:56.224533+00:00",
+          "correct": 800,
+          "encoder_merges_performed": 0,
+          "seconds": 1.9940336598083377,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:43:54.230493+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.8494744744744744,
+          "completed_at": "2026-09-22T04:43:27.067705+00:00",
+          "correct": 2263,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2977023171260953,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:43:24.769987+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.721,
+          "completed_at": "2026-09-22T04:42:57.077644+00:00",
+          "correct": 3605,
+          "encoder_merges_performed": 1,
+          "seconds": 4.426814793841913,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:42:52.650824+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.6318,
+          "completed_at": "2026-09-22T04:43:07.674545+00:00",
+          "correct": 3159,
+          "encoder_merges_performed": 0,
+          "seconds": 3.729162053903565,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:43:03.945376+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.027274334682383772,
+        0.1324464278607076,
+        0.2574485304723695,
+        0.03952327277852871,
+        0.0046943845561063235,
+        0.01248102848676556
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.7157331834396877,
+        0.6717259398485154,
+        0.7999806546107805,
+        6.166915031312896e-133,
+        3.685079711070647e-17,
+        1.0
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "692abba9dcd12ebe0d3f2b9b32342b3d4242fc79a03c67e701a3e6ed8f3662ee",
+    "coefficients": [
+      0.37692171372390204,
+      0.9574270498738682,
+      0.06693895005390338,
+      0.9965847348311893,
+      0.09718502210819241,
+      0.0040624336003902625
+    ],
+    "id": "final-0006",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.4738740980343369,
+          "completed_at": "2026-09-22T04:44:56.349555+00:00",
+          "correct": 3809,
+          "encoder_merges_performed": 0,
+          "seconds": 12.703842874150723,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:44:43.645706+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.23416711016498137,
+          "completed_at": "2026-09-22T04:44:59.859512+00:00",
+          "correct": 440,
+          "encoder_merges_performed": 0,
+          "seconds": 2.343835286097601,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:44:57.515670+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.23185185185185186,
+          "completed_at": "2026-09-22T04:45:04.146479+00:00",
+          "correct": 626,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2684953559655696,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:45:01.877979+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.29382422802850355,
+          "completed_at": "2026-09-22T04:44:41.257671+00:00",
+          "correct": 3711,
+          "encoder_merges_performed": 0,
+          "seconds": 8.448725732974708,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:44:32.808939+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.9729,
+          "completed_at": "2026-09-22T04:44:09.705060+00:00",
+          "correct": 9729,
+          "encoder_merges_performed": 0,
+          "seconds": 6.747896979795769,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:44:02.957155+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.968039336201598,
+          "completed_at": "2026-09-22T04:44:30.455733+00:00",
+          "correct": 25200,
+          "encoder_merges_performed": 0,
+          "seconds": 16.94848686293699,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:44:13.507235+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.5823095823095823,
+          "completed_at": "2026-09-22T04:44:43.606985+00:00",
+          "correct": 474,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3058223749976605,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:44:41.301158+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.23138297872340424,
+          "completed_at": "2026-09-22T04:44:57.470740+00:00",
+          "correct": 87,
+          "encoder_merges_performed": 0,
+          "seconds": 1.0787930090446025,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:44:56.391939+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.23564814814814813,
+          "completed_at": "2026-09-22T04:45:01.829265+00:00",
+          "correct": 509,
+          "encoder_merges_performed": 0,
+          "seconds": 1.9157097758725286,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:44:59.913548+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.2668918918918919,
+          "completed_at": "2026-09-22T04:44:32.763218+00:00",
+          "correct": 711,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2680400020908564,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:44:30.495171+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.9686,
+          "completed_at": "2026-09-22T04:44:02.923261+00:00",
+          "correct": 4843,
+          "encoder_merges_performed": 1,
+          "seconds": 4.29172240011394,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:43:58.631532+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.9502,
+          "completed_at": "2026-09-22T04:44:13.473237+00:00",
+          "correct": 4751,
+          "encoder_merges_performed": 0,
+          "seconds": 3.7225138689391315,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:44:09.750716+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.37692171372390204,
+        0.9574270498738682,
+        0.06693895005390338,
+        0.9965847348311893,
+        0.09718502210819241,
+        0.0040624336003902625
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9933137617874691,
+        0.9495342941017114,
+        0.3076385918615345,
+        1.0,
+        7.124576406741285e-218,
+        1.0
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "ee74f8a71ca4fd2721d7a984cdcf132d9900f603ec815a4f060ebbb97d041fad",
+    "coefficients": [
+      0.0015301193021678913,
+      0.1324464278607076,
+      0.421027975616789,
+      0.35699048274620426,
+      0.0005038759400059744,
+      0.17016017466567368
+    ],
+    "id": "final-0007",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.6940781288877831,
+          "completed_at": "2026-09-22T04:46:02.244142+00:00",
+          "correct": 5579,
+          "encoder_merges_performed": 0,
+          "seconds": 12.83588471612893,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:45:49.408251+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.3943587014369345,
+          "completed_at": "2026-09-22T04:46:05.821829+00:00",
+          "correct": 741,
+          "encoder_merges_performed": 0,
+          "seconds": 2.36854854086414,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:46:03.453273+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.6255555555555555,
+          "completed_at": "2026-09-22T04:46:10.177951+00:00",
+          "correct": 1689,
+          "encoder_merges_performed": 0,
+          "seconds": 2.335560604231432,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:46:07.842384+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.9435471100554236,
+          "completed_at": "2026-09-22T04:45:47.014331+00:00",
+          "correct": 11917,
+          "encoder_merges_performed": 0,
+          "seconds": 8.560704354895279,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:45:38.453624+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.6569,
+          "completed_at": "2026-09-22T04:45:15.334207+00:00",
+          "correct": 6569,
+          "encoder_merges_performed": 0,
+          "seconds": 6.707180825062096,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:45:08.627021+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.6667562999385371,
+          "completed_at": "2026-09-22T04:45:36.041643+00:00",
+          "correct": 17357,
+          "encoder_merges_performed": 0,
+          "seconds": 16.93349724006839,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:45:19.108138+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.7665847665847666,
+          "completed_at": "2026-09-22T04:45:49.368874+00:00",
+          "correct": 624,
+          "encoder_merges_performed": 0,
+          "seconds": 2.310841087019071,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:45:47.058026+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.3776595744680851,
+          "completed_at": "2026-09-22T04:46:03.405782+00:00",
+          "correct": 142,
+          "encoder_merges_performed": 0,
+          "seconds": 1.118030889192596,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:46:02.287743+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.6337962962962963,
+          "completed_at": "2026-09-22T04:46:07.798114+00:00",
+          "correct": 1369,
+          "encoder_merges_performed": 0,
+          "seconds": 1.9330875189043581,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:46:05.865021+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.9684684684684685,
+          "completed_at": "2026-09-22T04:45:38.410422+00:00",
+          "correct": 2580,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3286530149634928,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:45:36.081760+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.6544,
+          "completed_at": "2026-09-22T04:45:08.591635+00:00",
+          "correct": 3272,
+          "encoder_merges_performed": 1,
+          "seconds": 4.370899578789249,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:45:04.220727+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.6166,
+          "completed_at": "2026-09-22T04:45:19.071863+00:00",
+          "correct": 3083,
+          "encoder_merges_performed": 0,
+          "seconds": 3.685799386817962,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:45:15.386058+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.0015301193021678913,
+        0.1324464278607076,
+        0.421027975616789,
+        0.35699048274620426,
+        0.0005038759400059744,
+        0.17016017466567368
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.5595103505313419,
+        0.589397503490597,
+        0.9251203051917744,
+        1.0,
+        3.676685287446638e-14,
+        1.5364498989703483e-30
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "27835d842555dd5ca4ad17c8d47432b4c34528a9b9f4def4b529020e75577a89",
+    "coefficients": [
+      0.0017944864752040546,
+      0.7453136353333839,
+      0.0006662649462223919,
+      0.001758519512613188,
+      0.756151300813207,
+      0.010456423745961493
+    ],
+    "id": "final-0008",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.4293356556357303,
+          "completed_at": "2026-09-22T04:47:07.887867+00:00",
+          "correct": 3451,
+          "encoder_merges_performed": 0,
+          "seconds": 12.531684066867456,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:46:55.356176+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.6934539648749335,
+          "completed_at": "2026-09-22T04:47:11.407786+00:00",
+          "correct": 1303,
+          "encoder_merges_performed": 0,
+          "seconds": 2.344646360957995,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:47:09.063130+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.19185185185185186,
+          "completed_at": "2026-09-22T04:47:15.759601+00:00",
+          "correct": 518,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2972757890820503,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:47:13.462319+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.3488519398258116,
+          "completed_at": "2026-09-22T04:46:52.974919+00:00",
+          "correct": 4406,
+          "encoder_merges_performed": 0,
+          "seconds": 8.578635026933625,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:46:44.396277+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.8733,
+          "completed_at": "2026-09-22T04:46:21.482042+00:00",
+          "correct": 8733,
+          "encoder_merges_performed": 0,
+          "seconds": 6.715264135971665,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:46:14.766770+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.9690765212046711,
+          "completed_at": "2026-09-22T04:46:42.047360+00:00",
+          "correct": 25227,
+          "encoder_merges_performed": 0,
+          "seconds": 16.82698836689815,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:46:25.220365+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.40540540540540543,
+          "completed_at": "2026-09-22T04:46:55.317127+00:00",
+          "correct": 330,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2986698031891137,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:46:53.018451+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.6861702127659575,
+          "completed_at": "2026-09-22T04:47:09.017260+00:00",
+          "correct": 258,
+          "encoder_merges_performed": 0,
+          "seconds": 1.0837375822011381,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:47:07.933515+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.20277777777777778,
+          "completed_at": "2026-09-22T04:47:13.413434+00:00",
+          "correct": 438,
+          "encoder_merges_performed": 0,
+          "seconds": 1.9606897949706763,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:47:11.452736+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.3303303303303303,
+          "completed_at": "2026-09-22T04:46:44.339814+00:00",
+          "correct": 880,
+          "encoder_merges_performed": 0,
+          "seconds": 2.250922763021663,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:46:42.088885+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.862,
+          "completed_at": "2026-09-22T04:46:14.731468+00:00",
+          "correct": 4310,
+          "encoder_merges_performed": 1,
+          "seconds": 4.468829340068623,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:46:10.262632+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.9578,
+          "completed_at": "2026-09-22T04:46:25.185635+00:00",
+          "correct": 4789,
+          "encoder_merges_performed": 0,
+          "seconds": 3.6671525919809937,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:46:21.518474+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.0017944864752040546,
+        0.7453136353333839,
+        0.0006662649462223919,
+        0.001758519512613188,
+        0.756151300813207,
+        0.010456423745961493
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.8710392784674612,
+        0.9637115028396672,
+        0.4463336375829257,
+        0.22975448350277386,
+        1.0,
+        1.0
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "3a47656e3ef133678498020e15ccf7405e83046b5a9d22fc23e719a6c9a3a7a8",
+    "coefficients": [
+      0.000732894371849778,
+      0.1305865009541469,
+      0.25255748575522574,
+      0.3023705571495654,
+      0.004684704576171879,
+      0.06546872786806725
+    ],
+    "id": "final-0009",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.7027867628763373,
+          "completed_at": "2026-09-22T04:48:14.016214+00:00",
+          "correct": 5649,
+          "encoder_merges_performed": 0,
+          "seconds": 12.668462443863973,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:48:01.347745+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.417243214475785,
+          "completed_at": "2026-09-22T04:48:17.517989+00:00",
+          "correct": 784,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3548202260863036,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:48:15.163165+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.47333333333333333,
+          "completed_at": "2026-09-22T04:48:21.807987+00:00",
+          "correct": 1278,
+          "encoder_merges_performed": 0,
+          "seconds": 2.280476912856102,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:48:19.527503+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.7922406967537609,
+          "completed_at": "2026-09-22T04:47:58.884181+00:00",
+          "correct": 10006,
+          "encoder_merges_performed": 0,
+          "seconds": 8.543144833063707,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:47:50.341031+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.6732,
+          "completed_at": "2026-09-22T04:47:27.169320+00:00",
+          "correct": 6732,
+          "encoder_merges_performed": 0,
+          "seconds": 6.748050021007657,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:47:20.421264+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.6561539643515673,
+          "completed_at": "2026-09-22T04:47:47.907296+00:00",
+          "correct": 17081,
+          "encoder_merges_performed": 0,
+          "seconds": 16.91751676914282,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:47:30.989770+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.7592137592137592,
+          "completed_at": "2026-09-22T04:48:01.297070+00:00",
+          "correct": 618,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3583218418061733,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:47:58.938740+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.4148936170212766,
+          "completed_at": "2026-09-22T04:48:15.115745+00:00",
+          "correct": 156,
+          "encoder_merges_performed": 0,
+          "seconds": 1.0529598160646856,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:48:14.062777+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.4962962962962963,
+          "completed_at": "2026-09-22T04:48:19.481200+00:00",
+          "correct": 1072,
+          "encoder_merges_performed": 0,
+          "seconds": 1.9173178761266172,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:48:17.563877+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.8269519519519519,
+          "completed_at": "2026-09-22T04:47:50.285041+00:00",
+          "correct": 2203,
+          "encoder_merges_performed": 0,
+          "seconds": 2.335081471828744,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:47:47.949955+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.6742,
+          "completed_at": "2026-09-22T04:47:20.374704+00:00",
+          "correct": 3371,
+          "encoder_merges_performed": 1,
+          "seconds": 4.530595293035731,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:47:15.844094+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.6044,
+          "completed_at": "2026-09-22T04:47:30.952320+00:00",
+          "correct": 3022,
+          "encoder_merges_performed": 0,
+          "seconds": 3.7445258491206914,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:47:27.207788+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.000732894371849778,
+        0.1305865009541469,
+        0.25255748575522574,
+        0.3023705571495654,
+        0.004684704576171879,
+        0.06546872786806725
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.6086236910306128,
+        0.5651421141960948,
+        0.771312400216227,
+        1.0,
+        0.9999936558500486,
+        0.9930241857063961
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "a7fe5a491af969c4bb78d5062dfb5ef2a9661f10eec843aa596c21d284fff43a",
+    "coefficients": [
+      0.00011115160626253354,
+      0.1327082402252692,
+      0.7218723505057291,
+      0.3028595400563835,
+      0.00048590608809081403,
+      0.015479604499223108
+    ],
+    "id": "final-0010",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.6168201045036079,
+          "completed_at": "2026-09-22T04:49:20.033983+00:00",
+          "correct": 4958,
+          "encoder_merges_performed": 0,
+          "seconds": 12.850152489030734,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:49:07.183825+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.34060670569451834,
+          "completed_at": "2026-09-22T04:49:23.577642+00:00",
+          "correct": 640,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3571119469124824,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:49:21.220523+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.302962962962963,
+          "completed_at": "2026-09-22T04:49:27.959752+00:00",
+          "correct": 818,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3206377839669585,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:49:25.639105+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.9877276326207443,
+          "completed_at": "2026-09-22T04:49:04.723389+00:00",
+          "correct": 12475,
+          "encoder_merges_performed": 0,
+          "seconds": 8.51784960203804,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:48:56.205535+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.5875,
+          "completed_at": "2026-09-22T04:48:33.278620+00:00",
+          "correct": 5875,
+          "encoder_merges_performed": 0,
+          "seconds": 6.7848232861142606,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:48:26.493788+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.6656038721573448,
+          "completed_at": "2026-09-22T04:48:53.882980+00:00",
+          "correct": 17327,
+          "encoder_merges_performed": 0,
+          "seconds": 16.78261979785748,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:48:37.100354+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.64004914004914,
+          "completed_at": "2026-09-22T04:49:07.139655+00:00",
+          "correct": 521,
+          "encoder_merges_performed": 0,
+          "seconds": 2.369706980884075,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:49:04.769940+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.32180851063829785,
+          "completed_at": "2026-09-22T04:49:21.174147+00:00",
+          "correct": 121,
+          "encoder_merges_performed": 0,
+          "seconds": 1.0949967799242586,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:49:20.079142+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.3055555555555556,
+          "completed_at": "2026-09-22T04:49:25.592875+00:00",
+          "correct": 660,
+          "encoder_merges_performed": 0,
+          "seconds": 1.9592266019899398,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:49:23.633642+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.9988738738738738,
+          "completed_at": "2026-09-22T04:48:56.150341+00:00",
+          "correct": 2661,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2238503789994866,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:48:53.926486+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.5828,
+          "completed_at": "2026-09-22T04:48:26.450273+00:00",
+          "correct": 2914,
+          "encoder_merges_performed": 1,
+          "seconds": 4.559796154964715,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:48:21.890470+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.622,
+          "completed_at": "2026-09-22T04:48:37.053177+00:00",
+          "correct": 3110,
+          "encoder_merges_performed": 0,
+          "seconds": 3.736722911009565,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:48:33.316445+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.00011115160626253354,
+        0.1327082402252692,
+        0.7218723505057291,
+        0.3028595400563835,
+        0.00048590608809081403,
+        0.015479604499223108
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.6511345577917991,
+        0.6551977810408752,
+        0.9928345621682925,
+        4.737429122902916e-75,
+        0.9999999999496356,
+        1.958391202631852e-100
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "78221b4d4c58d475af80a130bdc062a45105a1b8b9e661acdb9efa20b976016a",
+    "coefficients": [
+      0.989379888471591,
+      0.6500694679730141,
+      0.001014597678174911,
+      0.9290328311370146,
+      0.38128096467654715,
+      0.03091723271553274
+    ],
+    "id": "final-0011",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.2788006966907191,
+          "completed_at": "2026-09-22T04:50:26.093636+00:00",
+          "correct": 2241,
+          "encoder_merges_performed": 0,
+          "seconds": 12.643687047064304,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:50:13.449944+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.22245875465673232,
+          "completed_at": "2026-09-22T04:50:29.627336+00:00",
+          "correct": 418,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3483041138388216,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:50:27.279023+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.21814814814814815,
+          "completed_at": "2026-09-22T04:50:33.969143+00:00",
+          "correct": 589,
+          "encoder_merges_performed": 0,
+          "seconds": 2.308357636909932,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:50:31.660778+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.10015835312747427,
+          "completed_at": "2026-09-22T04:50:11.025086+00:00",
+          "correct": 1265,
+          "encoder_merges_performed": 0,
+          "seconds": 8.506863465998322,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:50:02.518215+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.9947,
+          "completed_at": "2026-09-22T04:49:39.428421+00:00",
+          "correct": 9947,
+          "encoder_merges_performed": 0,
+          "seconds": 6.761266593122855,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:49:32.667147+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.8246773202212662,
+          "completed_at": "2026-09-22T04:50:00.111359+00:00",
+          "correct": 21468,
+          "encoder_merges_performed": 0,
+          "seconds": 16.820007988018915,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:49:43.291345+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.32678132678132676,
+          "completed_at": "2026-09-22T04:50:13.399252+00:00",
+          "correct": 266,
+          "encoder_merges_performed": 0,
+          "seconds": 2.325428305892274,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:50:11.073817+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.2473404255319149,
+          "completed_at": "2026-09-22T04:50:27.226782+00:00",
+          "correct": 93,
+          "encoder_merges_performed": 0,
+          "seconds": 1.0878115850500762,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:50:26.138955+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.21342592592592594,
+          "completed_at": "2026-09-22T04:50:31.614319+00:00",
+          "correct": 461,
+          "encoder_merges_performed": 0,
+          "seconds": 1.9286404140293598,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:50:29.685675+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.09872372372372372,
+          "completed_at": "2026-09-22T04:50:02.465264+00:00",
+          "correct": 263,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3116353270597756,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:50:00.153621+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.9944,
+          "completed_at": "2026-09-22T04:49:32.621762+00:00",
+          "correct": 4972,
+          "encoder_merges_performed": 1,
+          "seconds": 4.562438607914373,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:49:28.059317+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.7766,
+          "completed_at": "2026-09-22T04:49:43.249974+00:00",
+          "correct": 3883,
+          "encoder_merges_performed": 0,
+          "seconds": 3.7811873101163656,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:49:39.468779+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.989379888471591,
+        0.6500694679730141,
+        0.001014597678174911,
+        0.9290328311370146,
+        0.38128096467654715,
+        0.03091723271553274
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9995094317798484,
+        0.8339530144560958,
+        0.11997061403680967,
+        1.0,
+        7.124576406741285e-218,
+        7.124576406741285e-218
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "373aaa1dff2a5fc511cec567bbed339102aa97e32d9c5ecd43df70d97c42e906",
+    "coefficients": [
+      0.0015301193021678913,
+      0.1324464278607076,
+      0.26745242568460886,
+      0.30252910669511723,
+      0.0005038759400059744,
+      0.14995579874604764
+    ],
+    "id": "final-0012",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.6949489922866384,
+          "completed_at": "2026-09-22T04:51:32.410587+00:00",
+          "correct": 5586,
+          "encoder_merges_performed": 0,
+          "seconds": 12.956092671025544,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:51:19.454487+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.41245343267695583,
+          "completed_at": "2026-09-22T04:51:36.063106+00:00",
+          "correct": 775,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3854162839706987,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:51:33.677683+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.6611111111111111,
+          "completed_at": "2026-09-22T04:51:40.369065+00:00",
+          "correct": 1785,
+          "encoder_merges_performed": 0,
+          "seconds": 2.257246125023812,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:51:38.111812+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.8022169437846397,
+          "completed_at": "2026-09-22T04:51:17.065090+00:00",
+          "correct": 10132,
+          "encoder_merges_performed": 0,
+          "seconds": 8.620275890920311,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:51:08.444807+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.6761,
+          "completed_at": "2026-09-22T04:50:45.453451+00:00",
+          "correct": 6761,
+          "encoder_merges_performed": 0,
+          "seconds": 6.768470220034942,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:50:38.684976+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.6498156115550092,
+          "completed_at": "2026-09-22T04:51:06.080357+00:00",
+          "correct": 16916,
+          "encoder_merges_performed": 0,
+          "seconds": 16.870092435972765,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:50:49.210257+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.7555282555282555,
+          "completed_at": "2026-09-22T04:51:19.400092+00:00",
+          "correct": 615,
+          "encoder_merges_performed": 0,
+          "seconds": 2.290820016991347,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:51:17.109265+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.4148936170212766,
+          "completed_at": "2026-09-22T04:51:33.627984+00:00",
+          "correct": 156,
+          "encoder_merges_performed": 0,
+          "seconds": 1.1651751790195704,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:51:32.462804+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.6800925925925926,
+          "completed_at": "2026-09-22T04:51:38.066543+00:00",
+          "correct": 1469,
+          "encoder_merges_performed": 0,
+          "seconds": 1.9464517228771,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:51:36.120083+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.835960960960961,
+          "completed_at": "2026-09-22T04:51:08.389821+00:00",
+          "correct": 2227,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2675959579646587,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:51:06.122219+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.6736,
+          "completed_at": "2026-09-22T04:50:38.636903+00:00",
+          "correct": 3368,
+          "encoder_merges_performed": 1,
+          "seconds": 4.571034298976883,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:50:34.065863+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.5964,
+          "completed_at": "2026-09-22T04:50:49.164764+00:00",
+          "correct": 2982,
+          "encoder_merges_performed": 0,
+          "seconds": 3.6598662480246276,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:50:45.504893+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.0015301193021678913,
+        0.1324464278607076,
+        0.26745242568460886,
+        0.30252910669511723,
+        0.0005038759400059744,
+        0.14995579874604764
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.5636551749356224,
+        0.5542788667989557,
+        0.7884489322545929,
+        1.0,
+        5.368877135711909e-10,
+        0.9999999976153564
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "a5ba726459255e8e45a5e54a0dd3fb8d7eb7149a294d6e57fc3d89d90680fbe8",
+    "coefficients": [
+      0.07456909741998362,
+      0.9819862775967866,
+      0.7352582443157551,
+      0.9980429114286057,
+      0.0022478493463670346,
+      0.0015309011276293735
+    ],
+    "id": "final-0013",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.29920378203533216,
+          "completed_at": "2026-09-22T04:52:39.297240+00:00",
+          "correct": 2405,
+          "encoder_merges_performed": 0,
+          "seconds": 13.150608929106966,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:52:26.146626+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.1373070782331027,
+          "completed_at": "2026-09-22T04:52:42.931861+00:00",
+          "correct": 258,
+          "encoder_merges_performed": 0,
+          "seconds": 2.424792548874393,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:52:40.507060+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.1348148148148148,
+          "completed_at": "2026-09-22T04:52:47.329531+00:00",
+          "correct": 364,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3455896468367428,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:52:44.983934+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.8342834520981789,
+          "completed_at": "2026-09-22T04:52:23.722308+00:00",
+          "correct": 10537,
+          "encoder_merges_performed": 0,
+          "seconds": 8.73742256895639,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:52:14.984878+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.8475,
+          "completed_at": "2026-09-22T04:51:51.890043+00:00",
+          "correct": 8475,
+          "encoder_merges_performed": 0,
+          "seconds": 6.787640702212229,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:51:45.102397+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.9444529809465273,
+          "completed_at": "2026-09-22T04:52:12.629385+00:00",
+          "correct": 24586,
+          "encoder_merges_performed": 0,
+          "seconds": 16.87148645403795,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:51:55.757884+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.3476658476658477,
+          "completed_at": "2026-09-22T04:52:26.092566+00:00",
+          "correct": 283,
+          "encoder_merges_performed": 0,
+          "seconds": 2.324047167086974,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:52:23.768512+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.14361702127659576,
+          "completed_at": "2026-09-22T04:52:40.452977+00:00",
+          "correct": 54,
+          "encoder_merges_performed": 0,
+          "seconds": 1.1068830229341984,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:52:39.346088+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.13148148148148148,
+          "completed_at": "2026-09-22T04:52:44.933744+00:00",
+          "correct": 284,
+          "encoder_merges_performed": 0,
+          "seconds": 1.941736500011757,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:52:42.992002+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.8907657657657657,
+          "completed_at": "2026-09-22T04:52:14.928853+00:00",
+          "correct": 2373,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2554253309499472,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:52:12.673422+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.8374,
+          "completed_at": "2026-09-22T04:51:45.063068+00:00",
+          "correct": 4187,
+          "encoder_merges_performed": 1,
+          "seconds": 4.602111778920516,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:51:40.460951+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.9318,
+          "completed_at": "2026-09-22T04:51:55.710991+00:00",
+          "correct": 4659,
+          "encoder_merges_performed": 0,
+          "seconds": 3.7709512459114194,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:51:51.940034+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.07456909741998362,
+        0.9819862775967866,
+        0.7352582443157551,
+        0.9980429114286057,
+        0.0022478493463670346,
+        0.0015309011276293735
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9923823741970672,
+        0.9857125165225823,
+        0.9938834332490473,
+        1.0,
+        7.124576406741285e-218,
+        0.3826485928305133
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "ebf928ff9ea3083956cf2265f1a249f8cf200cbae47882cbbe99c4f32d42a1ec",
+    "coefficients": [
+      0.0015301193021678913,
+      0.1324464278607076,
+      0.421027975616789,
+      0.30252910669511723,
+      0.0005038759400059744,
+      0.17016017466567368
+    ],
+    "id": "final-0014",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.6752923612839015,
+          "completed_at": "2026-09-22T04:53:45.780333+00:00",
+          "correct": 5428,
+          "encoder_merges_performed": 0,
+          "seconds": 12.527826488018036,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:53:33.252499+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.3932943054816392,
+          "completed_at": "2026-09-22T04:53:49.535786+00:00",
+          "correct": 739,
+          "encoder_merges_performed": 0,
+          "seconds": 2.465141993947327,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:53:47.070636+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.6288888888888889,
+          "completed_at": "2026-09-22T04:53:54.097395+00:00",
+          "correct": 1698,
+          "encoder_merges_performed": 0,
+          "seconds": 2.385308591881767,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:53:51.712076+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.9448139350752177,
+          "completed_at": "2026-09-22T04:53:30.876372+00:00",
+          "correct": 11933,
+          "encoder_merges_performed": 0,
+          "seconds": 8.748147263890132,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:53:22.128219+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.6573,
+          "completed_at": "2026-09-22T04:52:58.807997+00:00",
+          "correct": 6573,
+          "encoder_merges_performed": 0,
+          "seconds": 6.758149589877576,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:52:52.049844+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.6691379840196681,
+          "completed_at": "2026-09-22T04:53:19.682007+00:00",
+          "correct": 17419,
+          "encoder_merges_performed": 0,
+          "seconds": 17.03219760907814,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:53:02.649805+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.726044226044226,
+          "completed_at": "2026-09-22T04:53:33.204523+00:00",
+          "correct": 591,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2818685439415276,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:53:30.922648+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.3829787234042553,
+          "completed_at": "2026-09-22T04:53:47.019167+00:00",
+          "correct": 144,
+          "encoder_merges_performed": 0,
+          "seconds": 1.1885464659426361,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:53:45.830612+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.6402777777777777,
+          "completed_at": "2026-09-22T04:53:51.663248+00:00",
+          "correct": 1383,
+          "encoder_merges_performed": 0,
+          "seconds": 2.068764034891501,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:53:49.594480+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.9707207207207207,
+          "completed_at": "2026-09-22T04:53:22.077065+00:00",
+          "correct": 2586,
+          "encoder_merges_performed": 0,
+          "seconds": 2.349739809986204,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:53:19.727320+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.6542,
+          "completed_at": "2026-09-22T04:52:51.999232+00:00",
+          "correct": 3271,
+          "encoder_merges_performed": 1,
+          "seconds": 4.572790127014741,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:52:47.426435+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.6182,
+          "completed_at": "2026-09-22T04:53:02.609936+00:00",
+          "correct": 3091,
+          "encoder_merges_performed": 0,
+          "seconds": 3.7626855291891843,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:52:58.847244+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.0015301193021678913,
+        0.1324464278607076,
+        0.421027975616789,
+        0.30252910669511723,
+        0.0005038759400059744,
+        0.17016017466567368
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.5598950862502926,
+        0.5986702367741535,
+        0.9245825318680074,
+        5.8645429788760185e-39,
+        9.506449805198572e-37,
+        6.561375256709575e-10
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "07f7fd6d1e0e124cc470bfd8e978210893bd581d5645ace97e68f897f4b7a1a9",
+    "coefficients": [
+      0.8927810067997021,
+      0.03466738250571558,
+      0.016557096923923237,
+      0.9925322351166983,
+      0.00935120220820431,
+      0.00048230306186633227
+    ],
+    "id": "final-0015",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.6087335157999503,
+          "completed_at": "2026-09-22T04:54:53.686855+00:00",
+          "correct": 4893,
+          "encoder_merges_performed": 0,
+          "seconds": 13.302078284090385,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:54:40.384764+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.2527940393826503,
+          "completed_at": "2026-09-22T04:54:57.341022+00:00",
+          "correct": 475,
+          "encoder_merges_performed": 0,
+          "seconds": 2.420955342007801,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:54:54.920057+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.20407407407407407,
+          "completed_at": "2026-09-22T04:55:01.740709+00:00",
+          "correct": 551,
+          "encoder_merges_performed": 0,
+          "seconds": 2.314770338125527,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:54:59.425932+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.1770387965162312,
+          "completed_at": "2026-09-22T04:54:37.886606+00:00",
+          "correct": 2236,
+          "encoder_merges_performed": 0,
+          "seconds": 8.69228024291806,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:54:29.194319+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.997,
+          "completed_at": "2026-09-22T04:54:05.702524+00:00",
+          "correct": 9970,
+          "encoder_merges_performed": 0,
+          "seconds": 6.867280579870567,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:53:58.835238+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.4861708666256915,
+          "completed_at": "2026-09-22T04:54:26.765298+00:00",
+          "correct": 12656,
+          "encoder_merges_performed": 0,
+          "seconds": 17.208523177774623,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:54:09.556767+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.7555282555282555,
+          "completed_at": "2026-09-22T04:54:40.332761+00:00",
+          "correct": 615,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3964070610236377,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:54:37.936347+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.2473404255319149,
+          "completed_at": "2026-09-22T04:54:54.865218+00:00",
+          "correct": 93,
+          "encoder_merges_performed": 0,
+          "seconds": 1.1183165251277387,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:54:53.746891+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.19953703703703704,
+          "completed_at": "2026-09-22T04:54:59.375833+00:00",
+          "correct": 431,
+          "encoder_merges_performed": 0,
+          "seconds": 1.9800299271009862,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:54:57.395799+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.18355855855855857,
+          "completed_at": "2026-09-22T04:54:29.138794+00:00",
+          "correct": 489,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3207341239321977,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:54:26.818057+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.995,
+          "completed_at": "2026-09-22T04:53:58.784627+00:00",
+          "correct": 4975,
+          "encoder_merges_performed": 1,
+          "seconds": 4.595744472928345,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:53:54.188872+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.4448,
+          "completed_at": "2026-09-22T04:54:09.517749+00:00",
+          "correct": 2224,
+          "encoder_merges_performed": 0,
+          "seconds": 3.774857730139047,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:54:05.742882+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.8927810067997021,
+        0.03466738250571558,
+        0.016557096923923237,
+        0.9925322351166983,
+        0.00935120220820431,
+        0.00048230306186633227
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9998207510322474,
+        0.3482326191982656,
+        0.2451361894738646,
+        7.124576406741285e-218,
+        1.4684514151264228e-94,
+        1.0
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "21e415b85083b39b128fd4510420c5ea6e1131e45d57ae9ceac1d325aaf2a5bf",
+    "coefficients": [
+      0.000442892546959138,
+      0.09490722945264995,
+      0.24154479968588477,
+      0.0827778176340754,
+      0.0032825797979991553,
+      0.0010607003325434153
+    ],
+    "id": "final-0016",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.620801194326947,
+          "completed_at": "2026-09-22T04:56:01.311223+00:00",
+          "correct": 4990,
+          "encoder_merges_performed": 0,
+          "seconds": 13.389261910924688,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:55:47.921955+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.4236295902075572,
+          "completed_at": "2026-09-22T04:56:04.974208+00:00",
+          "correct": 796,
+          "encoder_merges_performed": 0,
+          "seconds": 2.4291365139652044,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:56:02.545065+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.33925925925925926,
+          "completed_at": "2026-09-22T04:56:09.386744+00:00",
+          "correct": 916,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3257367887999862,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:56:07.060999+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.7807600950118765,
+          "completed_at": "2026-09-22T04:55:45.365566+00:00",
+          "correct": 9861,
+          "encoder_merges_performed": 0,
+          "seconds": 8.592288309009746,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:55:36.773271+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.639,
+          "completed_at": "2026-09-22T04:55:13.390081+00:00",
+          "correct": 6390,
+          "encoder_merges_performed": 0,
+          "seconds": 6.886147096985951,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:55:06.503926+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.6157421634910879,
+          "completed_at": "2026-09-22T04:55:34.352929+00:00",
+          "correct": 16029,
+          "encoder_merges_performed": 0,
+          "seconds": 17.19650432211347,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:55:17.156418+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.6191646191646192,
+          "completed_at": "2026-09-22T04:55:47.872509+00:00",
+          "correct": 504,
+          "encoder_merges_performed": 0,
+          "seconds": 2.4565326520241797,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:55:45.415967+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.4175531914893617,
+          "completed_at": "2026-09-22T04:56:02.492250+00:00",
+          "correct": 157,
+          "encoder_merges_performed": 0,
+          "seconds": 1.1214034620206803,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:56:01.370841+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.34814814814814815,
+          "completed_at": "2026-09-22T04:56:07.007214+00:00",
+          "correct": 752,
+          "encoder_merges_performed": 0,
+          "seconds": 1.9830946340225637,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:56:05.024111+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.8145645645645646,
+          "completed_at": "2026-09-22T04:55:36.722168+00:00",
+          "correct": 2170,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3220232150051743,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:55:34.400137+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.6426,
+          "completed_at": "2026-09-22T04:55:06.461259+00:00",
+          "correct": 3213,
+          "encoder_merges_performed": 1,
+          "seconds": 4.636450354009867,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:55:01.824797+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.5596,
+          "completed_at": "2026-09-22T04:55:17.113908+00:00",
+          "correct": 2798,
+          "encoder_merges_performed": 0,
+          "seconds": 3.6807589961681515,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:55:13.433141+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.000442892546959138,
+        0.09490722945264995,
+        0.24154479968588477,
+        0.0827778176340754,
+        0.0032825797979991553,
+        0.0010607003325434153
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.6195615029306744,
+        0.5804470460240894,
+        0.7613017455135079,
+        4.058704962606028e-59,
+        0.9999999999008544,
+        1.0
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "6adc2c3f70ee77a99cb0a555073b4931e8c78cfce74c7ebce34083fd519dd9a6",
+    "coefficients": [
+      0.6731839925667059,
+      0.1410488428518192,
+      0.05361231649353068,
+      0.967338311565597,
+      0.17979379790300293,
+      0.08826725696534934
+    ],
+    "id": "final-0017",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.6673301816372232,
+          "completed_at": "2026-09-22T04:57:09.586681+00:00",
+          "correct": 5364,
+          "encoder_merges_performed": 0,
+          "seconds": 13.177179908147082,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:56:56.409494+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.39116551357104845,
+          "completed_at": "2026-09-22T04:57:13.256176+00:00",
+          "correct": 735,
+          "encoder_merges_performed": 0,
+          "seconds": 2.453269273042679,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:57:10.802901+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.2937037037037037,
+          "completed_at": "2026-09-22T04:57:17.682294+00:00",
+          "correct": 793,
+          "encoder_merges_performed": 0,
+          "seconds": 2.363402868853882,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:57:15.318883+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.2840855106888361,
+          "completed_at": "2026-09-22T04:56:53.932894+00:00",
+          "correct": 3588,
+          "encoder_merges_performed": 0,
+          "seconds": 8.863204680848867,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:56:45.069681+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.9956,
+          "completed_at": "2026-09-22T04:56:21.268552+00:00",
+          "correct": 9956,
+          "encoder_merges_performed": 0,
+          "seconds": 6.9647348509170115,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:56:14.303808+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.6014520590043024,
+          "completed_at": "2026-09-22T04:56:42.628050+00:00",
+          "correct": 15657,
+          "encoder_merges_performed": 0,
+          "seconds": 17.502496496075764,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:56:25.125548+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.8108108108108109,
+          "completed_at": "2026-09-22T04:56:56.357639+00:00",
+          "correct": 660,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3771312180906534,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:56:53.980501+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.3962765957446808,
+          "completed_at": "2026-09-22T04:57:10.745856+00:00",
+          "correct": 149,
+          "encoder_merges_performed": 0,
+          "seconds": 1.1078281230293214,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:57:09.638022+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.2912037037037037,
+          "completed_at": "2026-09-22T04:57:15.264355+00:00",
+          "correct": 629,
+          "encoder_merges_performed": 0,
+          "seconds": 1.9643316520377994,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:57:13.300016+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.28153153153153154,
+          "completed_at": "2026-09-22T04:56:45.014437+00:00",
+          "correct": 750,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3305411480832845,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:56:42.683888+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.995,
+          "completed_at": "2026-09-22T04:56:14.262918+00:00",
+          "correct": 4975,
+          "encoder_merges_performed": 1,
+          "seconds": 4.78348922287114,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:56:09.479424+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.5604,
+          "completed_at": "2026-09-22T04:56:25.078969+00:00",
+          "correct": 2802,
+          "encoder_merges_performed": 0,
+          "seconds": 3.7697234600782394,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:56:21.309237+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.6731839925667059,
+        0.1410488428518192,
+        0.05361231649353068,
+        0.967338311565597,
+        0.17979379790300293,
+        0.08826725696534934
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9990310522185153,
+        0.5961653278079251,
+        0.34598054987591653,
+        1.0,
+        0.999999857485964,
+        0.9999999850801322
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "b694d9b72bcb62f2866e0563b8986a18808cfe8f98e093561d59493eccc5daa5",
+    "coefficients": [
+      0.8594671857039459,
+      0.1469221555284006,
+      0.051059615200947074,
+      0.9831724971750375,
+      0.1727165969946399,
+      0.14949930052573565
+    ],
+    "id": "final-0018",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.5717840258770839,
+          "completed_at": "2026-09-22T04:58:17.271380+00:00",
+          "correct": 4596,
+          "encoder_merges_performed": 0,
+          "seconds": 13.45398784102872,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:58:03.817386+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.32623736029803085,
+          "completed_at": "2026-09-22T04:58:21.007484+00:00",
+          "correct": 613,
+          "encoder_merges_performed": 0,
+          "seconds": 2.4635584910865873,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:58:18.543921+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.277037037037037,
+          "completed_at": "2026-09-22T04:58:25.395390+00:00",
+          "correct": 748,
+          "encoder_merges_performed": 0,
+          "seconds": 2.314679988892749,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:58:23.080701+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.20419635787806809,
+          "completed_at": "2026-09-22T04:58:01.312510+00:00",
+          "correct": 2579,
+          "encoder_merges_performed": 0,
+          "seconds": 8.71470281505026,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:57:52.597802+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.996,
+          "completed_at": "2026-09-22T04:57:29.255242+00:00",
+          "correct": 9960,
+          "encoder_merges_performed": 0,
+          "seconds": 6.781423954060301,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:57:22.473812+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.5719114935464045,
+          "completed_at": "2026-09-22T04:57:50.233093+00:00",
+          "correct": 14888,
+          "encoder_merges_performed": 0,
+          "seconds": 17.169043863890693,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:57:33.064045+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.6928746928746928,
+          "completed_at": "2026-09-22T04:58:03.763156+00:00",
+          "correct": 564,
+          "encoder_merges_performed": 0,
+          "seconds": 2.40552756912075,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:58:01.357619+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.32978723404255317,
+          "completed_at": "2026-09-22T04:58:18.489922+00:00",
+          "correct": 124,
+          "encoder_merges_performed": 0,
+          "seconds": 1.1705186530016363,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:58:17.319397+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.274537037037037,
+          "completed_at": "2026-09-22T04:58:23.031830+00:00",
+          "correct": 593,
+          "encoder_merges_performed": 0,
+          "seconds": 1.9647276648320258,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:58:21.067098+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.20382882882882883,
+          "completed_at": "2026-09-22T04:57:52.548216+00:00",
+          "correct": 543,
+          "encoder_merges_performed": 0,
+          "seconds": 2.26756715006195,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:57:50.280637+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.9946,
+          "completed_at": "2026-09-22T04:57:22.431517+00:00",
+          "correct": 4973,
+          "encoder_merges_performed": 1,
+          "seconds": 4.654132843948901,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:57:17.777377+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.5282,
+          "completed_at": "2026-09-22T04:57:33.020454+00:00",
+          "correct": 2641,
+          "encoder_merges_performed": 0,
+          "seconds": 3.715733647113666,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:57:29.304711+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.8594671857039459,
+        0.1469221555284006,
+        0.051059615200947074,
+        0.9831724971750375,
+        0.1727165969946399,
+        0.14949930052573565
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9996056985147016,
+        0.5206367188806833,
+        0.28415668048457376,
+        6.613017303981779e-10,
+        1.0,
+        0.9999999527067687
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "c40e7144d3c737fb08e833f7643028c92e469edf7b4355ab2605db923616e925",
+    "coefficients": [
+      0.276779006294765,
+      0.47045496859114266,
+      0.265502994391622,
+      0.982531607780236,
+      0.8177990530389656,
+      0.002796783254494443
+    ],
+    "id": "final-0019",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.4880567305299826,
+          "completed_at": "2026-09-22T04:59:24.983122+00:00",
+          "correct": 3923,
+          "encoder_merges_performed": 0,
+          "seconds": 13.363391017075628,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T04:59:11.619723+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.6178818520489622,
+          "completed_at": "2026-09-22T04:59:28.732678+00:00",
+          "correct": 1161,
+          "encoder_merges_performed": 0,
+          "seconds": 2.4858977959956974,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T04:59:26.246771+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.13666666666666666,
+          "completed_at": "2026-09-22T04:59:33.115241+00:00",
+          "correct": 369,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3193723559379578,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T04:59:30.795864+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.5797307996832938,
+          "completed_at": "2026-09-22T04:59:09.259405+00:00",
+          "correct": 7322,
+          "encoder_merges_performed": 0,
+          "seconds": 8.814374262001365,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T04:59:00.445026+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.9695,
+          "completed_at": "2026-09-22T04:58:36.874240+00:00",
+          "correct": 9695,
+          "encoder_merges_performed": 0,
+          "seconds": 6.72281414992176,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:58:30.151422+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.900161339889367,
+          "completed_at": "2026-09-22T04:58:57.989438+00:00",
+          "correct": 23433,
+          "encoder_merges_performed": 0,
+          "seconds": 17.27041027904488,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:58:40.719021+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.6007371007371007,
+          "completed_at": "2026-09-22T04:59:11.566991+00:00",
+          "correct": 489,
+          "encoder_merges_performed": 0,
+          "seconds": 2.259176342980936,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T04:59:09.307807+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.6276595744680851,
+          "completed_at": "2026-09-22T04:59:26.191512+00:00",
+          "correct": 236,
+          "encoder_merges_performed": 0,
+          "seconds": 1.1461455540265888,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T04:59:25.045365+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.13333333333333333,
+          "completed_at": "2026-09-22T04:59:30.741157+00:00",
+          "correct": 288,
+          "encoder_merges_performed": 0,
+          "seconds": 1.9574805977754295,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T04:59:28.783667+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.5754504504504504,
+          "completed_at": "2026-09-22T04:59:00.382956+00:00",
+          "correct": 1533,
+          "encoder_merges_performed": 0,
+          "seconds": 2.348148439079523,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T04:58:58.034803+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.9642,
+          "completed_at": "2026-09-22T04:58:30.092823+00:00",
+          "correct": 4821,
+          "encoder_merges_performed": 1,
+          "seconds": 4.5921770199202,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:58:25.500637+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.8694,
+          "completed_at": "2026-09-22T04:58:40.674291+00:00",
+          "correct": 4347,
+          "encoder_merges_performed": 0,
+          "seconds": 3.754726949846372,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:58:36.919556+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.276779006294765,
+        0.47045496859114266,
+        0.265502994391622,
+        0.982531607780236,
+        0.8177990530389656,
+        0.002796783254494443
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9734179004312514,
+        0.9349899877476393,
+        0.6915146023264578,
+        2.169700116883504e-77,
+        1.0,
+        7.124576406741285e-218
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "27f86286b18700ce9c5d646a91ba9fc1c00728326c1b2cc91e72f9e711a14498",
+    "coefficients": [
+      0.055607887953620115,
+      0.9515059095855047,
+      0.009265681501601054,
+      0.01628478450599711,
+      0.7094506723080465,
+      0.06726388029253308
+    ],
+    "id": "final-0020",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.35444140333416274,
+          "completed_at": "2026-09-22T05:00:32.674435+00:00",
+          "correct": 2849,
+          "encoder_merges_performed": 0,
+          "seconds": 13.369506272021681,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T05:00:19.304923+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.591271953166578,
+          "completed_at": "2026-09-22T05:00:36.505255+00:00",
+          "correct": 1111,
+          "encoder_merges_performed": 0,
+          "seconds": 2.5752790740225464,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T05:00:33.929970+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.17444444444444446,
+          "completed_at": "2026-09-22T05:00:40.948257+00:00",
+          "correct": 471,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2991499269846827,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T05:00:38.649101+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.3276326207442597,
+          "completed_at": "2026-09-22T05:00:16.814818+00:00",
+          "correct": 4138,
+          "encoder_merges_performed": 0,
+          "seconds": 8.765533564146608,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T05:00:08.049277+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.8928,
+          "completed_at": "2026-09-22T04:59:44.578114+00:00",
+          "correct": 8928,
+          "encoder_merges_performed": 0,
+          "seconds": 6.778723665047437,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T04:59:37.799381+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.9724569760295021,
+          "completed_at": "2026-09-22T05:00:05.670752+00:00",
+          "correct": 25315,
+          "encoder_merges_performed": 0,
+          "seconds": 17.24738092091866,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T04:59:48.423362+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.33415233415233414,
+          "completed_at": "2026-09-22T05:00:19.258860+00:00",
+          "correct": 272,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3958317008800805,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T05:00:16.863020+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.5904255319148937,
+          "completed_at": "2026-09-22T05:00:33.874627+00:00",
+          "correct": 222,
+          "encoder_merges_performed": 0,
+          "seconds": 1.1408255649730563,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T05:00:32.733793+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.19074074074074074,
+          "completed_at": "2026-09-22T05:00:38.595709+00:00",
+          "correct": 412,
+          "encoder_merges_performed": 0,
+          "seconds": 2.034679339034483,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T05:00:36.561019+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.2927927927927928,
+          "completed_at": "2026-09-22T05:00:07.989803+00:00",
+          "correct": 780,
+          "encoder_merges_performed": 0,
+          "seconds": 2.272226468892768,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T05:00:05.717572+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.883,
+          "completed_at": "2026-09-22T04:59:37.749292+00:00",
+          "correct": 4415,
+          "encoder_merges_performed": 1,
+          "seconds": 4.545454801060259,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T04:59:33.203826+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.9626,
+          "completed_at": "2026-09-22T04:59:48.385790+00:00",
+          "correct": 4813,
+          "encoder_merges_performed": 0,
+          "seconds": 3.7663317769765854,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T04:59:44.619453+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.055607887953620115,
+        0.9515059095855047,
+        0.009265681501601054,
+        0.01628478450599711,
+        0.7094506723080465,
+        0.06726388029253308
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9053553125091998,
+        0.9739314363155213,
+        0.35534972570875484,
+        1.5592181136542654e-62,
+        0.1619529196722446,
+        1.0
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "1c23f91d55a1509f89c7317edf5b99366a7b71cc09d9e0a41eb6818d3594c5eb",
+    "coefficients": [
+      0.2254296240019992,
+      0.9926628421695234,
+      0.00026214559769452417,
+      0.0003684331030914846,
+      0.7377922013389983,
+      0.0015987320847432422
+    ],
+    "id": "final-0021",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.29808410052251805,
+          "completed_at": "2026-09-22T05:01:40.541204+00:00",
+          "correct": 2396,
+          "encoder_merges_performed": 0,
+          "seconds": 13.2818439360708,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T05:01:27.259355+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.5364555614688664,
+          "completed_at": "2026-09-22T05:01:44.422243+00:00",
+          "correct": 1008,
+          "encoder_merges_performed": 0,
+          "seconds": 2.63657916104421,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T05:01:41.785656+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.14925925925925926,
+          "completed_at": "2026-09-22T05:01:48.825345+00:00",
+          "correct": 403,
+          "encoder_merges_performed": 0,
+          "seconds": 2.349562937160954,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T05:01:46.475772+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.28701504354711005,
+          "completed_at": "2026-09-22T05:01:24.799054+00:00",
+          "correct": 3625,
+          "encoder_merges_performed": 0,
+          "seconds": 8.67639966798015,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T05:01:16.122649+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.952,
+          "completed_at": "2026-09-22T05:00:52.614637+00:00",
+          "correct": 9520,
+          "encoder_merges_performed": 0,
+          "seconds": 6.830771574052051,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T05:00:45.783855+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.9726874615857406,
+          "completed_at": "2026-09-22T05:01:13.722083+00:00",
+          "correct": 25321,
+          "encoder_merges_performed": 0,
+          "seconds": 17.212198605993763,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T05:00:56.509879+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.3058968058968059,
+          "completed_at": "2026-09-22T05:01:27.208050+00:00",
+          "correct": 249,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3486529050860554,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T05:01:24.859388+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.5319148936170213,
+          "completed_at": "2026-09-22T05:01:41.727069+00:00",
+          "correct": 200,
+          "encoder_merges_performed": 0,
+          "seconds": 1.1249821491073817,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T05:01:40.602079+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.16574074074074074,
+          "completed_at": "2026-09-22T05:01:46.421382+00:00",
+          "correct": 358,
+          "encoder_merges_performed": 0,
+          "seconds": 1.9476876161061227,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T05:01:44.473685+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.2608858858858859,
+          "completed_at": "2026-09-22T05:01:16.069884+00:00",
+          "correct": 695,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2920588420238346,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T05:01:13.777815+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.9466,
+          "completed_at": "2026-09-22T05:00:45.693304+00:00",
+          "correct": 4733,
+          "encoder_merges_performed": 1,
+          "seconds": 4.652951768832281,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T05:00:41.040345+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.9598,
+          "completed_at": "2026-09-22T05:00:56.467709+00:00",
+          "correct": 4799,
+          "encoder_merges_performed": 0,
+          "seconds": 3.804106435040012,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T05:00:52.663597+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.2254296240019992,
+        0.9926628421695234,
+        0.00026214559769452417,
+        0.0003684331030914846,
+        0.7377922013389983,
+        0.0015987320847432422
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9687918030827102,
+        0.9756373028571025,
+        0.26921016154584493,
+        1.0,
+        1.0,
+        7.124576406741285e-218
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "407abe431d64864391aae5299eee78bc35e7cd553a10a65f0e8d309b1c44a448",
+    "coefficients": [
+      0.8970293591646719,
+      0.10613426928925733,
+      0.252452482736912,
+      0.9429037441505441,
+      0.0046499364487419615,
+      0.011332990399602928
+    ],
+    "id": "final-0022",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.5279920378203533,
+          "completed_at": "2026-09-22T05:02:46.875714+00:00",
+          "correct": 4244,
+          "encoder_merges_performed": 0,
+          "seconds": 12.512411467032507,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T05:02:34.363294+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.20915380521554017,
+          "completed_at": "2026-09-22T05:02:50.472923+00:00",
+          "correct": 393,
+          "encoder_merges_performed": 0,
+          "seconds": 2.333053278969601,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T05:02:48.139858+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.20777777777777778,
+          "completed_at": "2026-09-22T05:02:54.887258+00:00",
+          "correct": 561,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3347166958265007,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T05:02:52.552537+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.297070467141726,
+          "completed_at": "2026-09-22T05:02:32.000373+00:00",
+          "correct": 3752,
+          "encoder_merges_performed": 0,
+          "seconds": 8.490546268876642,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T05:02:23.509821+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.9966,
+          "completed_at": "2026-09-22T05:02:00.140136+00:00",
+          "correct": 9966,
+          "encoder_merges_performed": 0,
+          "seconds": 6.752621087944135,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T05:01:53.387507+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.5813229870928088,
+          "completed_at": "2026-09-22T05:02:21.158246+00:00",
+          "correct": 15133,
+          "encoder_merges_performed": 0,
+          "seconds": 17.146742960903794,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T05:02:04.011498+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.6351351351351351,
+          "completed_at": "2026-09-22T05:02:34.321595+00:00",
+          "correct": 517,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2648254660889506,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T05:02:32.056763+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.2154255319148936,
+          "completed_at": "2026-09-22T05:02:48.086057+00:00",
+          "correct": 81,
+          "encoder_merges_performed": 0,
+          "seconds": 1.1481943258550018,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T05:02:46.937856+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.20046296296296295,
+          "completed_at": "2026-09-22T05:02:52.496285+00:00",
+          "correct": 433,
+          "encoder_merges_performed": 0,
+          "seconds": 1.9641122890170664,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T05:02:50.532166+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.2957957957957958,
+          "completed_at": "2026-09-22T05:02:23.460233+00:00",
+          "correct": 788,
+          "encoder_merges_performed": 0,
+          "seconds": 2.256169319851324,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T05:02:21.204055+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.9954,
+          "completed_at": "2026-09-22T05:01:53.334782+00:00",
+          "correct": 4977,
+          "encoder_merges_performed": 1,
+          "seconds": 4.404792360030115,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T05:01:48.929982+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.5316,
+          "completed_at": "2026-09-22T05:02:03.959842+00:00",
+          "correct": 2658,
+          "encoder_merges_performed": 0,
+          "seconds": 3.765109059168026,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T05:02:00.194725+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.8970293591646719,
+        0.10613426928925733,
+        0.252452482736912,
+        0.9429037441505441,
+        0.0046499364487419615,
+        0.011332990399602928
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9995982983841408,
+        0.5038081517292505,
+        0.5587936940104133,
+        1.0,
+        0.15072778164976677,
+        1.0
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "f10f6931c35ffb92e9ae1b9a828bee94544f2cf2d9e92cac8aec5de9f2255bdd",
+    "coefficients": [
+      0.8869172957506323,
+      0.1340461543335841,
+      0.3198613246225527,
+      0.9950724758447227,
+      0.00017175205956013973,
+      0.00012844678535052002
+    ],
+    "id": "final-0023",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.4950236377208261,
+          "completed_at": "2026-09-22T05:03:53.593452+00:00",
+          "correct": 3979,
+          "encoder_merges_performed": 0,
+          "seconds": 12.722723744111136,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T05:03:40.870721+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.18839808408728048,
+          "completed_at": "2026-09-22T05:03:57.161294+00:00",
+          "correct": 354,
+          "encoder_merges_performed": 0,
+          "seconds": 2.364175410941243,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T05:03:54.797113+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.20629629629629628,
+          "completed_at": "2026-09-22T05:04:01.531652+00:00",
+          "correct": 557,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2665705890394747,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T05:03:59.265073+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.347347585114806,
+          "completed_at": "2026-09-22T05:03:38.399849+00:00",
+          "correct": 4387,
+          "encoder_merges_performed": 0,
+          "seconds": 8.778031739871949,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T05:03:29.621811+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.9966,
+          "completed_at": "2026-09-22T05:03:06.402544+00:00",
+          "correct": 9966,
+          "encoder_merges_performed": 0,
+          "seconds": 6.837819229112938,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T05:02:59.564720+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.6044867854947756,
+          "completed_at": "2026-09-22T05:03:27.218414+00:00",
+          "correct": 15736,
+          "encoder_merges_performed": 0,
+          "seconds": 17.004851915873587,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T05:03:10.213554+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.5958230958230958,
+          "completed_at": "2026-09-22T05:03:40.824929+00:00",
+          "correct": 485,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3681867690756917,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T05:03:38.456734+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.19946808510638298,
+          "completed_at": "2026-09-22T05:03:54.743515+00:00",
+          "correct": 75,
+          "encoder_merges_performed": 0,
+          "seconds": 1.0916724810376763,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T05:03:53.651835+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.1962962962962963,
+          "completed_at": "2026-09-22T05:03:59.215819+00:00",
+          "correct": 424,
+          "encoder_merges_performed": 0,
+          "seconds": 1.992247526999563,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T05:03:57.223566+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.3506006006006006,
+          "completed_at": "2026-09-22T05:03:29.570806+00:00",
+          "correct": 934,
+          "encoder_merges_performed": 0,
+          "seconds": 2.292978377081454,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T05:03:27.277821+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.9952,
+          "completed_at": "2026-09-22T05:02:59.520056+00:00",
+          "correct": 4976,
+          "encoder_merges_performed": 1,
+          "seconds": 4.542408814886585,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T05:02:54.977640+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.5544,
+          "completed_at": "2026-09-22T05:03:10.170209+00:00",
+          "correct": 2772,
+          "encoder_merges_performed": 0,
+          "seconds": 3.717689173994586,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T05:03:06.452506+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.8869172957506323,
+        0.1340461543335841,
+        0.3198613246225527,
+        0.9950724758447227,
+        0.00017175205956013973,
+        0.00012844678535052002
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9995420726780371,
+        0.5792337062866244,
+        0.6901274895915297,
+        1.0,
+        4.982734498555784e-09,
+        3.4166249218703445e-07
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "f204512f1c6a415cafcd1e6e0ef6b17ba193cae6322fae9b4c0d969b5df014e6",
+    "coefficients": [
+      5.629247970587517e-05,
+      0.9699015879161897,
+      0.7460828886340249,
+      0.9999640782033232,
+      0.05790547873687357,
+      0.012238959804520827
+    ],
+    "id": "final-0024",
+    "measurements": {
+      "test": {
+        "Cars": {
+          "accuracy": 0.3147549141577507,
+          "completed_at": "2026-09-22T05:04:59.317751+00:00",
+          "correct": 2530,
+          "encoder_merges_performed": 0,
+          "seconds": 12.482109231175855,
+          "split_id": "196139869f5435248d3d1bfeb5dd6d3922af442159163e5049808bc330f3f21e",
+          "started_at": "2026-09-22T05:04:46.835634+00:00",
+          "total": 8038
+        },
+        "DTD": {
+          "accuracy": 0.14954763171899946,
+          "completed_at": "2026-09-22T05:05:02.986460+00:00",
+          "correct": 281,
+          "encoder_merges_performed": 0,
+          "seconds": 2.4674375609029084,
+          "split_id": "a5d639dbca068ff876766400fb4b312d06e03e6f0100a732b78f0e7cb06e3f45",
+          "started_at": "2026-09-22T05:05:00.519015+00:00",
+          "total": 1879
+        },
+        "EuroSAT": {
+          "accuracy": 0.13185185185185186,
+          "completed_at": "2026-09-22T05:05:07.379032+00:00",
+          "correct": 356,
+          "encoder_merges_performed": 0,
+          "seconds": 2.3010106422007084,
+          "split_id": "deed9f6f8d19fb89459b15522795475ba1e605d3ba1e571aae187612e3977adf",
+          "started_at": "2026-09-22T05:05:05.078013+00:00",
+          "total": 2700
+        },
+        "GTSRB": {
+          "accuracy": 0.8571654790182106,
+          "completed_at": "2026-09-22T05:04:44.484715+00:00",
+          "correct": 10826,
+          "encoder_merges_performed": 0,
+          "seconds": 8.487658922094852,
+          "split_id": "c3865acb041be3369082ae157360b0b09e3b89a77611b3337024e0bdb794a59b",
+          "started_at": "2026-09-22T05:04:35.997049+00:00",
+          "total": 12630
+        },
+        "MNIST": {
+          "accuracy": 0.7837,
+          "completed_at": "2026-09-22T05:04:12.954157+00:00",
+          "correct": 7837,
+          "encoder_merges_performed": 0,
+          "seconds": 6.704023825004697,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-22T05:04:06.250126+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.9412645974185617,
+          "completed_at": "2026-09-22T05:04:33.646440+00:00",
+          "correct": 24503,
+          "encoder_merges_performed": 0,
+          "seconds": 16.85777970403433,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-22T05:04:16.788653+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "Cars": {
+          "accuracy": 0.3746928746928747,
+          "completed_at": "2026-09-22T05:04:46.791820+00:00",
+          "correct": 305,
+          "encoder_merges_performed": 0,
+          "seconds": 2.2498745468910784,
+          "split_id": "c9ecf26558c896613851e03a88051c840892a122a2b5043d25984473f82cd964",
+          "started_at": "2026-09-22T05:04:44.541938+00:00",
+          "total": 814
+        },
+        "DTD": {
+          "accuracy": 0.1622340425531915,
+          "completed_at": "2026-09-22T05:05:00.463303+00:00",
+          "correct": 61,
+          "encoder_merges_performed": 0,
+          "seconds": 1.0843444380443543,
+          "split_id": "82c7e414b913915a4e877f4f263015daefc17b51cd8f8acbeac75cab56f96836",
+          "started_at": "2026-09-22T05:04:59.378952+00:00",
+          "total": 376
+        },
+        "EuroSAT": {
+          "accuracy": 0.1287037037037037,
+          "completed_at": "2026-09-22T05:05:05.025665+00:00",
+          "correct": 278,
+          "encoder_merges_performed": 0,
+          "seconds": 1.9816255050245672,
+          "split_id": "153dadb126158472231a2245d693dfcc327a20767901a86d6fbf4d69b2760e63",
+          "started_at": "2026-09-22T05:05:03.044026+00:00",
+          "total": 2160
+        },
+        "GTSRB": {
+          "accuracy": 0.914039039039039,
+          "completed_at": "2026-09-22T05:04:35.944574+00:00",
+          "correct": 2435,
+          "encoder_merges_performed": 0,
+          "seconds": 2.244834315031767,
+          "split_id": "d1005e11637d05ba4aa5cd91460f09f9c9ce5ffcf58db4c476f6668eb2d53682",
+          "started_at": "2026-09-22T05:04:33.699734+00:00",
+          "total": 2664
+        },
+        "MNIST": {
+          "accuracy": 0.7752,
+          "completed_at": "2026-09-22T05:04:06.208468+00:00",
+          "correct": 3876,
+          "encoder_merges_performed": 1,
+          "seconds": 4.572301489999518,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-22T05:04:01.636159+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.9294,
+          "completed_at": "2026-09-22T05:04:16.746928+00:00",
+          "correct": 4647,
+          "encoder_merges_performed": 0,
+          "seconds": 3.741640602936968,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-22T05:04:13.005282+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        5.629247970587517e-05,
+        0.9699015879161897,
+        0.7460828886340249,
+        0.9999640782033232,
+        0.05790547873687357,
+        0.012238959804520827
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9883266280180651,
+        0.9873385839758572,
+        0.9954143922566561,
+        1.1761664908690755e-55,
+        7.124576406741285e-218,
+        0.8870836781080351
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN",
+      "GTSRB",
+      "Cars",
+      "DTD",
+      "EuroSAT"
+    ],
+    "search_complete": true
+  }
+]

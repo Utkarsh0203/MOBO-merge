@@ -1,0 +1,307 @@
+{
+  "active_config_sha256": "9d7754ffc16f29aee696e38aaae6e97126e23a531f4deda89470a43f33299edf",
+  "config": {
+    "evaluation": {
+      "backend": "vllm",
+      "device": "cuda",
+      "dtype": "float16",
+      "model_kwargs": {
+        "enforce_eager": false,
+        "gpu_memory_utilization": 0.95,
+        "max_model_len": 2048,
+        "max_num_seqs": 64
+      },
+      "seed": 42
+    },
+    "map": {
+      "bayesian_initial_points": 4,
+      "bayesian_iterations": 38,
+      "bayesian_update_points": 1,
+      "generations": 25,
+      "pareto_eval_points": 25,
+      "plain_points": 79,
+      "population_size": 100,
+      "ref_point": [
+        0.31,
+        0.48
+      ],
+      "results_root": "results/map_llm",
+      "seed": 42
+    },
+    "merge": {
+      "cleanup_after_eval": true,
+      "dtype": "float16",
+      "mergekit_args": [
+        "--quiet",
+        "--num-threads",
+        "8",
+        "--async-write",
+        "--write-threads",
+        "4",
+        "--out-shard-size",
+        "10B"
+      ],
+      "mergekit_bin": "mergekit-yaml",
+      "output_root": "models/map_llm/llama3_8b_ab_linear/seed-42/plain",
+      "strategy": "linear"
+    },
+    "models": {
+      "base_model": null,
+      "expert_names": [
+        "instruction",
+        "math"
+      ],
+      "experts": [
+        "/home/utkarsh.agarwal/code/BayOpt-Model-Merge/models/llama3_8B/instruct",
+        "/home/utkarsh.agarwal/code/BayOpt-Model-Merge/models/llama3_8B/nvmath"
+      ],
+      "tokenizer_source": "/home/utkarsh.agarwal/code/BayOpt-Model-Merge/models/llama3_8B/instruct"
+    },
+    "name": "llama3_8b_ab_linear",
+    "objectives": [
+      {
+        "batch_size": 64,
+        "gen_kwargs": {},
+        "lm_eval_kwargs": {},
+        "max_gen_toks": null,
+        "metric": "inst_level_strict_acc,none",
+        "name": "ifeval",
+        "num_fewshot": 0,
+        "split": null,
+        "split_ratio": 0.3,
+        "split_seed": 4203,
+        "task": "ifeval"
+      },
+      {
+        "batch_size": 64,
+        "gen_kwargs": {},
+        "lm_eval_kwargs": {},
+        "max_gen_toks": 1024,
+        "metric": "exact_match,flexible-extract",
+        "name": "gsm8k",
+        "num_fewshot": 0,
+        "split": "test",
+        "split_ratio": 0.3,
+        "split_seed": 4203,
+        "task": "gsm8k_cot_zeroshot"
+      }
+    ]
+  },
+  "config_history": [
+    {
+      "activated_utc": "2026-09-18T17:56:58.157021+00:00",
+      "config": {
+        "evaluation": {
+          "backend": "vllm",
+          "device": "cuda",
+          "dtype": "float16",
+          "model_kwargs": {
+            "enforce_eager": false,
+            "gpu_memory_utilization": 0.95,
+            "max_model_len": 2048,
+            "max_num_seqs": 64
+          },
+          "seed": 42
+        },
+        "map": {
+          "bayesian_initial_points": 4,
+          "bayesian_iterations": 38,
+          "bayesian_update_points": 1,
+          "generations": 25,
+          "pareto_eval_points": 25,
+          "plain_points": 79,
+          "population_size": 100,
+          "ref_point": [
+            0.31,
+            0.48
+          ],
+          "results_root": "results/map_llm",
+          "seed": 42
+        },
+        "merge": {
+          "cleanup_after_eval": true,
+          "dtype": "float16",
+          "mergekit_args": [
+            "--quiet",
+            "--num-threads",
+            "8",
+            "--async-write",
+            "--write-threads",
+            "4",
+            "--out-shard-size",
+            "10B"
+          ],
+          "mergekit_bin": "mergekit-yaml",
+          "output_root": "models/map_llm/llama3_8b_ab_linear/seed-42/plain",
+          "strategy": "linear"
+        },
+        "models": {
+          "base_model": null,
+          "expert_names": [
+            "instruction",
+            "math"
+          ],
+          "experts": [
+            "/home/utkarsh.agarwal/code/BayOpt-Model-Merge/models/llama3_8B/instruct",
+            "/home/utkarsh.agarwal/code/BayOpt-Model-Merge/models/llama3_8B/nvmath"
+          ],
+          "tokenizer_source": "/home/utkarsh.agarwal/code/BayOpt-Model-Merge/models/llama3_8B/instruct"
+        },
+        "name": "llama3_8b_ab_linear",
+        "objectives": [
+          {
+            "batch_size": 64,
+            "gen_kwargs": {},
+            "lm_eval_kwargs": {},
+            "max_gen_toks": null,
+            "metric": "inst_level_strict_acc,none",
+            "name": "ifeval",
+            "num_fewshot": 0,
+            "split": null,
+            "split_ratio": 0.3,
+            "split_seed": 4203,
+            "task": "ifeval"
+          },
+          {
+            "batch_size": 64,
+            "gen_kwargs": {},
+            "lm_eval_kwargs": {},
+            "max_gen_toks": 1024,
+            "metric": "exact_match,flexible-extract",
+            "name": "gsm8k",
+            "num_fewshot": 0,
+            "split": "test",
+            "split_ratio": 0.3,
+            "split_seed": 4203,
+            "task": "gsm8k_cot_zeroshot"
+          }
+        ]
+      },
+      "config_sha256": "9d7754ffc16f29aee696e38aaae6e97126e23a531f4deda89470a43f33299edf"
+    }
+  ],
+  "created_utc": "2026-09-18T17:56:58.157021+00:00",
+  "evaluation_seed": 42,
+  "fingerprint": "1f789501c5f7fc052423b4a950e11a294e3cb39abb68d39c17401a1a825332c5",
+  "fingerprint_inputs": {
+    "method": "plain",
+    "models": {
+      "expert:instruction": {
+        "configured_path": "/home/utkarsh.agarwal/code/BayOpt-Model-Merge/models/llama3_8B/instruct",
+        "file_count": 11,
+        "inventory_sha256": "7e5c17d7f50fa93b93cc49b6528a3bf7c99fd20dea52d83cdada4b6ed3faf841",
+        "latest_mtime_ns": 1789753344955846993,
+        "resolved_path": "/mnt/data/users/utkarsh.agarwal/bayopt_models/llama3_8B/instruct",
+        "state": "present",
+        "total_size": 16077846488
+      },
+      "expert:math": {
+        "configured_path": "/home/utkarsh.agarwal/code/BayOpt-Model-Merge/models/llama3_8B/nvmath",
+        "file_count": 11,
+        "inventory_sha256": "59c72512df462200a3ac53f8b788cef0df3e04fa4ffb380558080d4fec5d7e4e",
+        "latest_mtime_ns": 1789753846990277389,
+        "resolved_path": "/mnt/data/users/utkarsh.agarwal/bayopt_models/llama3_8B/nvmath",
+        "state": "present",
+        "total_size": 16077846396
+      },
+      "tokenizer_source": {
+        "configured_path": "/home/utkarsh.agarwal/code/BayOpt-Model-Merge/models/llama3_8B/instruct",
+        "file_count": 11,
+        "inventory_sha256": "7e5c17d7f50fa93b93cc49b6528a3bf7c99fd20dea52d83cdada4b6ed3faf841",
+        "latest_mtime_ns": 1789753344955846993,
+        "resolved_path": "/mnt/data/users/utkarsh.agarwal/bayopt_models/llama3_8B/instruct",
+        "state": "present",
+        "total_size": 16077846488
+      }
+    },
+    "package_versions": {
+      "deap": "1.4.4",
+      "lm_eval": "0.4.9.2",
+      "mergekit": "0.1.4",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "torch": "2.7.1+cu126",
+      "transformers": "4.56.1",
+      "vllm": "0.10.1"
+    },
+    "score_config": {
+      "evaluation": {
+        "backend": "vllm",
+        "device": "cuda",
+        "dtype": "float16",
+        "model_kwargs": {
+          "enforce_eager": false,
+          "gpu_memory_utilization": 0.95,
+          "max_model_len": 2048,
+          "max_num_seqs": 64
+        },
+        "seed": 42
+      },
+      "map": {
+        "seed": 42
+      },
+      "merge": {
+        "dtype": "float16",
+        "mergekit_args": [
+          "--quiet",
+          "--num-threads",
+          "8",
+          "--async-write",
+          "--write-threads",
+          "4",
+          "--out-shard-size",
+          "10B"
+        ],
+        "mergekit_bin": "mergekit-yaml",
+        "strategy": "linear"
+      },
+      "models": {
+        "base_model": null,
+        "expert_names": [
+          "instruction",
+          "math"
+        ],
+        "experts": [
+          "/home/utkarsh.agarwal/code/BayOpt-Model-Merge/models/llama3_8B/instruct",
+          "/home/utkarsh.agarwal/code/BayOpt-Model-Merge/models/llama3_8B/nvmath"
+        ],
+        "tokenizer_source": "/home/utkarsh.agarwal/code/BayOpt-Model-Merge/models/llama3_8B/instruct"
+      },
+      "objectives": [
+        {
+          "batch_size": 64,
+          "gen_kwargs": {},
+          "lm_eval_kwargs": {},
+          "max_gen_toks": null,
+          "metric": "inst_level_strict_acc,none",
+          "name": "ifeval",
+          "num_fewshot": 0,
+          "split": null,
+          "split_ratio": 0.3,
+          "split_seed": 4203,
+          "task": "ifeval"
+        },
+        {
+          "batch_size": 64,
+          "gen_kwargs": {},
+          "lm_eval_kwargs": {},
+          "max_gen_toks": 1024,
+          "metric": "exact_match,flexible-extract",
+          "name": "gsm8k",
+          "num_fewshot": 0,
+          "split": "test",
+          "split_ratio": 0.3,
+          "split_seed": 4203,
+          "task": "gsm8k_cot_zeroshot"
+        }
+      ]
+    },
+    "source_sha256": "8ee09cda3bf63af9a7c59e137663a9ee20d9f60dac5e6c8ac56343c336e4f998"
+  },
+  "method": "plain",
+  "runtime": {
+    "python": "3.10.21 (main, Aug 27 2026, 14:42:07) [GCC 14.3.0]"
+  },
+  "schema_version": 3,
+  "search_seed": 42
+}

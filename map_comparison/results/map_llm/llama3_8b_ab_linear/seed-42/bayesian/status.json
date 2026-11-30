@@ -1,0 +1,11 @@
+{
+  "completed_utc": "2026-09-20T23:13:01.805702+00:00",
+  "config_snapshot_sha256": "945dba39be258262e9bf1f3cdf9cdfc0dee68cbcffbafa925ca9f58423ce054d",
+  "evaluation_seed": 42,
+  "method": "bayesian",
+  "schema_version": 2,
+  "search_seed": 42,
+  "started_utc": "2026-09-20T22:56:35.660194+00:00",
+  "state": "completed",
+  "summary": "/home/utkarsh.agarwal/code/MAP-llm/MAP/results/map_llm/llama3_8b_ab_linear/seed-42/bayesian/summary.json"
+}

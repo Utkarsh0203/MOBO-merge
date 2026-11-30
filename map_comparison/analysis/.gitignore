@@ -1,0 +1,11 @@
+# recompute.py and plot_figures.py also write these; only the CSVs are kept.
+audit.json
+candidates.csv
+validation_selected_candidates.csv
+plot_aggregates.csv
+plot_metadata.json
+*.tex
+*.md
+*.pdf
+*.png
+*.svg

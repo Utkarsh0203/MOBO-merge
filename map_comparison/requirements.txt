@@ -1,0 +1,6 @@
+# Extra packages for the MAP baselines, on top of setup.sh.
+deap
+moocore
+scipy
+pandas
+matplotlib

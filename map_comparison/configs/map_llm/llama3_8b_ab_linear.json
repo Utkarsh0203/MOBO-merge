@@ -1,0 +1,80 @@
+{
+  "name": "llama3_8b_ab_linear",
+  "models": {
+    "experts": [
+      "/root/llama3_8B/instruct",
+      "/root/llama3_8B/nvmath"
+    ],
+    "expert_names": [
+      "instruction",
+      "math"
+    ],
+    "tokenizer_source": "/root/llama3_8B/instruct"
+  },
+  "objectives": [
+    {
+      "name": "ifeval",
+      "task": "ifeval",
+      "metric": "inst_level_strict_acc,none",
+      "batch_size": 64,
+      "split_ratio": 0.3,
+      "split_seed": 4203,
+      "num_fewshot": 0
+    },
+    {
+      "name": "gsm8k",
+      "task": "gsm8k_cot_zeroshot",
+      "metric": "exact_match,flexible-extract",
+      "batch_size": 64,
+      "max_gen_toks": 1024,
+      "split": "test",
+      "split_ratio": 0.3,
+      "split_seed": 4203,
+      "num_fewshot": 0
+    }
+  ],
+  "evaluation": {
+    "backend": "vllm",
+    "device": "cuda",
+    "dtype": "float16",
+    "seed": 42,
+    "model_kwargs": {
+      "max_model_len": 2048,
+      "max_num_seqs": 64,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.95
+    }
+  },
+  "merge": {
+    "output_root": "models/map_llm/llama3_8b_ab_linear",
+    "dtype": "float16",
+    "cleanup_after_eval": true,
+    "mergekit_bin": "mergekit-yaml",
+    "mergekit_args": [
+      "--quiet",
+      "--num-threads",
+      "8",
+      "--async-write",
+      "--write-threads",
+      "4",
+      "--out-shard-size",
+      "10B"
+    ],
+    "strategy": "linear"
+  },
+  "map": {
+    "seed": 42,
+    "plain_points": 79,
+    "bayesian_initial_points": 4,
+    "bayesian_update_points": 1,
+    "bayesian_iterations": 38,
+    "pareto_eval_points": 25,
+    "population_size": 100,
+    "generations": 25,
+    "ref_point": [
+      0.31,
+      0.48
+    ],
+    "results_root": "results/map_llm"
+  }
+}

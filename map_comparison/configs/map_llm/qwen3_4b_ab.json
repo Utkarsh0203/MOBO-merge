@@ -1,0 +1,65 @@
+{
+  "name": "qwen3_4b_ab",
+  "models": {
+    "base_model": "/root/qwen3_4B/base",
+    "experts": [
+      "/root/qwen3_4B/instruct2507",
+      "/root/qwen3_4B/math"
+    ],
+    "expert_names": ["instruction", "math"],
+    "tokenizer_source": "/root/qwen3_4B/instruct2507"
+  },
+  "objectives": [
+    {
+      "name": "ifeval",
+      "task": "ifeval",
+      "metric": "inst_level_strict_acc,none",
+      "batch_size": 128,
+      "split_ratio": 0.3,
+      "split_seed": 4203,
+      "num_fewshot": 0
+    },
+    {
+      "name": "gsm8k",
+      "task": "gsm8k_cot_zeroshot",
+      "metric": "exact_match,flexible-extract",
+      "batch_size": 128,
+      "max_gen_toks": 1024,
+      "split": "test",
+      "split_ratio": 0.3,
+      "split_seed": 4203,
+      "num_fewshot": 0
+    }
+  ],
+  "evaluation": {
+    "backend": "vllm",
+    "device": "cuda",
+    "dtype": "float16",
+    "seed": 42,
+    "model_kwargs": {
+      "max_model_len": 2048,
+      "max_num_seqs": 128,
+      "enforce_eager": false,
+      "gpu_memory_utilization": 0.95
+    }
+  },
+  "merge": {
+    "output_root": "models/map_llm/qwen3_4b_ab",
+    "dtype": "float16",
+    "cleanup_after_eval": true,
+    "mergekit_bin": "mergekit-yaml",
+    "mergekit_args": ["--cuda", "--read-to-gpu", "--quiet"]
+  },
+  "map": {
+    "seed": 42,
+    "plain_points": 81,
+    "bayesian_initial_points": 6,
+    "bayesian_update_points": 1,
+    "bayesian_iterations": 38,
+    "pareto_eval_points": 25,
+    "population_size": 100,
+    "generations": 25,
+    "ref_point": [0.32, 0.64],
+    "results_root": "results/map_llm"
+  }
+}

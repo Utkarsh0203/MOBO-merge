@@ -1,0 +1,16 @@
+{
+  "candidate_count": 51,
+  "complete_test_vectors": 51,
+  "note": "All saved coefficients, not the original validation-Pareto-only final protocol. Search completion and original metrics are unchanged; HV is diagnostic.",
+  "source": "/home/utkarsh.agarwal/code/BayOpt-Model-Merge/results/clip-task-vector-v2/ViT-B-32/6tasks/seed_44/bo",
+  "status": "complete",
+  "test_all_points_hypervolume_diagnostic": 0.0012725527337241454,
+  "test_reference": [
+    0.4825,
+    0.3160725261216964,
+    0.32557403008709423,
+    0.5980343368997263,
+    0.43587014369345395,
+    0.37407407407407406
+  ]
+}

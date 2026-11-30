@@ -1,0 +1,11 @@
+{
+  "completed_utc": "2026-09-20T12:54:15.059370+00:00",
+  "config_snapshot_sha256": "9d7754ffc16f29aee696e38aaae6e97126e23a531f4deda89470a43f33299edf",
+  "evaluation_seed": 42,
+  "method": "plain",
+  "schema_version": 2,
+  "search_seed": 42,
+  "started_utc": "2026-09-20T12:54:13.221575+00:00",
+  "state": "completed",
+  "summary": "/home/utkarsh.agarwal/code/MAP-llm/MAP/results/map_llm/llama3_8b_ab_linear/seed-42/plain/summary.json"
+}

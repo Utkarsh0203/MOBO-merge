@@ -1,0 +1,1082 @@
+[
+  {
+    "coefficient_key": "5db108ce68455ed0c6f5e9973b99f7f71b4db1c5f416acd5ad0bd72af651eeaf",
+    "coefficients": [
+      0.9999999517837461,
+      4.3353950041069567e-08
+    ],
+    "id": "final-0000",
+    "measurements": {
+      "test": {
+        "MNIST": {
+          "accuracy": 0.9969,
+          "completed_at": "2026-09-21T18:46:23.842643+00:00",
+          "correct": 9969,
+          "encoder_merges_performed": 0,
+          "seconds": 9.057023931993172,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-21T18:46:14.785610+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.49231714812538413,
+          "completed_at": "2026-09-21T18:46:44.830318+00:00",
+          "correct": 12816,
+          "encoder_merges_performed": 0,
+          "seconds": 17.155424661003053,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-21T18:46:27.674883+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "MNIST": {
+          "accuracy": 0.996,
+          "completed_at": "2026-09-21T18:46:14.761170+00:00",
+          "correct": 4980,
+          "encoder_merges_performed": 1,
+          "seconds": 5.721426546107978,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-21T18:46:09.039736+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.4376,
+          "completed_at": "2026-09-21T18:46:27.651641+00:00",
+          "correct": 2188,
+          "encoder_merges_performed": 0,
+          "seconds": 3.7841217960231006,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-21T18:46:23.867512+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.9999999517837461,
+        4.3353950041069567e-08
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9995935963177582,
+        0.41846701772234957
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "39dea124b7cd49034c7814c33286206d7f1fe80d2391481b3ce01b4ede811f72",
+    "coefficients": [
+      0.5255954350602725,
+      0.8206809724580546
+    ],
+    "id": "final-0002",
+    "measurements": {
+      "test": {
+        "MNIST": {
+          "accuracy": 0.9898,
+          "completed_at": "2026-09-21T18:47:43.856549+00:00",
+          "correct": 9898,
+          "encoder_merges_performed": 0,
+          "seconds": 9.789768334012479,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-21T18:47:34.066772+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.959780270436386,
+          "completed_at": "2026-09-21T18:48:14.369383+00:00",
+          "correct": 24985,
+          "encoder_merges_performed": 0,
+          "seconds": 25.01271484303288,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-21T18:47:49.356659+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "MNIST": {
+          "accuracy": 0.989,
+          "completed_at": "2026-09-21T18:47:34.043268+00:00",
+          "correct": 4945,
+          "encoder_merges_performed": 1,
+          "seconds": 5.624898568028584,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-21T18:47:28.418362+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.942,
+          "completed_at": "2026-09-21T18:47:49.329989+00:00",
+          "correct": 4710,
+          "encoder_merges_performed": 0,
+          "seconds": 5.448860152857378,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-21T18:47:43.881118+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.5255954350602725,
+        0.8206809724580546
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9891205342390628,
+        0.956759035963654
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "8c65cf0de795c2259684ed8e08de103fe5823ff186b886a5c3333ecc5ec1b34c",
+    "coefficients": [
+      0.12010201876859061,
+      0.9974303004529255
+    ],
+    "id": "final-0004",
+    "measurements": {
+      "test": {
+        "MNIST": {
+          "accuracy": 0.9228,
+          "completed_at": "2026-09-21T18:49:15.786870+00:00",
+          "correct": 9228,
+          "encoder_merges_performed": 0,
+          "seconds": 9.824626395944506,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-21T18:49:05.962236+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.9754532882606023,
+          "completed_at": "2026-09-21T18:49:46.374101+00:00",
+          "correct": 25393,
+          "encoder_merges_performed": 0,
+          "seconds": 25.062507312046364,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-21T18:49:21.311587+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "MNIST": {
+          "accuracy": 0.9104,
+          "completed_at": "2026-09-21T18:49:05.935574+00:00",
+          "correct": 4552,
+          "encoder_merges_performed": 1,
+          "seconds": 5.601865566102788,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-21T18:49:00.333700+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.9652,
+          "completed_at": "2026-09-21T18:49:21.286660+00:00",
+          "correct": 4826,
+          "encoder_merges_performed": 0,
+          "seconds": 5.4751502701547,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-21T18:49:15.811498+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.12010201876859061,
+        0.9974303004529255
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9144513936093066,
+        0.992179371044016
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "3385393575de58713655763b762e9d70a49174e772e5c3dca1bb6b260c4267e7",
+    "coefficients": [
+      0.24830604151572366,
+      0.9998081569646052
+    ],
+    "id": "final-0005",
+    "measurements": {
+      "test": {
+        "MNIST": {
+          "accuracy": 0.9586,
+          "completed_at": "2026-09-21T18:50:02.335721+00:00",
+          "correct": 9586,
+          "encoder_merges_performed": 0,
+          "seconds": 9.93247643392533,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-21T18:49:52.403235+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.9742624462200369,
+          "completed_at": "2026-09-21T18:50:32.838926+00:00",
+          "correct": 25362,
+          "encoder_merges_performed": 0,
+          "seconds": 25.214360668091103,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-21T18:50:07.624557+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "MNIST": {
+          "accuracy": 0.9518,
+          "completed_at": "2026-09-21T18:49:52.380151+00:00",
+          "correct": 4759,
+          "encoder_merges_performed": 1,
+          "seconds": 5.924299590056762,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-21T18:49:46.455843+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.9618,
+          "completed_at": "2026-09-21T18:50:07.597295+00:00",
+          "correct": 4809,
+          "encoder_merges_performed": 0,
+          "seconds": 5.237035622121766,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-21T18:50:02.360250+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.24830604151572366,
+        0.9998081569646052
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9522994489629908,
+        0.9888371917089201
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "979a299abed7cc9de3aa36ec39dbc19f480faff9e17fe27b30834dfbc0f36790",
+    "coefficients": [
+      0.38771188365934484,
+      0.999981745391338
+    ],
+    "id": "final-0009",
+    "measurements": {
+      "test": {
+        "MNIST": {
+          "accuracy": 0.9785,
+          "completed_at": "2026-09-21T18:53:07.888861+00:00",
+          "correct": 9785,
+          "encoder_merges_performed": 0,
+          "seconds": 10.171149743022397,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-21T18:52:57.717703+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.9717271051014137,
+          "completed_at": "2026-09-21T18:53:38.535842+00:00",
+          "correct": 25296,
+          "encoder_merges_performed": 0,
+          "seconds": 25.41475837188773,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-21T18:53:13.121072+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "MNIST": {
+          "accuracy": 0.9734,
+          "completed_at": "2026-09-21T18:52:57.696817+00:00",
+          "correct": 4867,
+          "encoder_merges_performed": 1,
+          "seconds": 5.637736679054797,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-21T18:52:52.059072+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.957,
+          "completed_at": "2026-09-21T18:53:13.102007+00:00",
+          "correct": 4785,
+          "encoder_merges_performed": 0,
+          "seconds": 5.195735089946538,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-21T18:53:07.906261+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.38771188365934484,
+        0.999981745391338
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9713857386588133,
+        0.9828883220587691
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "1cc5c957477f28d17e76ed5035482500959bdd83ff97a9775959a3071765e083",
+    "coefficients": [
+      0.6792965980901082,
+      0.6231250663670833
+    ],
+    "id": "final-0010",
+    "measurements": {
+      "test": {
+        "MNIST": {
+          "accuracy": 0.9942,
+          "completed_at": "2026-09-21T18:53:54.174518+00:00",
+          "correct": 9942,
+          "encoder_merges_performed": 0,
+          "seconds": 9.909502031980082,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-21T18:53:44.265005+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.9168715427166564,
+          "completed_at": "2026-09-21T18:54:24.725220+00:00",
+          "correct": 23868,
+          "encoder_merges_performed": 0,
+          "seconds": 25.316841882886365,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-21T18:53:59.408371+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "MNIST": {
+          "accuracy": 0.9948,
+          "completed_at": "2026-09-21T18:53:44.239401+00:00",
+          "correct": 4974,
+          "encoder_merges_performed": 1,
+          "seconds": 5.640257425839081,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-21T18:53:38.599136+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.888,
+          "completed_at": "2026-09-21T18:53:59.390138+00:00",
+          "correct": 4440,
+          "encoder_merges_performed": 0,
+          "seconds": 5.197591135976836,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-21T18:53:54.192538+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.6792965980901082,
+        0.6231250663670833
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9960512663551258,
+        0.8922614697204176
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "3450ead9681b61bfd4553ea31b43f96ef8bbb44893745fb7ea95bb3eabbfc149",
+    "coefficients": [
+      0.17282236280790592,
+      0.9998670462431488
+    ],
+    "id": "final-0011",
+    "measurements": {
+      "test": {
+        "MNIST": {
+          "accuracy": 0.9397,
+          "completed_at": "2026-09-21T18:54:40.294883+00:00",
+          "correct": 9397,
+          "encoder_merges_performed": 0,
+          "seconds": 9.83667476917617,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-21T18:54:30.458200+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.9752228027043639,
+          "completed_at": "2026-09-21T18:55:10.943322+00:00",
+          "correct": 25387,
+          "encoder_merges_performed": 0,
+          "seconds": 25.131484820973128,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-21T18:54:45.811826+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "MNIST": {
+          "accuracy": 0.9304,
+          "completed_at": "2026-09-21T18:54:30.439098+00:00",
+          "correct": 4652,
+          "encoder_merges_performed": 1,
+          "seconds": 5.645069045946002,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-21T18:54:24.794020+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.9646,
+          "completed_at": "2026-09-21T18:54:45.792774+00:00",
+          "correct": 4823,
+          "encoder_merges_performed": 0,
+          "seconds": 5.470547243952751,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-21T18:54:40.322208+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.17282236280790592,
+        0.9998670462431488
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9333789191775457,
+        0.9910286842919647
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "1e1377f5d47d8f34ec4877ae03f4845cd782f5a7652df76e71088325628a2fc8",
+    "coefficients": [
+      0.08153147800853577,
+      0.9986382126672219
+    ],
+    "id": "final-0013",
+    "measurements": {
+      "test": {
+        "MNIST": {
+          "accuracy": 0.9047,
+          "completed_at": "2026-09-21T18:56:12.736468+00:00",
+          "correct": 9047,
+          "encoder_merges_performed": 0,
+          "seconds": 9.932901459978893,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-21T18:56:02.803557+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.97579901659496,
+          "completed_at": "2026-09-21T18:56:43.336059+00:00",
+          "correct": 25402,
+          "encoder_merges_performed": 0,
+          "seconds": 25.314537086058408,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-21T18:56:18.021514+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "MNIST": {
+          "accuracy": 0.893,
+          "completed_at": "2026-09-21T18:56:02.787237+00:00",
+          "correct": 4465,
+          "encoder_merges_performed": 1,
+          "seconds": 5.638140342896804,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-21T18:55:57.149088+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.9656,
+          "completed_at": "2026-09-21T18:56:18.003553+00:00",
+          "correct": 4828,
+          "encoder_merges_performed": 0,
+          "seconds": 5.249875804176554,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-21T18:56:12.753669+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.08153147800853577,
+        0.9986382126672219
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.8957978269176818,
+        0.9929873193717517
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "b41d06a4507af401b63dafdfb5d710c1afa25d190d9c0784bda3bb0d86eddff2",
+    "coefficients": [
+      0.9795078440599522,
+      0.26897781865813675
+    ],
+    "id": "final-0015",
+    "measurements": {
+      "test": {
+        "MNIST": {
+          "accuracy": 0.9966,
+          "completed_at": "2026-09-21T18:57:45.459281+00:00",
+          "correct": 9966,
+          "encoder_merges_performed": 0,
+          "seconds": 9.915853772079572,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-21T18:57:35.543418+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.6655654578979717,
+          "completed_at": "2026-09-21T18:58:16.155177+00:00",
+          "correct": 17326,
+          "encoder_merges_performed": 0,
+          "seconds": 25.15870413510129,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-21T18:57:50.996465+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "MNIST": {
+          "accuracy": 0.9958,
+          "completed_at": "2026-09-21T18:57:35.523318+00:00",
+          "correct": 4979,
+          "encoder_merges_performed": 1,
+          "seconds": 5.703926904825494,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-21T18:57:29.819385+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.6112,
+          "completed_at": "2026-09-21T18:57:50.976157+00:00",
+          "correct": 3056,
+          "encoder_merges_performed": 0,
+          "seconds": 5.499051430029795,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-21T18:57:45.477093+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.9795078440599522,
+        0.26897781865813675
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9992768759155518,
+        0.623909485378879
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "c195869eb4a9e5daf7e13cf590e1b21594ae95e4703f01c93407e35a38e85e34",
+    "coefficients": [
+      0.44935813040535344,
+      0.9321978628439919
+    ],
+    "id": "final-0017",
+    "measurements": {
+      "test": {
+        "MNIST": {
+          "accuracy": 0.9856,
+          "completed_at": "2026-09-21T18:59:18.007220+00:00",
+          "correct": 9856,
+          "encoder_merges_performed": 0,
+          "seconds": 9.932063970947638,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-21T18:59:08.075146+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.9688844499078058,
+          "completed_at": "2026-09-21T18:59:48.722469+00:00",
+          "correct": 25222,
+          "encoder_merges_performed": 0,
+          "seconds": 25.410628923913464,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-21T18:59:23.311830+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "MNIST": {
+          "accuracy": 0.9816,
+          "completed_at": "2026-09-21T18:59:08.057127+00:00",
+          "correct": 4908,
+          "encoder_merges_performed": 1,
+          "seconds": 5.65040158201009,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-21T18:59:02.406716+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.9526,
+          "completed_at": "2026-09-21T18:59:23.285503+00:00",
+          "correct": 4763,
+          "encoder_merges_performed": 0,
+          "seconds": 5.245889323065057,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-21T18:59:18.039604+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.44935813040535344,
+        0.9321978628439919
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9808128480668717,
+        0.9747476620805308
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "79d9ed87b41c0b52602e6455b65515a597026352acae0423fb17e1dd8a238bcf",
+    "coefficients": [
+      0.6197029983729592,
+      0.7146706045316527
+    ],
+    "id": "final-0019",
+    "measurements": {
+      "test": {
+        "MNIST": {
+          "accuracy": 0.9932,
+          "completed_at": "2026-09-21T19:00:50.879855+00:00",
+          "correct": 9932,
+          "encoder_merges_performed": 0,
+          "seconds": 10.099900522036478,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-21T19:00:40.779938+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.9415334972341733,
+          "completed_at": "2026-09-21T19:01:21.160447+00:00",
+          "correct": 24510,
+          "encoder_merges_performed": 0,
+          "seconds": 25.02334963087924,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-21T19:00:56.137091+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "MNIST": {
+          "accuracy": 0.994,
+          "completed_at": "2026-09-21T19:00:40.762420+00:00",
+          "correct": 4970,
+          "encoder_merges_performed": 1,
+          "seconds": 5.663794606924057,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-21T19:00:35.098619+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.919,
+          "completed_at": "2026-09-21T19:00:56.118623+00:00",
+          "correct": 4595,
+          "encoder_merges_performed": 0,
+          "seconds": 5.219573643989861,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-21T19:00:50.899040+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.6197029983729592,
+        0.7146706045316527
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9939416301061249,
+        0.9261722715684219
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "86b532ea5ca1d43915ad17d31b7220d7ccea03664d577f2ec138e8e4f995c7bf",
+    "coefficients": [
+      0.30417622118641197,
+      0.9989451607768886
+    ],
+    "id": "final-0021",
+    "measurements": {
+      "test": {
+        "MNIST": {
+          "accuracy": 0.9691,
+          "completed_at": "2026-09-21T19:02:23.520415+00:00",
+          "correct": 9691,
+          "encoder_merges_performed": 0,
+          "seconds": 9.839266707887873,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-21T19:02:13.681141+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.9734173325138291,
+          "completed_at": "2026-09-21T19:02:54.215273+00:00",
+          "correct": 25340,
+          "encoder_merges_performed": 0,
+          "seconds": 25.390019396087155,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-21T19:02:28.825247+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "MNIST": {
+          "accuracy": 0.9624,
+          "completed_at": "2026-09-21T19:02:13.659753+00:00",
+          "correct": 4812,
+          "encoder_merges_performed": 1,
+          "seconds": 5.974492761073634,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-21T19:02:07.685251+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.9606,
+          "completed_at": "2026-09-21T19:02:28.803481+00:00",
+          "correct": 4803,
+          "encoder_merges_performed": 0,
+          "seconds": 5.263798471074551,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-21T19:02:23.539673+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.30417622118641197,
+        0.9989451607768886
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9618871863884516,
+        0.9867625085429179
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "b87d29aa154ef0ab70ceefdced2204db83868f8ef2401de4159cb1c9306eef11",
+    "coefficients": [
+      0.20602248709642706,
+      0.9995712676540156
+    ],
+    "id": "final-0022",
+    "measurements": {
+      "test": {
+        "MNIST": {
+          "accuracy": 0.9497,
+          "completed_at": "2026-09-21T19:03:09.943012+00:00",
+          "correct": 9497,
+          "encoder_merges_performed": 0,
+          "seconds": 9.883652281947434,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-21T19:03:00.059353+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.9749923171481254,
+          "completed_at": "2026-09-21T19:03:40.581357+00:00",
+          "correct": 25381,
+          "encoder_merges_performed": 0,
+          "seconds": 25.381848616991192,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-21T19:03:15.199503+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "MNIST": {
+          "accuracy": 0.9418,
+          "completed_at": "2026-09-21T19:03:00.036777+00:00",
+          "correct": 4709,
+          "encoder_merges_performed": 1,
+          "seconds": 5.759822774911299,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-21T19:02:54.276943+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.9626,
+          "completed_at": "2026-09-21T19:03:15.177347+00:00",
+          "correct": 4813,
+          "encoder_merges_performed": 0,
+          "seconds": 5.215385515941307,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-21T19:03:09.961955+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.20602248709642706,
+        0.9995712676540156
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9427775835663165,
+        0.9901253170297524
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "529260bb1218af3d273ef740f5ee2cb6ee689f9ca88726c21d9f0e1cb4c68301",
+    "coefficients": [
+      0.723305758662026,
+      0.5519430913506315
+    ],
+    "id": "final-0023",
+    "measurements": {
+      "test": {
+        "MNIST": {
+          "accuracy": 0.9951,
+          "completed_at": "2026-09-21T19:03:56.569742+00:00",
+          "correct": 9951,
+          "encoder_merges_performed": 0,
+          "seconds": 10.10741576901637,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-21T19:03:46.462320+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.8880224339274739,
+          "completed_at": "2026-09-21T19:04:26.959527+00:00",
+          "correct": 23117,
+          "encoder_merges_performed": 0,
+          "seconds": 25.14724036701955,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-21T19:04:01.812280+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "MNIST": {
+          "accuracy": 0.9956,
+          "completed_at": "2026-09-21T19:03:46.441768+00:00",
+          "correct": 4978,
+          "encoder_merges_performed": 1,
+          "seconds": 5.8023689079564065,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-21T19:03:40.639384+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.8528,
+          "completed_at": "2026-09-21T19:04:01.792285+00:00",
+          "correct": 4264,
+          "encoder_merges_performed": 0,
+          "seconds": 5.202168155927211,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-21T19:03:56.590109+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.723305758662026,
+        0.5519430913506315
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9971233042960153,
+        0.8586956656610155
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN"
+    ],
+    "search_complete": true
+  },
+  {
+    "coefficient_key": "45d41b2036bcdcf31e51f954a8f7e7d3821097b90b6927f3e06aa7f9f8e9992d",
+    "coefficients": [
+      0.14425300600875413,
+      0.9996386339511004
+    ],
+    "id": "final-0024",
+    "measurements": {
+      "test": {
+        "MNIST": {
+          "accuracy": 0.9315,
+          "completed_at": "2026-09-21T19:04:42.907246+00:00",
+          "correct": 9315,
+          "encoder_merges_performed": 0,
+          "seconds": 10.103800788987428,
+          "split_id": "fc294f0602b99331c83b42f4c72d7eff0f2ee7089aefbcf0c9107c730ccfced9",
+          "started_at": "2026-09-21T19:04:32.803438+00:00",
+          "total": 10000
+        },
+        "SVHN": {
+          "accuracy": 0.9754917025199754,
+          "completed_at": "2026-09-21T19:05:13.461955+00:00",
+          "correct": 25394,
+          "encoder_merges_performed": 0,
+          "seconds": 25.249442988075316,
+          "split_id": "78da680068520e3c89faf13ae5bd8dae8b732df45c2678c8404fb872e9749dce",
+          "started_at": "2026-09-21T19:04:48.212501+00:00",
+          "total": 26032
+        }
+      },
+      "validation": {
+        "MNIST": {
+          "accuracy": 0.9204,
+          "completed_at": "2026-09-21T19:04:32.784073+00:00",
+          "correct": 4602,
+          "encoder_merges_performed": 1,
+          "seconds": 5.763730969978496,
+          "split_id": "896e9dc5b4d50ddc9e4761355543c13de51f16c74b513c0b32f5db5a2ec9352c",
+          "started_at": "2026-09-21T19:04:27.020336+00:00",
+          "total": 5000
+        },
+        "SVHN": {
+          "accuracy": 0.9648,
+          "completed_at": "2026-09-21T19:04:48.190026+00:00",
+          "correct": 4824,
+          "encoder_merges_performed": 0,
+          "seconds": 5.262682443019003,
+          "split_id": "5c451579876bd62c0b9c66c3af82b0d341989d042c8d7e658c43d445b85ce31d",
+          "started_at": "2026-09-21T19:04:42.927333+00:00",
+          "total": 5000
+        }
+      }
+    },
+    "phase": "final",
+    "proposal": {
+      "coefficients": [
+        0.14425300600875413,
+        0.9996386339511004
+      ],
+      "predicted_rank": 0,
+      "predictions": [
+        0.9237267801177891,
+        0.9917124914896597
+      ],
+      "source": "predicted_pareto_archive"
+    },
+    "requested_tasks": [
+      "MNIST",
+      "SVHN"
+    ],
+    "search_complete": true
+  }
+]

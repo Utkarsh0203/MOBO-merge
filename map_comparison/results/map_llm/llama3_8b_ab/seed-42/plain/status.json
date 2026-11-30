@@ -1,0 +1,11 @@
+{
+  "completed_utc": "2026-09-16T06:11:01.063379+00:00",
+  "config_snapshot_sha256": "030ec88910d7635fb5cadc87f2d3aa42d6e43e64e155162a8d7f31205a2cedce",
+  "evaluation_seed": 42,
+  "method": "plain",
+  "schema_version": 2,
+  "search_seed": 42,
+  "started_utc": "2026-09-15T07:13:00.390049+00:00",
+  "state": "completed",
+  "summary": "/workspace/code/MAP/results/map_llm/llama3_8b_ab/seed-42/plain/summary.json"
+}
