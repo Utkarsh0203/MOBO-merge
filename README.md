@@ -22,3 +22,17 @@ To re-run the paper's experiments, see [docs/REPRODUCING.md](docs/REPRODUCING.md
 | A: instruction following | `Qwen/Qwen3-4B-Instruct-2507` | `meta-llama/Llama-3.1-8B-Instruct` |
 | B: math reasoning | `prithivMLmods/Draconis-Qwen3_Math-4B-Preview` | `nvidia/OpenMath2-Llama3.1-8B` |
 | C: code generation | `OpenHands/CodeScout-4B` | `tokyotech-llm/Llama-3.1-Swallow-8B-v0.5` |
+
+## Citation
+
+```bibtex
+@misc{agarwal2026multiobjectivebayesianoptimizationmodel,
+      title={Multi-Objective Bayesian Optimization for Model Merging},
+      author={Utkarsh Agarwal and Vamshi Bonagiri and Raul Astudillo and Monojit Choudhury},
+      year={2026},
+      eprint={2608.14264},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2608.14264},
+}
+```
