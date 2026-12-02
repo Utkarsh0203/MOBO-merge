@@ -1,0 +1,65 @@
+{
+  "base_models": {
+    "model_a": "models/model_a",
+    "model_b": "models/model_b",
+    "base_model": "models/base"
+  },
+  "merge": {
+    "strategy": "ties",
+    "params": [
+      {
+        "name": "weight_a",
+        "lower": 0.0,
+        "upper": 1.0
+      },
+      {
+        "name": "density_a",
+        "lower": 0.01,
+        "upper": 1.0
+      },
+      {
+        "name": "density_b",
+        "lower": 0.01,
+        "upper": 1.0
+      },
+      {
+        "name": "lambda",
+        "lower": 0.0,
+        "upper": 2.0
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "name": "ifeval",
+      "task": "ifeval",
+      "metric": "inst_level_strict_acc,none",
+      "split_ratio": 0.3,
+      "batch_size": 64,
+      "model_kwargs": {
+        "max_model_len": 2048
+      }
+    },
+    {
+      "name": "gsm8k",
+      "task": "gsm8k_cot_zeroshot",
+      "metric": "exact_match,flexible-extract",
+      "split_ratio": 0.3,
+      "batch_size": 64,
+      "model_kwargs": {
+        "max_model_len": 2048
+      },
+      "split": "test",
+      "max_gen_toks": 1024
+    }
+  ],
+  "bo": {
+    "n_init": 10,
+    "n_iter": 50,
+    "seed": 42,
+    "ref_point": [
+      0.0,
+      0.0
+    ]
+  }
+}

@@ -34,3 +34,6 @@ map_comparison/Sampling.py
 map_comparison/models/
 map_comparison/logs/
 .run.lock
+
+# Runs on your own models (mobo_merge.py).
+results/runs/

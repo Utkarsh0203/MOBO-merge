@@ -1,0 +1,67 @@
+{
+  "base_models": {
+    "model_a": "models/model_a",
+    "model_b": "models/model_b",
+    "model_c": "models/model_c"
+  },
+  "merge": {
+    "strategy": "linear_3way",
+    "params": [
+      {
+        "name": "weight_a",
+        "lower": 0.0,
+        "upper": 1.0
+      },
+      {
+        "name": "weight_b",
+        "lower": 0.0,
+        "upper": 1.0
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "name": "ifeval",
+      "task": "ifeval",
+      "metric": "inst_level_strict_acc,none",
+      "split_ratio": 0.3,
+      "batch_size": 64,
+      "model_kwargs": {
+        "max_model_len": 2048
+      }
+    },
+    {
+      "name": "gsm8k",
+      "task": "gsm8k_cot_zeroshot",
+      "metric": "exact_match,flexible-extract",
+      "split_ratio": 0.3,
+      "batch_size": 64,
+      "model_kwargs": {
+        "max_model_len": 2048
+      },
+      "split": "test",
+      "max_gen_toks": 1024
+    },
+    {
+      "name": "humaneval",
+      "task": "humaneval_instruct",
+      "metric": "pass@1,create_test",
+      "split_ratio": 0.3,
+      "batch_size": 64,
+      "model_kwargs": {
+        "max_model_len": 2048
+      },
+      "max_gen_toks": 1024
+    }
+  ],
+  "bo": {
+    "n_init": 6,
+    "n_iter": 50,
+    "seed": 42,
+    "ref_point": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}
